@@ -18,7 +18,7 @@ evidence_set <- function(rows, prefix, limit, status) {
 public_page <- function(url) {
   # 이 취합은 보조 데이터다. 접근 실패는 각 자료 유형에만 영향을 준다.
   req <- httr2::request(url) |> httr2::req_user_agent("Mozilla/5.0 (StockBrief personal course project)") |>
-    httr2::req_timeout(8)
+    httr2::req_timeout(12) |> httr2::req_retry(max_tries=3,backoff=function(i) 2*i)
   raw <- httr2::resp_body_raw(httr2::req_perform(req))
   xml2::read_html(raw,options=c("RECOVER","NOERROR","NOWARNING","NONET"))
 }

@@ -49,6 +49,26 @@ public_pdf_host <- function(url) {
       "ds-sec[.]co[.]kr","hanwhawm[.]com","yuantakorea[.]com","samsungpop[.]com","truefriend[.]com",
       "nhqv[.]com","hmsec[.]com","ibks[.]com","nate[.]com"),collapse="|"),")/"),url,ignore.case=TRUE)
 }
+# 증권사 PDF는 2단 편집(본문 + 주가·지분 사이드바)이 많다. pdf_text의 줄 안에서 3칸 이상 공백으로
+# 나뉜 조각을 시작 위치로 왼쪽/오른쪽 단에 배정하고, 한글이 더 많은 단만 본문으로 남긴다.
+main_column <- function(page) {
+  lines <- strsplit(page,"\n",fixed=TRUE)[[1]]
+  width <- max(c(1,nchar(lines)))
+  segs <- do.call(rbind,lapply(seq_along(lines),function(i) {
+    m <- gregexpr("\\S+(?: {1,2}\\S+)*",lines[i],perl=TRUE)[[1]]
+    if(m[1]<0) return(NULL)
+    data.frame(line=i,start=as.integer(m),text=regmatches(lines[i],list(m))[[1]],stringsAsFactors=FALSE)
+  }))
+  if(is.null(segs)||!nrow(segs)) return(page)
+  segs$side <- ifelse(segs$start < width*0.33,"L","R")
+  hangul <- tapply(nchar(gsub("[^가-힣]","",segs$text)),segs$side,sum)
+  if(length(hangul)<2) return(paste(segs$text,collapse=" "))
+  main <- names(which.max(hangul))
+  # 한쪽 단이 한글의 80% 이상을 차지할 때만 다른 단을 버린다(1단 편집은 그대로).
+  if(max(hangul)/sum(hangul) < 0.8) return(paste(tapply(segs$text,segs$line,paste,collapse=" "),collapse="\n"))
+  keep <- segs[segs$side==main,]
+  paste(tapply(keep$text,keep$line,paste,collapse=" "),collapse="\n")
+}
 read_report_pdf <- function(url) {
   if(!public_pdf_host(url)) stop("허용된 공개 리서치 PDF 주소를 확인하지 못함")
   url <- sub("#.*$","",url)
@@ -59,7 +79,7 @@ read_report_pdf <- function(url) {
   raw <- httr2::resp_body_raw(response)
   if(length(raw)<5L || !identical(raw[1:5],charToRaw("%PDF-"))) stop("PDF 응답이 아님")
   pages <- suppressMessages(pdftools::pdf_text(raw))
-  cleaned <- vapply(pages,body_plain,"")
+  cleaned <- vapply(pages,function(pg) body_plain(main_column(pg)),"")
   if(!any(nchar(cleaned)>=30L)) stop("PDF 텍스트 추출 실패: 이미지 PDF 또는 접근 불가")
   text <- paste(paste0("[PDF ",seq_along(cleaned),"쪽]\n",cleaned),collapse="\n\n")
   list(text=text,kind="PDF 원문 텍스트",pages=length(pages),text_pages=sum(nzchar(cleaned)),url=url)
