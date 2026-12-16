@@ -27,10 +27,13 @@ collect_stock <- function(stock,mode,now) {
   sec <- safe(get_prices(stock$sector,mode,now))
   s <- if(sec$ok) sec$value else data.frame(date=as.Date(character()),adj=numeric())
   x <- metrics(p,m,s)
-  stale <- tail(x$date,1)!=max(m$date) || day_of(now)-tail(x$date,1)>5
+  stale <- tail(x$date,1)<max(m$date) || day_of(now)-tail(x$date,1)>5
   f <- safe(financials(stock$code,mode))
   n <- safe(news_feed(stock,mode,now))
   row <- tail(x,1)
+  if (!is.finite(row$relative) && any(is.finite(x$relative))) {
+    j <- tail(which(is.finite(x$relative)),1); row$relative <- x$relative[j]; row$industry <- x$industry[j]
+  }
   scores <- model_scores(row,f$value,n$value)
   scores[!is.finite(scores)] <- NA_real_
   if(stale) scores[] <- NA_real_
@@ -47,6 +50,16 @@ collect_stock <- function(stock,mode,now) {
   pivot <- (hi+lo+row$close)/3
   latest <- as.list(tail(x[c("date","close","daily","daily_change","rsi","ema12","ema26","macd","momentum","relative","industry","volatility","mdd","volume_ratio","A")],1))
   latest$date <- as.character(latest$date)
+  # 마지막 거래일에 지수 값이 없으면 시장 대비 지표는 직전 공통 거래일 값으로 표시하고 그 날짜를 밝힌다.
+  market_note <- NULL
+  for (k in c("relative","industry")) if (!is.finite(latest[[k]])) {
+    ok_rows <- which(is.finite(x[[k]]))
+    if (length(ok_rows)) {
+      latest[[k]] <- x[[k]][tail(ok_rows,1)]
+      latest$market_date <- as.character(x$date[tail(ok_rows,1)])
+    }
+  }
+  if (!is.null(latest$market_date)) market_note <- paste0("코스피·업종 ",latest$date," 값 결측(Yahoo) → 시장 대비 지표는 ",latest$market_date," 기준")
   articles <- n$value
   if(!is.null(articles)) articles$published <- timestamp(articles$published)
   prices <- x[c("date","close","open","high","low","volume","adj","adj_m","sector_adj","daily","ma20_raw","ma60_raw")]
@@ -62,7 +75,7 @@ collect_stock <- function(stock,mode,now) {
     audit=list(stock=null_audit(p),market=null_audit(m),sector=null_audit(if(sec$ok)sec$value else NULL),
       common=nrow(x),unmatched_stock=nrow(p)-nrow(x),unmatched_market=nrow(m)-nrow(x),sector_missing=sum(!is.finite(x$sector_adj)),
       sector_ok=sec$ok,finance_ok=f$ok,news_ok=n$ok,finance_missing=if(f$ok)sum(!is.finite(unlist(f$value[setdiff(names(f$value),"period")]))) else NA_integer_),
-    issues=unname(Filter(Negate(is.null),list(if(!sec$ok) paste("업종 ETF:",sec$error),if(!f$ok) paste("재무:",f$error),if(!n$ok) paste("뉴스:",n$error),if(stale) "시세 지연: 모형 보류"))))
+    issues=unname(Filter(Negate(is.null),list(if(!sec$ok) paste("업종 ETF:",sec$error),if(!f$ok) paste("재무:",f$error),if(!n$ok) paste("뉴스:",n$error),if(stale) "시세 지연: 모형 보류",market_note))))
 }
 collect_all <- function(w,mode,now) {
   lapply(seq_len(nrow(w)),function(i) {

@@ -31,10 +31,12 @@ rsi14 <- function(x) {
   c(NA_real_, ifelse(u + d == 0, 50, 100 * u/(u + d)))
 }
 metrics <- function(p, m, s) {
-  x <- merge(p, m[c("date", "adj", "aopen")], by = "date", suffixes = c("", "_m"))
+  # 종목 거래일 기준 왼쪽 결합: 지수 값이 빠진 날(공급자 결측)도 종목 시세는 남기고 시장 비교만 NA로 둔다.
+  x <- merge(p, m[c("date", "adj", "aopen")], by = "date", suffixes = c("", "_m"), all.x = TRUE)
+  x <- x[x$date >= min(m$date), ]
   sector_match <- match(x$date, s$date)
   x$sector_adj <- s$adj[sector_match]
-  if (nrow(x) < 65)
+  if (sum(is.finite(x$adj_m)) < 65)
     stop("종목과 시장 공통 거래일 부족")
   x$ret <- x$adj/lag_n(x$adj) - 1
   x$ma20 <- roll(x$adj, 20, mean)
@@ -74,8 +76,9 @@ outcome <- function(x, i) {
 backtest <- function(x) {
   # 5일씩 떨어진 진입일을 사용하여 동일 보유일의 중복 집계를 피한다.
   ix <- if (nrow(x) >= 65) seq(61, nrow(x) - 4, by = 5) else integer()
-  data.frame(entry = x$date[ix], exit = x$date[ix + 4], view = label(x$A[ix - 1]), excess = vapply(ix,
+  d <- data.frame(entry = x$date[ix], exit = x$date[ix + 4], view = label(x$A[ix - 1]), excess = vapply(ix,
     function(i) outcome(x, i), numeric(1)))
+  d[is.finite(d$excess), ]
 }
 summarise_scores <- function(d) {
   if (!nrow(d))

@@ -37,7 +37,7 @@ compose_sms <- function(stock, ai, url, today = day_of(Sys.time())) {
   issues <- sms_issues(stock, ai)
   lines <- c(paste0("[StockBrief] ", stock$name, " ", date_label),
              paste0(formatC(q$close, format = "f", digits = 0, big.mark = ","), "원 (", short_pct(q$daily), ") · 20일 ", short_pct(q$momentum),
-                    " · 코스피比 ", short_pct(q$relative, "%p")),
+                    " · 코스피比 ", short_pct(q$relative, "%p"), if (!is.null(q$market_date)) paste0("(", format(as.Date(q$market_date), "%m/%d"), ")") else ""),
              if (length(issues)) paste0("- ", issues),
              paste0("전체: ", url))
   paste(lines, collapse = "\n")

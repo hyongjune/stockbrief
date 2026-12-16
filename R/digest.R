@@ -7,17 +7,26 @@ split_sentences <- function(text) {
   if (!length(text) || is.na(text) || !nzchar(text)) return(character())
   text <- gsub("\\[PDF [0-9]+쪽\\]", " ", text)
   text <- gsub("[[:space:]]+", " ", text)
-  parts <- unlist(strsplit(text, "(?<=[.!?])\\s+(?=[^0-9])|(?<=다\\.)|(?<=음\\.)|\\s*[•·▶■□◆○●]\\s*", perl = TRUE))
+  # 한국어 문장 끝(…다. …음. …임. …됨.)과 일반 마침표 뒤에서 나눈다.
+  parts <- unlist(strsplit(text, "(?<=[다음임됨요]\\.)\\s*|(?<=[.!?])\\s+(?=[가-힣A-Z\"‘'(\\[])|\\s*[•·▶■□◆○●ㆍ]\\s*", perl = TRUE))
   parts <- trimws(parts)
-  boiler <- "기자|무단|전재|재배포|저작권|ⓒ|©|구독|Copyright|이메일|제보|사진=|\\[사진|▲|좋아요|댓글|로그인|본 자료는|투자 판단|Compliance|당사는|조사분석|고지"
-  parts[nchar(parts) >= 18 & nchar(parts) <= 260 & !grepl(boiler, parts)]
+  boiler <- "기자|무단|전재|재배포|저작권|ⓒ|©|구독|Copyright|이메일|제보|사진=|\\[사진|▲|좋아요|댓글|로그인|본 자료는|투자 판단|Compliance|당사는|조사분석|고지|Analyst|RA |Tel\\.|자료:|Source:|주:"
+  keep <- nchar(parts) >= 18 & nchar(parts) <= 260 & !grepl(boiler, parts)
+  # 표·차트에서 나온 글자 덩어리 제거: 한글 비율이 낮거나 숫자가 연달아 나열된 조각
+  hangul <- nchar(gsub("[^가-힣]", "", parts))
+  dense <- nchar(gsub("[[:space:]]", "", parts))
+  digits <- nchar(gsub("[^0-9]", "", parts))
+  keep <- keep & dense > 0 & hangul / pmax(dense, 1) >= 0.45 & digits / pmax(dense, 1) <= 0.25 &
+    !grepl("([0-9][0-9,.]*%?\\s+){5,}", parts) & !grepl("×", parts, fixed = TRUE)
+  parts[keep]
 }
 tokens <- function(x) {
   w <- unlist(regmatches(x, gregexpr("[가-힣A-Za-z]{2,}|[0-9][0-9,.]*%?", x)))
   setdiff(unique(w), c("삼성전자", "삼성", "SK하이닉스", "있다", "했다", "밝혔다", "것으로", "이라고", "있는", "대한", "위해"))
 }
-pick_sentences <- function(text, title = "", keys = NULL, n = 2L) {
+pick_sentences <- function(text, title = "", keys = NULL, n = 2L, complete = FALSE) {
   s <- split_sentences(text)
+  if (complete && sum(grepl("[다음임됨]\\.?$", s)) >= n) s <- s[grepl("[다음임됨]\\.?$", s)]
   if (!length(s)) return(character())
   tt <- tokens(title)
   score <- vapply(seq_along(s), function(i) {
@@ -39,9 +48,17 @@ target_price <- function(text) {
   gsub("\\s+", "", num)
 }
 opinion <- function(text) {
-  m <- regmatches(text, regexpr("(투자의견|의견)\\s*['‘\"]?(매수|Buy|BUY|Strong Buy|중립|Hold|HOLD|Outperform|Trading Buy|매도)", text))
-  if (!length(m)) return(NA_character_)
-  sub("^.*?(매수|Buy|BUY|Strong Buy|중립|Hold|HOLD|Outperform|Trading Buy|매도)$", "\\1", m, perl = TRUE)
+  pats <- c("(투자의견|의견)\\s*[:：]?\\s*['‘\"]?(매수|Buy|BUY|Strong Buy|중립|Hold|HOLD|Outperform|Trading Buy|매도)",
+            "\\b(BUY|Buy|HOLD|Hold|Outperform|Trading Buy)\\s*[(（]\\s*(Maintain|유지|상향|하향|신규|Upgrade|Downgrade)",
+            "\\b(BUY|Buy|매수)\\s*(유지|상향|하향|신규)")
+  for (p in pats) {
+    m <- regmatches(text, regexpr(p, text, perl = TRUE))
+    if (length(m)) {
+      w <- regmatches(m, regexpr("Strong Buy|Trading Buy|Outperform|BUY|Buy|HOLD|Hold|매수|중립|매도", m))
+      return(toupper(w[1]))
+    }
+  }
+  NA_character_
 }
 # 온라인 실행: 본문 → 핵심 문장. 본문 원문 자체는 저장하거나 공개하지 않는다.
 extract_key_sentences <- function(stocks) {
@@ -53,8 +70,8 @@ extract_key_sentences <- function(stocks) {
         body <- row$body_text
         if (isTRUE(row$body_ok) && is.character(body) && nzchar(body)) {
           if (category == "analyst") {
-            row$key_sentences <- pick_sentences(body, row$title, analyst_keys, 2L)
-            row$risk_sentences <- setdiff(pick_sentences(body, "", risk_keys, 1L), row$key_sentences)
+            row$key_sentences <- pick_sentences(body, row$title, analyst_keys, 2L, complete = TRUE)
+            row$risk_sentences <- setdiff(pick_sentences(body, "", risk_keys, 1L, complete = TRUE), row$key_sentences)
             row$target_price <- target_price(body)
             row$opinion <- opinion(body)
           } else if (category %in% c("community", "dc")) {
@@ -91,10 +108,12 @@ cluster_titles <- function(titles, threshold = 0.3) {
   }
   cl
 }
-community_lexicon <- data.frame(
-  term = c("반등", "바닥", "저점", "매수", "줍줍", "배당", "저평가", "기회", "상승", "회복", "존버", "가즈아",
-           "하락", "손절", "탈출", "고점", "물렸", "떡락", "폭락", "매도", "적자", "공포", "망", "비싸"),
-  weight = c(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1, -1))
+pos_terms <- c("반등", "바닥", "저점", "매수", "줍줍", "배당", "저평가", "기회", "상승", "회복", "존버", "가즈아",
+               "사세요", "사도", "괜찮", "수익", "오르", "올라", "저렴", "매집", "돌아섰", "축하", "대박", "탈환")
+neg_terms <- c("하락", "손절", "탈출", "고점", "물렸", "떡락", "폭락", "매도", "적자", "공포", "사지마", "비싸", "조롱",
+               "손실", "리스크", "반토막", "죽을", "악재", "시레기", "내려", "공매", "망했")
+community_lexicon <- data.frame(term = c(pos_terms, neg_terms), weight = c(rep(1, length(pos_terms)), rep(-1, length(neg_terms))))
+community_relevance <- "삼성|삼전|하이닉스|하닉|반도체|메모리|HBM|주가|주식|매수|매도|외국인|외인|기관|배당|실적|공매도|목표|평단|수급|코스피|시총|손절|익절|물타|존버|상승|하락|반등|저점|고점|사세요|사지|팔"
 stance <- function(text) {
   hits <- vapply(community_lexicon$term, function(t) grepl(t, text, fixed = TRUE), logical(1))
   s <- sum(community_lexicon$weight[hits])
@@ -114,7 +133,7 @@ compose_digest <- function(stock) {
   out <- list()
   # 시장 요약: 계산 지표만 사용
   out$summary <- paste0(stock$name, "의 ", q$date, " 종가는 ", won(q$close), "로 전일 대비 ", signed_pct(q$daily),
-    " 움직였다. 최근 20거래일 수익률은 ", signed_pct(q$momentum), ", 같은 기간 코스피 대비 ", signed_pct(q$relative, "%p"),
+    " 움직였다. 최근 20거래일 수익률은 ", signed_pct(q$momentum), ", 같은 기간 코스피 대비 ", signed_pct(q$relative, "%p"), if (!is.null(q$market_date)) paste0("(지수 결측으로 ", q$market_date, " 기준)") else "",
     ", 업종 ETF 대비 ", signed_pct(q$industry, "%p"), "다. 당일 등락과 20거래일 흐름은 기간이 다르므로 함께 비교해야 한다.")
   out$valuation <- paste0("RSI14는 ", formatC(q$rsi, format = "f", digits = 1), ", EMA12(", won(q$ema12), ")는 EMA26(", won(q$ema26), ")보다 ",
     ifelse(q$ema12 >= q$ema26, "위", "아래"), "에 있다. 20일 연율화 변동성은 ", formatC(q$volatility, format = "f", digits = 1),
@@ -143,7 +162,12 @@ compose_digest <- function(stock) {
   out$analyst <- if (length(an)) paste(vapply(an, function(x) paste0(x$source, "(", x$published, ")은 ",
       sub("[.]?$", ".", x$key_sentences[1]), " ", cite(x$id)), ""), collapse = " ") else "분석 가능한 리포트 본문 없음"
   # 커뮤니티: 논점별 게시글 수와 긍정·부정 비율
-  posts <- c(read_rows("community"), read_rows("dc"))
+  posts_all <- c(read_rows("community"), read_rows("dc"))
+  # 종목·시장과 무관한 잡담은 분류에서 뺀다(건수는 밝힘).
+  relevant_pat <- paste0(community_relevance, "|", gsub("[()]", "", stock$name))
+  relevant <- vapply(posts_all, function(x) grepl(relevant_pat, paste(x$title, paste(x$key_sentences, collapse = " "))), logical(1))
+  posts <- posts_all[relevant]
+  off_topic <- sum(!relevant)
   if (length(posts)) {
     texts <- vapply(posts, function(x) paste(x$title, paste(x$key_sentences, collapse = " ")), "")
     st <- vapply(texts, stance, "")
@@ -169,8 +193,9 @@ compose_digest <- function(stock) {
     topics <- head(topics[order(-vapply(topics, function(t) as.numeric(sub("건.*", "", t$prevailing)), numeric(1)))], 4)
     out$community_topics <- topics
     tab_all <- table(factor(st, c("긍정", "부정", "중립")))
-    out$community <- paste0("본문을 확인한 게시글 ", length(posts), "건(네이버 ", length(read_rows("community")), " · 디시 ", length(read_rows("dc")),
-      ")을 사전 기반으로 분류하면 긍정 ", tab_all[["긍정"]], ", 부정 ", tab_all[["부정"]], ", 중립 ", tab_all[["중립"]], "건이다. ",
+    nv <- sum(vapply(posts, function(x) startsWith(x$id, "C"), logical(1)))
+    out$community <- paste0("본문을 확인한 게시글 ", length(posts_all), "건 중 종목·시장 관련 ", length(posts), "건(네이버 ", nv, " · 디시 ", length(posts) - nv,
+      ", 무관한 잡담 ", off_topic, "건 제외)을 사전 기반으로 분류하면 긍정 ", tab_all[["긍정"]], ", 부정 ", tab_all[["부정"]], ", 중립 ", tab_all[["중립"]], "건이다. ",
       "표본이 작고 사전 분류라 여론으로 단정할 수 없다. ", cite(head(pid, 4)))
   } else {
     out$community <- "분석 가능한 게시글 본문 없음"
