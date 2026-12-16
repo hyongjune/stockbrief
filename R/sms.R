@@ -58,6 +58,9 @@ record_sms <- function(code, day, status, detail, path = sms_log_path) {
 }
 notify_env <- function() {
   v <- Sys.getenv(c("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"))
+  # Secrets에 붙여 넣을 때 섞이기 쉬운 공백·줄바꿈·따옴표·"bot" 접두어를 걷어낸다.
+  v <- gsub("^[\"' ]+|[\"' ]+$", "", trimws(v))
+  v[1] <- sub("^bot", "", v[1])
   if (any(!nzchar(v))) return(NULL)
   list(token = v[[1]], chat = v[[2]])
 }
@@ -70,7 +73,13 @@ telegram_send <- function(text, env) {
     httr2::req_error(is_error = function(r) FALSE) |>
     httr2::req_perform()
   out <- tryCatch(httr2::resp_body_json(resp), error = function(e) list())
-  if (!isTRUE(out$ok)) stop("텔레그램 발송 실패 (HTTP ", httr2::resp_status(resp), "): ", out$description %||% "", call. = FALSE)
+  if (!isTRUE(out$ok)) {
+    code <- httr2::resp_status(resp)
+    hint <- if (code == 401) " → TELEGRAM_BOT_TOKEN이 틀렸거나 폐기된 토큰입니다. BotFather의 최신 토큰을 Secrets에 다시 넣으세요."
+            else if (code %in% c(400, 403)) " → TELEGRAM_CHAT_ID가 틀렸거나 봇에게 먼저 메시지를 보내지 않았습니다."
+            else ""
+    stop("텔레그램 발송 실패 (HTTP ", code, "): ", out$description %||% "", hint, call. = FALSE)
+  }
   paste0("message_id ", out$result$message_id)
 }
 `%||%` <- function(a, b) if (is.null(a) || !length(a)) b else a
