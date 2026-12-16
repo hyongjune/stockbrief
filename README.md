@@ -4,6 +4,9 @@
 매일 아침에는 GitHub Actions가 같은 과정을 실행해 휴대폰에서 여는 리포트(GitHub Pages)와 알림 문구를 준비합니다.
 매수·매도 판단은 제공하지 않습니다.
 
+- 최신 리포트(휴대폰): https://hyongjune.github.io/stockbrief/
+- 날짜별 리포트: `https://hyongjune.github.io/stockbrief/reports/<날짜>_<종목코드>.html`
+
 ## 교수님 재현 방법 (API 키·인터넷 불필요)
 1. `output/StockBrief_005930.html`을 브라우저로 엽니다.
 2. 다시 만들려면 RStudio에서 `StockBrief.Rproj`를 열고 `source("run.R", encoding = "UTF-8")` → 메뉴에서 종목 선택(0 = 설정값 삼성전자).

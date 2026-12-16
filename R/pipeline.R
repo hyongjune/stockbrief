@@ -72,13 +72,13 @@ run_brief <- function(code = NULL, mode = Sys.getenv("BRIEF_MODE", "snapshot"), 
   s <- stocks[[1]]
   if (isTRUE(s$available)) {
     a <- s$audit
-    audit <- data.frame(항목 = c("종목 시세", "코스피 시세", "업종 ETF 시세", "종목·코스피 공통 거래일", "재무 지표", "재무제표 검증", "뉴스 RSS"),
+    audit <- data.frame(항목 = c("종목 시세", "코스피 시세", "업종 ETF 시세", "종목 거래일 기준 코스피 결합", "재무 지표", "재무제표 검증", "뉴스 RSS"),
       입력 = c(a$stock$raw, a$market$raw, a$sector$raw, a$stock$valid, NA, if (st$ok) nrow(st$value$rows) else NA, NA),
       제외 = c(a$stock$invalid + a$stock$cutoff, a$market$invalid + a$market$cutoff, a$sector$invalid + a$sector$cutoff,
-             a$unmatched_stock, a$finance_missing, 0, NA),
+             sum(!is.finite(s$prices$adj_m)), a$finance_missing, 0, NA),
       사용 = c(a$stock$valid, a$market$valid, a$sector$valid, a$common, NA, if (st$ok) nrow(st$value$rows) else NA, NA),
       규칙 = c("기준시각 이후·결측·OHLC 불일치·음수 거래량·중복 거래일 제외", "같은 규칙", "같은 규칙, 결측은 NA로 결합",
-             "날짜 내부 결합", "연간 확정치만 사용", if (st$ok) paste(st$value$checks, collapse = " / ") else st$error,
+             "종목 거래일에 왼쪽 결합 · 지수 결측일은 시장 비교만 NA(제외 열 = 지수 결측일 수)", "연간 확정치만 사용", if (st$ok) paste(st$value$checks, collapse = " / ") else st$error,
              if (isTRUE(a$news_ok)) "최근 7일·유효 링크·중복 제목 제외" else "조회 실패"), check.names = FALSE)
     research_rows <- do.call(rbind, lapply(names(s$research), function(k) {
       items <- s$research[[k]]$items
