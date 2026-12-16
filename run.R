@@ -1,0 +1,15 @@
+# StockBrief · 관심 종목 하나를 골라 수집 → 전처리 → 지표 → 해설 → HTML까지 한 번에 실행
+#   RStudio: StockBrief.Rproj를 열고 source("run.R", encoding = "UTF-8")  (종목 메뉴가 뜸)
+#   터미널:  Rscript run.R 005930 snapshot   (키·인터넷 없이 저장 자료로 재현)
+#            Rscript run.R 005930 live       (인터넷에서 새로 수집)
+args <- commandArgs(trailingOnly = TRUE)
+file_arg <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE))
+roots <- unique(c(getwd(), if (length(file_arg)) dirname(normalizePath(file_arg[1]))))
+roots <- roots[file.exists(file.path(roots, "R", "load.R"))]
+if (!length(roots)) stop("StockBrief 프로젝트 폴더에서 실행하세요.")
+setwd(roots[1])
+source("setup.R", encoding = "UTF-8")
+source("R/load.R", encoding = "UTF-8")
+mode <- if (length(args) >= 2) args[[2]] else Sys.getenv("BRIEF_MODE", "snapshot")
+result <- run_brief(if (length(args)) args[[1]] else NULL, mode)
+if (interactive()) try(utils::browseURL(result$path), silent = TRUE)

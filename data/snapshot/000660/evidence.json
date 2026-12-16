@@ -1,0 +1,406 @@
+{
+ "code": "000660",
+ "research": {
+  "press": {
+   "status": "최근 7일 Google 뉴스 · 매체별 최대 2건 · 10건",
+   "items": [
+    {
+     "id": "N1",
+     "title": "SK하이닉스, 미국에 빅테크 전담조직..김종환 미래기술연구원장 승진",
+     "source": "한국정경신문",
+     "published": "2026-12-03 14:47:41",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE94TnZiZC0wRzR5N3hSS1VaRTRibXd0S1ludjFHZlVROWNtdWNTank2X1BrWkNKcmZrZXhURmVUZXJYOW9jYnEtQjVCMy1Fb0ZqR3c?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N2",
+     "title": "SK하이닉스, 조직 개편 및 인사 단행... 내년 2월 용인 1기 팹 오픈 대비",
+     "source": "경기일보",
+     "published": "2026-12-03 14:42:48",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SX3hBdUJ4ek90T2VuUVp2WFpLejdiZ3FxN09GcldERTJpeTlxWVRzTEFDSjBOR3FFR2FRZjFVQ3M4NVZCNGctQnlOejZqbVBqTy1LakZYMU1xTFE?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N3",
+     "title": "SK하이닉스, 빅테크 고객별 전담 조직 신설…맞춤형 메모리 강화",
+     "source": "뉴스토마토",
+     "published": "2026-12-03 14:40:56",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qYUtIUGV1U2tYaDFSNHg4VXM3RkE3NUVzOFdkV2tnQlVmbTVQWXE5Tm9IOWlsaDZSbS1PS21pVG9PVmR3bERJWUhQNS1SN3ZpRUtaTmRWRFV5MFVCTTUxMw?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N4",
+     "title": "SK스퀘어, AI·반도체 투자 중심 개편⋯\"SK하이닉스와 핵심인력 교류\"",
+     "source": "아이뉴스24",
+     "published": "2026-12-03 14:40:34",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43NUhlRWZqRWJPV3VnTjkyOHNwZWxOZG0wUzE4dERpQzh5dE80TkpORVFycUQ2Z0ZyVG96WXVmQ2NOck9nMlRTUVNDSQ?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N5",
+     "title": "IFA CEO, SK하이닉스에 러브콜...반도체·로봇 영역 확대",
+     "source": "지디넷코리아",
+     "published": "2026-12-03 14:38:28",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kTG5nUEhleDNDcmJOLU9YaWpFUUNoZm9WSUlXVW1jSVd5VENfRlczRExieFpINHg4M2xFMzdUakNKU2JjYmtpSldjREExQWNzNjhLck93?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N6",
+     "title": "SK그룹, 하이닉스 중심 투자·AI 인프라 조직 재편",
+     "source": "인베스트조선",
+     "published": "2026-12-03 14:37:00",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jZEtRUndXcHV3TkRJNmMzN2N1OWpnQXZ3Vng5S2xaWTc5WFhhS242eWtJYXkyNGt3TDhUR0dQRF94b3hZSWhvTjRuQ241dnFQTlBCeS1PZndHRlUzcGNvaXhvX2M2cThFWWEySEpQdzlfUQ?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N7",
+     "title": "SK하이닉스, 2027년 조직개편·신규 임원 32명 선임…선행 R&D·용인Fab 조직 신설",
+     "source": "BBS불교방송",
+     "published": "2026-12-03 14:35:41",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HMGw2R0FaSVNHUTA4T1gzUGgxRXZUVDctMzBGWWpmTDRXZk9Ha3Z1SUVWOEx2eDlsWlhKTHJhTFJDTnFsYjhPcTRVYmgzT3lyRjBMRXh5OThpX2hxd3NXUjlVRzg4MmZBbmVr?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N8",
+     "title": "SK스퀘어·SK하이닉스, 투자 수장 맞교환…AI·반도체 투자 강화",
+     "source": "아시아투데이",
+     "published": "2026-12-03 14:35:19",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80VngySFZ3TG96a3RXdG9QN08zbF8wRFdLZzdVeUh2U3JPTklScUZldnU0ZjJmdGRBUURvdGd4MVF1RmtBQzFqNi1ldmpiT0dEM1RGSFpYQlR0OEhqaW5GQkpYbWVOZk04WXpYRGp3?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N9",
+     "title": "SK하이닉스, 글로벌 빅테크·거점 중심 조직개편…임원 32명 선임",
+     "source": "민주신문",
+     "published": "2026-12-03 14:34:27",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XTkIwUkpVcUl2ZFVpbEI0VWY3M0Nmb1JINzBUanhfbkk4cGc4VEd4WDJDNFl1QmNXY1JjV004WXhZLTFPYy1IeXlveTJCTk5iS0lZeFpCOWpzTU9XS3pScGc5UkcyeE3SAWtBVV95cUxPdTRjb0NnTXNBdWsyRzhMd3l4Mm1WemJidGNEckgwdW84WjlBTzdiOVhSazZsN2Fsa2U4Yjk4OTBCbGdDdl80YXNEVU00YzV5LThyR2RlWGtTUGxFVkZfVGQwTEVSUFBwMkMzVQ?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N10",
+     "title": "SK하이닉스, AI 시대 맞춰 조직 재정비…미래 성장 강화",
+     "source": "뉴스투데이",
+     "published": "2026-12-03 14:31:00",
+     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XSE85Q2RUTGt3dWxzM3JMcmZubk1JYktmemY0TE9SUzhpclJ5WXktQTNyTk53MF9EQ21sVUdwZFdIeS1TUXBjbUFFdERTTFVralZmTl9pWldsX1AxRVE?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    }
+   ]
+  },
+  "foreign": {
+   "status": "최근 7일 영어권 뉴스 검색 · 8건",
+   "items": [
+    {
+     "id": "F1",
+     "title": "Samsung Electronics, SK hynix to maintain strong earnings even if AI investment slows: KIS",
+     "source": "The Korea Times",
+     "published": "2026-12-03 14:34:03",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQS12bUlaa01iRWQ1ZW04djVpOVAweGJPQnJTSjY0aklIR2dDajFSUmZYNEJpb0dCZmpKcDR1NEttM2JYS0cyYWF1NkNaa2V2QlJobWRhMVNqemZUbmdXMzhpalVMMDhhTEpJTTVLWWlnMWg4QVBMS2NfMlE4aHZHY3I3TWVqc0ZKRFNvQzY3ZXJfU0dOZ2wwTmlEVG5RQUdUWGhQckpIbUFObjlLVnFKcDJNaDluWWxOOXE2a0M0TU5lN3pLbFlKaG9FRVNDYkdN0gHWAUFVX3lxTE5pcDlYQjdjbnd2RlBELUlsZjF0RWdDd3RwVV82UFJIaDJtdGZ2dWZDM1kzOHByX3o0RE91cU5zN0ZRaEs4aGJHSGpuMWRGWmFEN1V5R1hzczlIbGMybWZhbG16R1FnMHQ4SVdqanV5bWFnM21PLTc3U2d2UF9PaEl4eE1ock92NnJsdHd3TmtITzBTX1hiUkR4dGtSc3ZhYVpYblFpVnRDOWUwWEJjVTVyamEwVjR1N0RxbG1zdTIwOVByd21vUHFDSVRidUI3LTJ0b1Uta0E?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F2",
+     "title": "SK Hynix Creates Global AI Hub Organizations; Promotes 32 Executives, Including 5 Born in the 1980s",
+     "source": "BigGo Finance",
+     "published": "2026-12-03 14:25:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJUjhqbWZjQTZFVjd2THFPcVR6eHBVeFQwOHBvdzhiSTVxWlREZmZGOGdaTTJyT213SWJwUzBRSWJKRHNES1pSaU5RVkVRWFRrOUstaDdlazlENVpBeHlWX1poQ3EtVUZNLUY5ODRlYURDSlNyamc?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F3",
+     "title": "The earliest bears remain pessimistic! Goldman Sachs revisits institutions, detailing the current \"focus of the long-short battle\" in storage.",
+     "source": "富途牛牛",
+     "published": "2026-12-03 14:16:39",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObFd6Vkh4bG0zWnRDWlhiSjRfS2puSWlaeE1UbVpMQWlaQ05ldl9lbkx3ZWp5c3U1OVlOVUJBcWpNUEx3QzNQQjdBT09EUWQzazQwdUo4NFI5TWdOT2liZnRkRU1Tb2VzQTV3LWxNeXR2d3RoUTJhX3B3bTVlNWlweEFMZDFiMjY2RndpYnliQnRaOEkzaWtITFlQUFdsR2g4cEp0TnFfb1pyc1ROcEh0R0ZIcVJYenVFektlQXN0dFM0YkN6?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F4",
+     "title": "SK hynix Sets Up Dedicated Teams for Each U.S. Big Tech Client",
+     "source": "Seoul Economic Daily",
+     "published": "2026-12-03 14:11:00",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdzNtQ3ptZUR0NVlWeFFnYTA5RF9La2VfenZVVjRKcjRNeTB3a3Rkby1idDZfNTNGTy15UTBuNlRpWEhhbzI0Vmk3Q0hodEV2dWI0Ry1hZHJvOHdBMFBqcnRBWmplNWZfVVFJODhueF9qQzI2dDJvOURRNFJ1bkNEUTRyQjhjZlNBdUZSR0JQdWtiOTJSc3JwbVcwRW9mN21tclUzNGpn?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F5",
+     "title": "SK Group Appoints 112 Executives in 2027 Restructuring",
+     "source": "조선일보",
+     "published": "2026-12-03 14:03:45",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYkZhOE52NzM4RWc0NmFNUE9hTlUybk5ZUlBlX3V3LWNCUVJMQUVjOWdHTzQ3ODFNQTlYcXB3SGZhZkpCMUNjbGQ4d2RseDllaVlWTm82OWRlbHNHdTNYXzZ2SlRlNGJVMHRITFZ1RU5remhPMkRrSk53T0hPQlRkMzRiNVl5d2Jy?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F6",
+     "title": "SK hynix to Place R&D Organization at Global AI Hub… Intensifies Close Ties with Big Tech",
+     "source": "머니투데이",
+     "published": "2026-12-03 14:01:16",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jZldwOUJBdUJVblFBaHp3MDN2dTlzdEI0MGUwV19kVmZtUUtxTHMxX0NDVXgwMF9OQnZ2dndmSUZ1Snd4UWNJU3RrN29uS0lTRnJHME9aNzBBUndCdE15LWdncHVjRGxaelQ3ZTV1TVg?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F7",
+     "title": "SK Selects 112 Next-Generation Leaders… Establishes New Units Including SK hynix AI R&D Center",
+     "source": "머니투데이",
+     "published": "2026-12-03 13:16:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbTdpSEp6VFNBdlJiYnNfUkszRGdBby11U0RxYXVKVnJSMHFtY2wwZkROYXhfUlVZVm01RXdMMm8xQV81VlBGT0dZdGVka00xVzd3aUk0d3ZjN19fTklWejIyajdmMEdXRzZLd3JGR3Q?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F8",
+     "title": "Kospi Jumps 3.35%, Reclaims 5,500 as Samsung Electronics, SK Hynix Rise",
+     "source": "bloomingbit",
+     "published": "2026-12-03 12:54:06",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lS2pMSFRBeVBlZC1VR2xQWTdudWZ3OXh4RzEtMkdTT3h1U2hBbUEyaVlFS0t6X010ZEtRZy1nVERvbUx5QURGTnhJMUNaWHhlM0kxWA?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    }
+   ]
+  },
+  "official": {
+   "status": "최근 45일 회사 도메인 검색 · 6건",
+   "items": [
+    {
+     "id": "O1",
+     "title": "1TB SK Hynix PC801 NVME",
+     "source": "SK hynix",
+     "published": "2026-12-03 11:43:11",
+     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0WDh4ZjA0UTVVTXBxYmdNakFFWUJLRmtmdlRUQTJYSGxaY1JObEFlcnFqWGswczg2V1laV3R2MlNJYUxfZVJzck1mOE90R1Bfd3I5MFlFc25qOE42ZWRJQ2MzLUJ3NGFGU3FvRg?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    },
+    {
+     "id": "O2",
+     "title": "HBM3 - SK hynix",
+     "source": "SK hynix",
+     "published": "2026-12-03 04:23:50",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43WHJJWmMzbnpoQkZMMXczQU5PU3FBdmpIT1dMWndLT2o3QkxHSl91TU1fUjFqMmdsT1V4RnJ4MC1wSG9DemIzRGltSDlGTk9xVzNCMUM2QUxzYmdTbDdxWDdTZw?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    },
+    {
+     "id": "O3",
+     "title": "Dry Cleaning for Attack Free Poly Si Removal Process",
+     "source": "SK hynix Research",
+     "published": "2026-12-02 11:40:10",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUJGZUM3aHNSQ0JLa0duLUUxTjdMQmFLbXpGTXpCVzEzNVB2UW9BaENNZFQ1dkJESFhuWjQxcWQ5UTFtbGVrNndLN3QtM29NQXFZNFFBbEQ4RUFacmdMWmxRUWJmUGMtaWEwS2E0d2FjQ0oxdWJ4SnRuMlFvV08xeFNPbThSSzYxUzNzSnRtdUZCalh5X3pIbmJTUTZ0eDVNTG4yeDA4MHEzLUtlLTdr?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    },
+    {
+     "id": "O4",
+     "title": "H5AN8G6NDJR-XNC Datasheet - SK hynix",
+     "source": "SK hynix",
+     "published": "2026-12-01 14:47:13",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52ZjhEWE9OMmVKMmNOcTM2NEx1U1RTNDdCZ1pfRFVwcks2alphVUYtaEhBalEyZDBHTlJ2Q2d4bWlkVWZPSWlBUnhHNFBud01GOVc4TU94alRwdGhuckotZ2tlM1FTaHlNR0xNa2R5ZFk5OHRl?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    },
+    {
+     "id": "O5",
+     "title": "SK하이닉스 Talent Portal",
+     "source": "SK hynix",
+     "published": "2026-12-01 04:00:10",
+     "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB3VklhU2xtVV96czlOMFY2WGdIZmxoaVpnd3luZmFESEFQd1BZTUdmQlE0aDhYbWEyRHBIMjlRWFQ?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    },
+    {
+     "id": "O6",
+     "title": "“Building the Future AI Ecosystem Around Memory”: SK hynix Presents Its Technology Vision at Supercomputing 2026",
+     "source": "SK hynix",
+     "published": "2026-11-20 17:00:00",
+     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mak1RUW9QS2pkNzJ0RUVyZFc5VzFlYzZDcWR4M1d0NHJjc2o0aS1oXzU0cWVjSEt2SXlMQUQzMnBqMHg0TEI3NnlIejRGS0NLU1BiY1lxaHE3d2xUanRBSQ?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    }
+   ]
+  },
+  "community": {
+   "status": "네이버 공개 종목토론 목록 · 10건",
+   "items": [
+    {
+     "id": "C1",
+     "title": "오늘 최고네요",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:36",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433311094",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C2",
+     "title": "6일동안 너무 급등했다",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:29",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433311079",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C3",
+     "title": "하이닉스 ADR은 호재 떳네여",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:22",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433311068",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C4",
+     "title": "아이고 135에 팔라니께",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:14",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433311060",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C5",
+     "title": "★ SK하이닉스: 자사주 1일 9000억원씩 매수: 폭등가능",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:05",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433311046",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C6",
+     "title": "뒷심부족",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:52:58",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433311031",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C7",
+     "title": "개미들 꼴깝떨면 무조건 폭락",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:52:51",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433311019",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C8",
+     "title": "곧 퍼질것같은데...",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:52:33",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433310989",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C9",
+     "title": "요즘은..",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:52:13",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433310952",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C10",
+     "title": "하루도 안빼놓구",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:52:11",
+     "url": "https://m.stock.naver.com/domestic/stock/000660/discussion/433310947",
+     "excerpt": "",
+     "detail": "제목"
+    }
+   ],
+   "detail": ""
+  },
+  "dc": {
+   "status": "디시 한국 주식 갤러리 최근 7일 제목 표본 · 2건",
+   "items": [
+    {
+     "id": "D1",
+     "title": "3분기 낸드 시장 매출 25% 증가… 삼성전자·SK하이닉스 1·2위",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-02 19:36:23",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4029388&s_type=search_subject&s_keyword=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "D2",
+     "title": "SK하이닉스 GTC 2026: 메모리 중심으로 패러다임 전환",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-02 10:52:56",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4026045&s_type=search_subject&s_keyword=SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    }
+   ]
+  },
+  "analyst": {
+   "status": "네이버 공개 리서치 목록 · 5건",
+   "items": [
+    {
+     "id": "R1",
+     "title": "HBM 하나로 시가총액 설명",
+     "source": "iM증권",
+     "published": "2026-11-04",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97571",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    },
+    {
+     "id": "R2",
+     "title": "메모리 가격 상회로 실적 상향",
+     "source": "하나증권",
+     "published": "2026-10-29",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97256",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    },
+    {
+     "id": "R3",
+     "title": "3Q26 Review 변함없는 방향성",
+     "source": "교보증권",
+     "published": "2026-10-29",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97251",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    },
+    {
+     "id": "R4",
+     "title": "4Q26 예상 영업이익 118.2조원",
+     "source": "유안타증권",
+     "published": "2026-10-29",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97245",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    },
+    {
+     "id": "R5",
+     "title": "여전히 강력하다",
+     "source": "SK증권",
+     "published": "2026-10-29",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97241",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    }
+   ],
+   "detail": ""
+  }
+ }
+}

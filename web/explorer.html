@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StockBrief | 관심 종목 심층 브리핑</title>
+
+<style>__EXPLORER_CSS__</style></head>
+<body>
+<header class="top"><div class="shell topin"><span class="brand">STOCKBRIEF</span><span class="toplabel" id="reportMeta">저장 미리보기</span></div></header>
+<main class="shell">
+<header class="hero"><div><p class="meta" id="stockMeta">005930 · KOSPI</p><h1 id="stockName">삼성전자</h1><p class="descriptor" id="stockDate"></p></div><div class="stats" aria-label="핵심 시장 지표"><div class="stat"><span>종가</span><b><span id="heroPrice">195,500원</span></b></div><div class="stat"><span>전일 대비</span><b class="positive"><span id="heroDaily">+1.19%</span></b></div><div class="stat"><span>최근 20거래일 수익률</span><b class="negative"><span id="heroMomentum">−10.32%</span></b></div></div></header>
+<div class="picker"><label for="stockSelect">관심 종목</label><select id="stockSelect"></select><button id="watchToggle" type="button" aria-expanded="false" aria-controls="watchOverview" hidden>종목 비교</button><span id="runNote" class="small"></span></div>
+<div id="watchOverview" class="card tablewrap" hidden><table><thead><tr><th>종목</th><th>실제 종가</th><th>전일 대비</th><th>20거래일 수익률</th><th>20거래일 코스피 대비</th></tr></thead><tbody id="watchRows"></tbody></table></div>
+<nav class="nav" aria-label="리포트 목차"><a href="#overview" aria-current="location">오늘의 브리핑</a><a href="#market-chart">실제 시세</a><a href="#macro">거시·해외</a><a href="#issues">이슈 검증</a><a href="#news">기사 비교</a><a href="#analysts">증권사</a><a href="#community">커뮤니티</a><a href="#summary">자료 요약</a><a href="#watch">다음 확인</a><a href="#stats">재무·백테스트</a><a href="#sources">출처</a></nav>
+<section id="overview" class="overview" aria-label="오늘의 브리핑">
+<article id="stockSummary" class="card lead"></article>
+<article class="card key-brief"><h3>가격과 시장 비교</h3><dl id="companyStats" class="keydata"></dl><p class="small">종가 기준. 변동성은 20거래일 연율화, 최대낙폭은 60거래일 기준.</p></article>
+</section>
+<section id="market-chart"><div class="head"><h2>실제 주가와 시장 지수</h2><small>가격과 지수는 각자의 축으로 비교</small></div>
+<article class="card">
+  <div class="chartbar"><div class="series" id="periodButtons" aria-label="표시 기간"><button type="button" data-days="20">20일</button><button type="button" data-days="60" aria-pressed="true">60일</button><button type="button" data-days="120">120일</button><button type="button" data-days="250">250일</button></div>
+  <div class="chart-options"><label><input type="checkbox" id="useMA20" checked>20일 평균</label><label><input type="checkbox" id="useMA60">60일 평균</label></div></div>
+  <dl id="quoteReadout" class="quote-readout" aria-live="off"></dl>
+  <figure class="chart prochart"><div class="chart-scroll"><div class="chart-track"><svg viewBox="0 0 960 367" id="marketSvg" aria-labelledby="chartTitle" role="img"><title id="chartTitle">실제 주가, 거래량, 시장 지수</title></svg>
+  <div class="date-control"><label class="sr-only" for="chartDate">차트 거래일 선택</label><input id="chartDate" type="range" min="0" max="59" value="59"><div id="chartAxis" class="chart-axis" aria-label="차트 날짜"></div></div></div></div>
+  <figcaption class="date-caption"><div class="date-tools"><button id="prevDay" type="button" aria-label="이전 거래일">‹</button><label for="chartCalendar" class="small">거래일</label><input id="chartCalendar" type="date"><button id="nextDay" type="button" aria-label="다음 거래일">›</button></div><p class="small" id="rangeReadout"></p></figcaption></figure>
+</article></section>
+<section id="macro"><div class="head"><h2>거시경제 · 해외 산업 · 경영</h2><small>지표별 관측일과 기사 발행일</small></div><div class="twocol" id="macroItems"></div><div class="twocol ready" id="internationalResearch"></div><div id="edition-global" class="ready edition-detail" hidden></div></section>
+<section id="issues"><div class="head"><h2>이슈별 교차 검증</h2><small>관측된 수치 · 출처의 해석 · 확인할 자료</small></div>
+<div class="card tablewrap"><table><thead><tr><th scope="col">쟁점</th><th scope="col">확인된 자료</th><th scope="col">해석과 확인 항목</th></tr></thead><tbody id="issueRows"></tbody></table></div>
+<div id="crossAnalysis"></div><div id="edition-issues" class="ready edition-detail" hidden></div></section>
+<section id="news"><div class="head"><h2>기사 비교</h2><small id="researchTiming"></small></div><div class="twocol" id="pressResearch"></div><div id="edition-news" class="ready edition-detail" hidden></div></section>
+<section id="analysts"><div class="head"><h2>증권사 리포트 비교</h2><small>증권사별 논점과 원문</small></div><div id="analystResearch"></div><div id="edition-analysts" class="ready edition-detail" hidden></div></section>
+<section id="community"><div class="head"><h2>커뮤니티 의견 비교</h2><small>각 게시판에서 확인한 공개 표본</small></div><div class="twocol" id="communityResearch"></div><div id="communityCompare"></div></section>
+<section id="summary"><div class="head"><h2>자료 요약</h2><small id="summaryStatus">공개 자료와 관측 지표 기준</small></div>
+<div id="cachedAi" class="card twocol"></div></section>
+<section id="watch"><div class="head"><h2>다음에 확인할 것</h2></div><div id="watchItems" class="card"></div><div id="edition-watch" class="ready edition-detail" hidden></div></section>
+<section id="stats"><div class="head"><h2>재무·백테스트</h2><small id="statementNote"></small></div><div id="statementTables"></div><div class="twocol ready" id="secondaryEvidence"></div></section>
+
+<section id="sources"><div class="head"><h2>출처와 수집 상태</h2><small>선택 종목의 원문과 조회 결과</small></div><div id="activeSources" class="card"></div></section>
+<footer class="footer">시세 · Yahoo Finance / 연간 지표 · NAVER 증권 / 재무제표 · 회사 분기보고서(연결) / 뉴스 · NAVER 증권 종목 뉴스·Google 뉴스 / 리포트 · NAVER 증권 리서치 / 커뮤니티 · 네이버 종목토론실·디시 / 거시 · FRED. 매수·매도 판단은 제공하지 않습니다.</footer>
+</main>
+<script type="application/json" id="briefData">__EXPLORER_DATA__</script>
+<script>__EXPLORER_JS__</script>
+</body></html>

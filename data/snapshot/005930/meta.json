@@ -1,0 +1,22 @@
+{
+ "code": "005930",
+ "collected_at": "2026-12-03 14:53:34",
+ "price_collected_at": "2026-12-03 14:53:34",
+ "macro": [
+  {
+   "label": "원·달러 환율",
+   "unit": "원",
+   "url": "https://fred.stlouisfed.org/series/DEXKOUS",
+   "value": 1343.12,
+   "date": "2026-11-23"
+  },
+  {
+   "label": "미국 10년 국채 금리",
+   "unit": "%",
+   "url": "https://fred.stlouisfed.org/series/DGS10",
+   "value": 5.06,
+   "date": "2026-12-01"
+  }
+ ],
+ "note": "2026-12-03 실행 결과(Body_Fix 미리보기)에서 옮긴 저장 자료. 게시글·기사 본문은 이 시점에 확보되지 않음."
+}

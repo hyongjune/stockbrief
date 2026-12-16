@@ -1,0 +1,442 @@
+{
+ "code": "005930",
+ "research": {
+  "press": {
+   "status": "최근 7일 Google 뉴스 · 매체별 최대 2건 · 10건",
+   "items": [
+    {
+     "id": "N1",
+     "title": "갤럭시 기본 앱 속으로 들어온 넥슨 게임…삼성전자, ‘플레이커넥트’ 최초 공개",
+     "source": "경기신문",
+     "published": "2026-12-03 14:43:09",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1alpKQ2ZCQXVXZzJnMEF1R012Rnh3ZlcxRFluV1FiU2JMNVBkNVY3NkRVSXdwY3NFTkdHNHJFMG5IV1ZsbkJTREVZcjYwdEhBUDJjRDJZUVhfcFhvVVFCd1ZR?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N2",
+     "title": "삼성전자, CES 앞서 단독행사 '더 퍼스트 룩' 연다",
+     "source": "디일렉",
+     "published": "2026-12-03 14:39:39",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzZnhscW1helV4MDRucHRfb3RUYWhVZGJTQ3h5NUZlNG05LVBFYU13Z2E1a1lublFnNWZVX0V6UTk2SktROGZkRkZzZ0xWVkNQWVd5SkJLaldsOExZVTkwSVJfc3hFZw?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N3",
+     "title": "삼성전자 ’투자·파운드리’ 쌍끌이 적중…유클리드 AI 칩, 10주 만에 LLM 구동 성공 By The Guru",
+     "source": "Investing.com 한국어",
+     "published": "2026-12-03 14:37:00",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbnpiTnVaNHN3b1FXeWFDdjVhRDJVZWtTY3VET09CUUlsRGJDaHNKUG5oWnpBYW9FVUdmczNZZzlBNlR5MWlmbHA4Vjl1eVZYVVoyVUxXTDRtUEJyQlZWd21fNzVSemNQdW5MT0lIOFk?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N4",
+     "title": "삼성전자, '더 퍼스트 룩 2027' 개최 外",
+     "source": "톱데일리",
+     "published": "2026-12-03 14:33:00",
+     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WUl9FeGxvZjEycUdIemVwSmxiZjRQOVVUa01LYnhaMjYyVFY1bmxOMXRyVGEzY3ZsOTRIdEVVNWZSX1BTbXIyT0l6cTNKREVh?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N5",
+     "title": "[현장] 삼성전자 \"플레이커넥트 기본 기능 무료…게임 데이터 별도 활용 안 해\"",
+     "source": "www.ebn.co.kr",
+     "published": "2026-12-03 14:21:03",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XNUhVMFk5MldjVE4yM0N5dm9TSExYbE1SZFBDRnJuQ0Q2dXRRSG9yV0JfOEp5bWxYemhLREkwaV82QWtzLVRCc0pzQ0pxN3FtUWt5d293NGo1M3V1QUVRNzJCeDZXcTJW?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N6",
+     "title": "IFA CEO, 삼성 가전 전략 작심 비판…SK하이닉스엔 러브콜",
+     "source": "전자신문",
+     "published": "2026-12-03 14:14:22",
+     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zUGx6Q1dMUlk3ZW5sb2M2UHFWVlhqdlpoV0ZxTWVsTVdEeVA3NzI5QWN6c1dENzJOZGtoaXAyNlkzYWRzOFh6OTRPMDJOQQ?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N7",
+     "title": "삼성전자, 넥슨과 ‘플레이커넥트’ 공개...갤럭시 앱으로 소통·일정 확인",
+     "source": "우먼타임스",
+     "published": "2026-12-03 14:04:52",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PZ1lsR1o3NnZhMEdWVUNJT0FFNFVlcFFQUnQwQUxEdjRBU0hoZjRkMmFyWEVfMHhDSG5jU3l3Qi1uamZSaW1hTHFCa3N2aDlUT056NlNYajByb2RXS2dlMTFQUlJFWEg0MmhIUTJJembSAXRBVV95cUxOTE93WUJGTGthS1lUcW9Fb1hVU3FYdVBvaERYZGcySWdSbFdSb2lxYVRBbUlNYUVOUnZBR01kYnZJdUw5cUhyaHN2bUNEcmpWLWNjZXUxZ3R1bmd6MTdpZ0tLTS1WY2MzdVJtUFp2OHVSNnI2aw?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N8",
+     "title": "삼성전자, 내년 CES '더 퍼스트룩'서 신기술·사업 전략 소개",
+     "source": "주간한국",
+     "published": "2026-12-03 13:50:18",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3eVNrT3BUQ2ZYZ1RhS2ViVnNlbWtnd3dLU3R1R1YxTzNuZU5SVko0bWtNNHc1SkxiMWlfd2U0QWg0QUZqdHJzQllpc29ubU1vYmpLNmpQZm52SEt4Q1pnT0lscWNPZTRha1hXY3JqZW_SAXRBVV95cUxOVy1Obk5ZNG1uT2lrMDZHNTYwUTF0LVpKNlBZX2tiSWoxX2lNOXZlaGl1ZU5zajNVLVpGbDRIMFptamhjOHhZUFFoVkRDOG1GU09jeGdBa1l3OVlQVEV2clZfRkVCRkJqX1duenlaSGIyQzFEWQ?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N9",
+     "title": "삼성전자, CES 앞서 ‘더 퍼스트룩’ 열고 AI TV 등 신제품 공개 예정",
+     "source": "팍스경제TV",
+     "published": "2026-12-03 13:48:53",
+     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vX1QxZFlCY284NkhBRzB6Q3VZanBRdDV2SE5qNTMycUYtMG5oRkNobHRxVVRSTnl1NktOakVoQ1FJYkRWbGlnMHAxeVBudWZoeDNyMlhCN1AtTlVlbHJ3aHlxbHNfSnM?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "N10",
+     "title": "넥슨, 삼성전자와 손잡고 ‘플레이커넥트’ 공개…게임·일상 연결",
+     "source": "서울경제TV",
+     "published": "2026-12-03 13:47:01",
+     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5URE5hTHRXWFRYR2tSeFFZamlyejNfRHI0RklQbUhldFdYS2VQakdkVzNKMURGdk5HUEhzcnFpSkxsSi1hbl9MeHVOTXpsZXhqY2dmZXJhamRPU0JPVEFSdUdoYl8?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    }
+   ]
+  },
+  "foreign": {
+   "status": "최근 7일 영어권 뉴스 검색 · 8건",
+   "items": [
+    {
+     "id": "F1",
+     "title": "Samsung Electronics, SK hynix to maintain strong earnings even if AI investment slows: KIS",
+     "source": "The Korea Times",
+     "published": "2026-12-03 14:34:03",
+     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQS12bUlaa01iRWQ1ZW04djVpOVAweGJPQnJTSjY0aklIR2dDajFSUmZYNEJpb0dCZmpKcDR1NEttM2JYS0cyYWF1NkNaa2V2QlJobWRhMVNqemZUbmdXMzhpalVMMDhhTEpJTTVLWWlnMWg4QVBMS2NfMlE4aHZHY3I3TWVqc0ZKRFNvQzY3ZXJfU0dOZ2wwTmlEVG5RQUdUWGhQckpIbUFObjlLVnFKcDJNaDluWWxOOXE2a0M0TU5lN3pLbFlKaG9FRVNDYkdN0gHWAUFVX3lxTE5pcDlYQjdjbnd2RlBELUlsZjF0RWdDd3RwVV82UFJIaDJtdGZ2dWZDM1kzOHByX3o0RE91cU5zN0ZRaEs4aGJHSGpuMWRGWmFEN1V5R1hzczlIbGMybWZhbG16R1FnMHQ4SVdqanV5bWFnM21PLTc3U2d2UF9PaEl4eE1ock92NnJsdHd3TmtITzBTX1hiUkR4dGtSc3ZhYVpYblFpVnRDOWUwWEJjVTVyamEwVjR1N0RxbG1zdTIwOVByd21vUHFDSVRidUI3LTJ0b1Uta0E?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F2",
+     "title": "Samsung Electronics: Attention on DX Division Vision and Humanoid Robot Unveiling Ahead of CES 2027 Opening",
+     "source": "스타뉴스",
+     "published": "2026-12-03 14:20:35",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ25vM1BWeWdZUTJMWTBmVzRrZ3ItN21fR2NVb3BIZXltTFVEUkNTTE5VQ1Ewb0ZVRkRibjc5ZnlDaFFyX1JfVWIyT19yNlBYbUFoVmNWT3k0aFkxeHFEdFR3X3dXbF9BMDdRbjBmUWc2VUJQeVRDMnpwTHdoLWhkcmtmbw?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F3",
+     "title": "Samsung unveils 'PlayConnect' with Nexon, links game accounts to Galaxy apps",
+     "source": "디지털투데이",
+     "published": "2026-12-03 14:19:45",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOakl5WXR4dHoyTUJBeHFSbzNjc0h2R3VTWmllUmZteWZneExxUnlRbjY3TW51a3VWTV9KQmlUQWVFN2RkN3JWVkhSUXpDMmtXa0R1ODlQa1luTTZyTVA5S09pNmxQOF8tRkxaUjBHVnRLOG1FbTVYMWhuRTJFTGN6d294S2E4d1JvRjBtWGFVb2JSc2lPVG0zVmVSbHNJWnM2SV9hSG9TY1NZN1Z0UmFDd1FnOXFHeHJ0UjNB?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F4",
+     "title": "KOSPI Rebounds for Sixth Day, Reclaims 5,500 Level",
+     "source": "조선일보",
+     "published": "2026-12-03 14:08:05",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVVPQ29XbkNiVXpiV0ZTRkNzVXNvZHhSTHJrODNOcFM2aENhWDNkQTRUTGVkazdDWVdLbGxGVmRzVVFRQ25VQWZlcy14ai1GRUNYMWhxZ2FPVEozYUpycjF5UWtRX1dBX3hOYjYybVY0N1ZPYzRLYzZUTnVVUGRORVVTa1hQTHlnQU1hMHNR?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F5",
+     "title": "Samsung Electronics and Nexon Unveil 'PlayConnect' to Meet Friends Outside of Games : 테크/과학 : JKN",
+     "source": "재경일보",
+     "published": "2026-12-03 14:00:09",
+     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zSU9tY3VNN0p6aXBFYTJCbE1JRFA5Tzl6STg5Zl9lajlYUm9QRUtEeE5TdlBKUk44M3dKWnRoMGFGWUJSVDVWa2pMME04UlYwVGFKSHhqTmdVcU5fT1hmWXRB?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F6",
+     "title": "Samsung Electronics, NEXON Break Down the Boundary Between Gaming and Everyday Life...Expand the Galaxy Ecosystem",
+     "source": "파이낸셜뉴스",
+     "published": "2026-12-03 13:52:24",
+     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HVmVnNWZWVVlaWFZXbnVZOFhZV1lTaWdKVk8yVTNRY1BDb2pvbHJLM3l3MzNqekh4bTd1M05NSXZLb2lwM1ZMSmwyU3NJeWJVTFhieEh1Sjg?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F7",
+     "title": "Samsung wants gamers to stay in the loop even after logging off",
+     "source": "Korea JoongAng Daily",
+     "published": "2026-12-03 13:39:17",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV0ZIazBGTjRkMEZpWEVUeE8tRXF0SDAtX09ySEZQUEVVWXVSaWw2UVZ5VEZ1SFhqSldNNGdJbWV0NURHUmhFczBiR0dpUXhoY0Etb3J3RHZjWldiRHd4UXdscGNuaS1FSFdTSElkeXlzREdFX3BFU1VnOERqYms5N3J1dTRBby1GZlQxZkFZY2Y3OXhnVlE0RWtfY21kWEZPZ01pdTV1N0czbC1TQ3RwM2ZQRmhiYzg?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "F8",
+     "title": "South Korea's KOSPI Surges 3% for Sixth Straight Session, Reclaims 5,500 Level",
+     "source": "BigGo Finance",
+     "published": "2026-12-03 13:35:00",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RS2ZQbHR0M3VjQm1OdVdNc3JNWTVqcHVEakF5REE0eEhDTGptQVd3NzV6cVJyQU1SYW43UHNQclhRS2xObUEtcDFhTWVIVUltck1UWUVULUFlamJjOHE2T2tfRG5CSDNaRGRSRmZVR2czRXhzS3c?oc=5",
+     "excerpt": "",
+     "detail": "제목"
+    }
+   ]
+  },
+  "official": {
+   "status": "최근 45일 회사 도메인 검색 · 4건",
+   "items": [
+    {
+     "id": "O1",
+     "title": "Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+     "source": "samsung.com",
+     "published": "2026-12-03 09:03:02",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3NmYWJCM2hSMFhMS05RZHNUMGtnNU1MeXFGUFRZTlpDSDdNN2pPTDNHZ2k0aFJwMHhLRkpLd19YOGJ2OGJ1Z3RidUxWUG9VTk8yWVZYalMxcWxTZ251U3hZanJtNEJPc01ySUxyWFBvQVM0ZF9jblZHd05JN2ZjS2NiZ2JEVFRNUU10ZzBKWkx4eVo4TGd5RURtRllESXpWRFFNanBIblBCZ0ZFZXh4dQ?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    },
+    {
+     "id": "O2",
+     "title": "More than a quarter of Australian gamers now ‘hardcore’",
+     "source": "samsung.com",
+     "published": "2026-12-03 09:03:02",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnpmX3BlRlNoZ0xDS2FReEloQWE2OUJsTi1EQkxqUzZBQldWT3g0bFk1SVNXUzdoYnZydmE0UFZjRG1iZnliX19zVTVRMXRNclFpd3ZsY0p1Zk5YZDMtSjI1U3NjV0JOSHVEcnBXTnp6QXJFZldlQW5uU000bThySkI2eWE3bUE4?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    },
+    {
+     "id": "O3",
+     "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
+     "source": "samsung.com",
+     "published": "2026-12-03 08:00:00",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0dnSkJCaUh1b05zRjJ5cXRpZE1IcnNLWTNHT2hGcUJUdjdOdkRKd3VjTEQwbUc5OWxvcDlZdlkxdnJmRWZ5c0VYSGtfTjNVNDBIWFU3ajFfRHdzRHNGc1FXRktiREdIcUFfclBJRy1obURMYWZHeGdzRjNhNC01X3RHNzNCdWxTUGpqNXBNR0RtV3lybWJ1ZHhYNlVvS3loWHRsYzNZTzRObXhJSm5OTEFrdk9GdnM3V3p2UUFJclhkUmpr?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    },
+    {
+     "id": "O4",
+     "title": "Planning for 2027: 5 retail technology priorities to adopt",
+     "source": "samsung.com",
+     "published": "2026-12-02 22:00:56",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjJqbkNCd2Z3UmxIeHBxM1ZWTjY1cnVJVFQxblRnbjNQdEo0Q3U3R1JPRjQ5VFJhRlhZMXFORzBXYk9pdng4Rmdvd1Y5RjdwOU0xcU9OQjNGbjljOWZiSjlSMEIzYTlCOGFqNzNEMVUzZkJvOE5oSWdXZENsYW9iRUMxY0ZvUDQwcTQ4aXpIUWNfZmZYY1BoSl9vczRwWUk?oc=5",
+     "excerpt": "",
+     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+    }
+   ]
+  },
+  "community": {
+   "status": "네이버 공개 종목토론 목록 · 10건",
+   "items": [
+    {
+     "id": "C1",
+     "title": "20만에 매집굿 ㄱㄱㄱㄱㄱ",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:40",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311102",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C2",
+     "title": "걍 201000원 정리",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:37",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311096",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C3",
+     "title": "대창 자사주 매입 고고",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:34",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311087",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C4",
+     "title": "키움에서 틀어막네",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:27",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311076",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C5",
+     "title": "탈진",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:25",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311072",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C6",
+     "title": "이런 행태를 좀 안해야 하는데;;",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:09",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311054",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C7",
+     "title": "21~22 마의 구간",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:02",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311039",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C8",
+     "title": "20.1층",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:53:00",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311034",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C9",
+     "title": "얼른 파셈.. 지금 엄청 위험한듯?? ㄷㄷ",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:52:53",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311023",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "C10",
+     "title": "연짱4일상한가..검은금욜..준비..대퍽락..버블붕괴..코스피2000작업중",
+     "source": "네이버 종목토론실",
+     "published": "2026-12-03T14:52:47",
+     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311013",
+     "excerpt": "",
+     "detail": "제목"
+    }
+   ],
+   "detail": ""
+  },
+  "dc": {
+   "status": "디시 한국 주식 갤러리 최근 7일 제목 표본 · 8건",
+   "items": [
+    {
+     "id": "D1",
+     "title": "삼성전자는 씹스캠인가요??",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-03 13:47:03",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4034695&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "D2",
+     "title": "내가 부두술 해준다 삼성전자 1000원간다",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-03 13:38:25",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4034577&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "D3",
+     "title": "호로 외궈 새끼들 자꾸 삼성전자랑 삼성전기 헷갈려하는거아니냐??",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-03 13:32:47",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4034511&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "D4",
+     "title": "삼성전자 3만원간다",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-03 12:43:29",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4034006&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "D5",
+     "title": "삼성전자보다 삼전기가 더 ai대장임?",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-03 11:50:48",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4033521&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "D6",
+     "title": "3분기 낸드 시장 매출 25% 증가… 삼성전자·SK하이닉스 1·2위",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-02 19:36:23",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4029388&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "D7",
+     "title": "삼성전자 22만 물린거 언제 탈출가능하노",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-02 15:22:20",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4028022&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    },
+    {
+     "id": "D8",
+     "title": "삼성전자 너나사 됐네",
+     "source": "디시 한국 주식 갤러리",
+     "published": "2026-12-02 13:46:36",
+     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4027358&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+     "excerpt": "",
+     "detail": "제목"
+    }
+   ]
+  },
+  "analyst": {
+   "status": "네이버 공개 리서치 목록 · 5건",
+   "items": [
+    {
+     "id": "R1",
+     "title": "STRESS TEST",
+     "source": "iM증권",
+     "published": "2026-11-04",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97570",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    },
+    {
+     "id": "R2",
+     "title": "초우량 고성장 파격 세일 중",
+     "source": "미래에셋증권",
+     "published": "2026-10-30",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97383",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    },
+    {
+     "id": "R3",
+     "title": "3Q26 Review 사상 최대 실적, 메모리가 이끌었다",
+     "source": "교보증권",
+     "published": "2026-10-30",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97370",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    },
+    {
+     "id": "R4",
+     "title": "2027년 영업이익 전망치 상향으로 방향 전환",
+     "source": "하나증권",
+     "published": "2026-10-30",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97363",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    },
+    {
+     "id": "R5",
+     "title": "3Q26 Re: 추정치 추가 상향",
+     "source": "DS투자증권",
+     "published": "2026-10-30",
+     "url": "https://finance.naver.com/research/company_read.naver?nid=97356",
+     "excerpt": "",
+     "detail": "네이버 공개 리서치 목록"
+    }
+   ],
+   "detail": ""
+  }
+ }
+}

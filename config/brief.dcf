@@ -1,0 +1,9 @@
+# StockBrief 설정 (DCF 형식: 이름: 값)
+# stock: 실행할 관심 종목 코드. data/watchlist.csv에 있어야 함
+stock: 005930
+# send_time: 브리핑 준비 완료 시각 (한국 시간, HH:MM). 바꾼 뒤 Rscript tools/set_schedule.R 실행
+send_time: 08:00
+# weekdays_only: yes면 토·일 실행 안 함
+weekdays_only: yes
+# report_url: 휴대폰에서 열 리포트 주소. 비워 두면 GitHub Pages 주소를 자동 추정
+report_url:
