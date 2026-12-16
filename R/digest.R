@@ -40,6 +40,14 @@ pick_sentences <- function(text, title = "", keys = NULL, n = 2L, complete = FAL
   top <- sort(order(score, decreasing = TRUE)[seq_len(min(n, length(s)))])
   s[top]
 }
+# PDF 본문 문장에 끼어든 차트 눈금·사이드바 숫자(단위 없는 숫자 토큰, 천주, p 지수값)를 지운다.
+tidy_pdf_sentence <- function(x) {
+  x <- gsub("\\(%\\)", " ", x)
+  x <- gsub("(^|\\s)[0-9]{1,3}(,[0-9]{3})*\\s?억원(?=\\s)", "\\1", x, perl = TRUE)
+  x <- gsub("(^|\\s)[0-9][0-9,]*(\\.[0-9]+)?(천주|p)?(?=\\s|$)", "\\1", x, perl = TRUE)
+  x <- gsub("(^|\\s)[0-9]+(\\.[0-9]+)?%(?=\\s+[가-힣A-Za-z]{1,3}[가-힣])", "\\1", x, perl = TRUE)
+  trimws(gsub("\\s{2,}", " ", x))
+}
 analyst_keys <- c("목표주가", "투자의견", "매수", "상향", "하향", "유지", "전망", "예상", "추정", "실적", "영업이익", "배당", "HBM", "메모리")
 risk_keys <- c("리스크", "위험", "우려", "불확실", "둔화", "하락", "부진", "변수", "가정", "부담", "약세", "지연")
 target_price <- function(text) {
@@ -76,6 +84,8 @@ extract_key_sentences <- function(stocks) {
             risk <- pick_sentences(body, "", risk_keys, 3L, complete = TRUE, early = 0L)
             risk <- risk[grepl(paste(risk_keys, collapse = "|"), risk)]
             row$risk_sentences <- head(setdiff(risk, row$key_sentences), 1)
+            row$key_sentences <- tidy_pdf_sentence(row$key_sentences)
+            row$risk_sentences <- tidy_pdf_sentence(row$risk_sentences)
             row$target_price <- target_price(body)
             row$opinion <- opinion(body)
           } else if (category %in% c("community", "dc")) {
