@@ -35,7 +35,7 @@
 - 시각 변경: `config/brief.dcf`의 `send_time`을 바꾸고 `Rscript tools/set_schedule.R` 실행 → 변경된 workflow를 커밋.
 - 수동 실행: GitHub 저장소 → Actions → daily-brief → Run workflow.
 - 휴대폰 링크: 무료 GitHub 계정은 **공개 저장소**에서만 Pages가 열립니다. Settings → Pages → Source를 GitHub Actions로 둡니다.
-- 아침 알림: 텔레그램 봇. 처음 요구사항은 문자(SMS)였지만, 국내 문자 서비스는 2026-12-14 이후 발급 키에 고정 국내 IP를 요구해 GitHub Actions에서 보낼 수 없어서 바꿨습니다(솔라피 시험 발송에서 `OverseasAccessBlocked` 확인).
+- 아침 알림: 텔레그램 봇. 처음 요구사항은 문자(SMS)였지만, 국내 문자 서비스는 2026-12-14 이후 발급 키에 고정 국내 IP를 요구해 GitHub Actions에서 보낼 수 없어서 바꿨습니다(솔라피 시험 발송에서 `OverseasAccessBlocked` 확인). 문자는 Plan B로 남겨 두었습니다. 해외 IP 예외 승인 후 `relay/README.md` 순서로 다시 켭니다.
 - 설정: 텔레그램 @BotFather에서 `/newbot`으로 봇을 만들고 토큰을 받습니다. 그 봇에게 아무 메시지나 보낸 뒤 `https://api.telegram.org/bot<토큰>/getUpdates`에서 `"chat":{"id":...}` 값을 확인합니다. 저장소 Settings → Secrets and variables → Actions에 `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`로 넣습니다.
 - 둘 중 하나라도 없으면(교수님 재현 환경 포함) 보내지 않고 문구만 `docs/sms.txt`, `logs/outbox/`에 남깁니다.
 - 예약 실행은 `send_time` 30분 전에 시작해 리포트를 만든 뒤 `send_time`(기본 08:00 KST)까지 기다렸다 보냅니다. 같은 날 두 번 보내지 않습니다. GitHub 예약 실행은 몇 분에서 수십 분 늦게 시작될 수 있습니다.
