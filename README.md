@@ -36,6 +36,7 @@
 - 수동 실행: GitHub 저장소 → Actions → daily-brief → Run workflow.
 - 휴대폰 링크: 무료 GitHub 계정은 **공개 저장소**에서만 Pages가 열립니다. Settings → Pages → Source를 GitHub Actions로 둡니다.
 - 문자 발송: 솔라피(SOLAPI). 저장소 Settings → Secrets and variables → Actions에 `SOLAPI_API_KEY`, `SOLAPI_API_SECRET`, `SMS_FROM`(등록한 발신번호), `SMS_TO`(받을 번호)를 넣으면 보냅니다. 키와 번호는 코드에 적지 않습니다.
+- 솔라피 문자 발송 키는 고정 IP가 필요한데 GitHub Actions에는 고정 IP가 없습니다. 실제 발송은 `relay/`의 고정 IP 서버 스크립트로 하고, 방법은 `relay/README.md`에 있습니다.
 - 넷 중 하나라도 없으면(교수님 재현 환경 포함) 보내지 않고 문구만 `docs/sms.txt`, `logs/outbox/`에 남깁니다.
 - 예약 실행은 `send_time` 30분 전에 시작해 리포트를 만든 뒤 `send_time`(기본 08:00 KST)까지 기다렸다 보냅니다. 같은 날 두 번 보내지 않습니다.
 - 시험 발송: Actions → daily-brief → Run workflow에서 '시험 문자 1회 발송'을 체크하고 실행합니다. 문구 앞에 `[시험 발송]`이 붙습니다.
