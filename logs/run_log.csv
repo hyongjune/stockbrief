@@ -1,0 +1,3 @@
+"time","stage","status","detail"
+"2026-12-16 15:43:20","build","ok","005930 시세 2026-12-14 · live · https://hyongjune.github.io/stockbrief/reports/2026-12-16_005930.html"
+"2026-12-16 15:43:20","message","ok","알림 문구 저장 logs/outbox/2026-12-16_005930.txt"

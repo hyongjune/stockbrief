@@ -1,442 +1,566 @@
 {
- "code": "005930",
- "research": {
-  "press": {
-   "status": "최근 7일 Google 뉴스 · 매체별 최대 2건 · 10건",
-   "items": [
-    {
-     "id": "N1",
-     "title": "갤럭시 기본 앱 속으로 들어온 넥슨 게임…삼성전자, ‘플레이커넥트’ 최초 공개",
-     "source": "경기신문",
-     "published": "2026-12-03 14:43:09",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB1alpKQ2ZCQXVXZzJnMEF1R012Rnh3ZlcxRFluV1FiU2JMNVBkNVY3NkRVSXdwY3NFTkdHNHJFMG5IV1ZsbkJTREVZcjYwdEhBUDJjRDJZUVhfcFhvVVFCd1ZR?oc=5",
-     "excerpt": "",
-     "detail": "제목"
+  "code": "005930",
+  "research": {
+    "press": {
+      "status": "본문 7건 / 수집 목록 8건",
+      "items": [
+        {
+          "id": "N1",
+          "title": "연속 적자 난 삼성전자 완제품 임원 600명, 내년 연봉 동결",
+          "source": "조선일보",
+          "published": "2026-12-16 15:41:00",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015727",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 19,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["3줄 요약 ㆍ2~3분기 연속 영업 손실로 12년 만에 결정 ㆍ임원 인사 승진자 규모 1년 전보다 34% 줄여 ㆍ갤럭시A 생산 축소와 3대 신성장 동력 논의 스마트폰과 가전", "TV를 만드는 삼성전자 DX 부문 임원 600여명 전원이 내년 연봉을 동결하기로 했다."],
+          "body_chars": 1238
+        },
+        {
+          "id": "N2",
+          "title": "삼성전자 ‘스마트폰·가전’ 부문 임원 전원 연봉 동결",
+          "source": "국민일보",
+          "published": "2026-12-16 15:41:00",
+          "url": "https://n.news.naver.com/mnews/article/005/0001891651",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 18,
+          "body_ok": false,
+          "body_kind": "본문 확보 실패",
+          "body_error": "Failed to perform HTTP request.\nCaused by error in `curl::curl_fetch_memory()`:\n! Timeout was reached [n.news.naver.com]:\nOperation timed out after 8002 milliseconds with 0 bytes received"
+        },
+        {
+          "id": "N3",
+          "title": "집 사면 세탁기·건조기까지…삼성전자, 美 5위 건설사에 가전 독점 공...",
+          "source": "조세일보",
+          "published": "2026-12-16 14:38:00",
+          "url": "https://n.news.naver.com/mnews/article/123/0002396305",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 6,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["삼성전자가 미국 5위 주택 건설사 메리티지 홈즈(Meritage Homes)와 가전제품 독점 공급 계약을 체결했다.", "삼성전자는 16일 내년부터 2029년까지 메리티지 홈즈가 미국 전역에 건설하는 신규 주택에 생활가전을 독점 공급한다고 밝혔다."],
+          "body_chars": 1826
+        },
+        {
+          "id": "N4",
+          "title": "[그래픽] 3분기 기업 영업이익률 18.2%…삼성·하이닉스 빼면 5.4%",
+          "source": "뉴시스",
+          "published": "2026-12-16 14:57:00",
+          "url": "https://n.news.naver.com/mnews/article/003/0014387425",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 2,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["[서울=뉴시스] 한국은행이 16일 발표한 '3분기 기업경영분석 결과'에 따르면 국내 기업의 매출액 증가율은 30.5%, 영업이익률은 18.2%로 집계됐다.", "한은에 따르면 삼성전자와 SK하이닉스를 제외하면 전산업 영업이익률은 18.2%에서 5.4%로 낮아진다."],
+          "body_chars": 220
+        },
+        {
+          "id": "N5",
+          "title": "“코스피 5000선 탈환”…반도체주 반등에 장중 저점서 200포인트 상승",
+          "source": "디지털데일리",
+          "published": "2026-12-16 14:35:00",
+          "url": "https://n.news.naver.com/mnews/article/138/0002252324",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 2,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["외국인 매도세는 이어졌지만 기관과 기타법인의 매수세가 유입되면서 장중 저점보다 200포인트 넘게 반등했다.", "이후 낙폭을 만회하고 상승 전환해 장중 저점보다 208.27포인트(4.28%) 올랐다."],
+          "body_chars": 1722
+        },
+        {
+          "id": "N6",
+          "title": "삼전닉스 반등…5천피 붕괴 뒤 회복",
+          "source": "SBS Biz",
+          "published": "2026-12-16 15:40:00",
+          "url": "https://n.news.naver.com/mnews/article/374/0000549759",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 1,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["[앵커]오늘(16일) 하락 출발한 코스피가 오후 들어 상승 전환해 5천선을 회복했습니다.", "어제(15일) 급락했던 삼성전자와 SK하이닉스가 반등하면서 지수에 힘을 실었습니다."],
+          "body_chars": 886
+        },
+        {
+          "id": "N7",
+          "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
+          "source": "한국경제",
+          "published": "2026-12-16 15:39:00",
+          "url": "https://n.news.naver.com/mnews/article/015/0005366425",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 1,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["삼성전자 시총 1000조 회복추가 긴축 우려에도 반도체", "전력株 '상승'외국인 '팔자' 기관 '사자' 코스피지수가 추가 긴축 우려에도 불구하고 인공지능(AI) 반도체 저가매수세 유입에 하루 만에 반등하며 5000선을 회복했다."],
+          "body_chars": 926
+        },
+        {
+          "id": "N8",
+          "title": "메모리 양극화 “IT는 찬바람, AI는 품귀”… D램 현물가 2개월 연속 ...",
+          "source": "매일경제",
+          "published": "2026-12-16 15:39:00",
+          "url": "https://n.news.naver.com/mnews/article/009/0005778699",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 1,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["DDR4 8Gb 7주 연속 하락DDR5도 최근 4주간 11.6%↓IT 수요 부진", "연말 재고 조정 겹쳐AI 서버용은 여전히 공급 부족 인공지능(AI) 열풍에 고공행진하던 D램 현물가격이 하락세를 이어가고 있다."],
+          "body_chars": 1203
+        }
+      ],
+      "body_count": 7
     },
-    {
-     "id": "N2",
-     "title": "삼성전자, CES 앞서 단독행사 '더 퍼스트 룩' 연다",
-     "source": "디일렉",
-     "published": "2026-12-03 14:39:39",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzZnhscW1helV4MDRucHRfb3RUYWhVZGJTQ3h5NUZlNG05LVBFYU13Z2E1a1lublFnNWZVX0V6UTk2SktROGZkRkZzZ0xWVkNQWVd5SkJLaldsOExZVTkwSVJfc3hFZw?oc=5",
-     "excerpt": "",
-     "detail": "제목"
+    "foreign": {
+      "status": "최근 7일 영어권 뉴스 검색 · 8건",
+      "items": [
+        {
+          "id": "F1",
+          "title": "Samsung Freezes Pay for 600 DX Execs After 1.6T Won Loss",
+          "source": "shattered.io",
+          "published": "2026-12-16 15:01:50",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMlBUY21ZY3J3aG9iaEJwd0ZRb3JwZnVsY194T3dLeVlJb3RRX0UzN21jQ3FoWUZqRmZ2aXhENmtWdkFWUFh1bkFuZHRjZEl4Y254S29PQmE2eXJwZUs0TjBsbDBVdFRJbmlnR3RGQVE4U3lDcUp6NUgwSVFlanBIY3B0R1FVRlZKOVNoSWsyTUxPaXBm?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F2",
+          "title": "South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix",
+          "source": "매일경제",
+          "published": "2026-12-16 14:58:03",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAzY1pQenM1NUQ5M0VSV3lpQzhVQmwzcGxaakNPTnB5QXRVWHBXQUVzN3FQVmVaeTFQal9wRXZOOTIyVklYbWhBRzgtZ1QwNms?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F3",
+          "title": "Samsung-backed Grail wins FDA approval for multicancer blood test",
+          "source": "Chosunbiz",
+          "published": "2026-12-16 14:57:00",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOelZqY0V4UkZPOWppWkozRFdPdDZzQ2U0ZlI1SEtwbElzU2NVdmh3WWxjS3dkcTdLYlU4ZS1yN0JmMlc5NWFTalRmN1N6dExneHhrRzBjV296Z3QteXYwV0NDVFVZaFEwbTU1WkVkZ2g5ZmZnaFVjS2FzTjZhbVJLRdIBlAFBVV95cUxNemxWQXc0MjkxWFotT3dUN196dTU5bm9LZk5UaGVvdHIxVThtb0dIZkpLbzZZdFkzemVCNlhlbWFxclhYbHFhdUg1d214dEI2b1Z0eGpRSVBvc0hwbXJCUWJyRGZBMlg4Z2ZGdE8tVlNLcU8zSnpzdFQzZk1NTmtCTmtMblBoeXpkazZwLWVuQ1UtNkhM?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F4",
+          "title": "Samsung Wins Exclusive Meritage Homes Deal",
+          "source": "Businesskorea",
+          "published": "2026-12-16 14:47:16",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4UnZxZjNTOThnZmVMaVk3VWd1U2Vud05fSTJkaHNuTUsyMExxVmliWVliY3ZXUmNEXzBWSEZIblpfNC01YTNQMXg1dS16SEJfeGIzR0dTLUMydnJOaXp5amlMVTkwXzVraVlKNUZueU9PQ1NB?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F5",
+          "title": "Korean Companies' Q3 Performance Hits Record High, But Semiconductor Boom Masks Weakness Elsewhere",
+          "source": "조선일보",
+          "published": "2026-12-16 14:46:01",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWJudGJXRWR5YXFpZ2MxcFJKQnVJb1A0VE1RRnFUdWxYSHBvR0RNeGhEZHdkOXZOMkR6Y2VwOEhGaHlfenB3TVcwM1lyX2RBRDhWVC1qVWppLWx5MHdRd0tHTWxLc0FtRjFTWU5jMVhqRWxrUVp6eGlJM2Q3ampjX0V3TDh0SGRQcDdJRW1n?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F6",
+          "title": "Samsung Device Experience Division's 600 execs to freeze salary next year",
+          "source": "The Korea Times",
+          "published": "2026-12-16 14:36:04",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTnNBQU1FTGRxUmtPbUpHM2xjSzZRdW1uV3o4NFhhR3JDVjNkaVh5UFhRc1dnZ1g0ejBoVWZzbEIxanc0ZDBmNkVIRm1RZjBFanNkVmotVm1iOUZ5RjZZYnlOYmJzdldNYlNjR0xsSWstR2hQMWd4X1FTQ2VkcFVBcmRxa2w0VnNSWHc3M0xQT3F6a0N5YURMNHpkcXBkeTVneG83XzlHdndQam51N1BXV19qX3RzeS1pVzVwLWRwMmRfQUFDbVYweNIBzgFBVV95cUxQQjdjLXpYRC1yUDRIM3NvRTU4aEwtbmtLZ2VGSGg1NzBuMmJ6VHYyYkt2Unh5TzJfYU42cnFuLXR6ZDhoRGM4MWh4dTBXb3RsSHJ6MVdWYXBDeWh1cnVkalpLSkRfTG9Cd1VxZ2V5eHlTQl9DT1BGcUtGTXYxR21sSUhFREIyX0kxRWx2Z2JJdWd2bW5LeDlyZHEyZXpNUXd6MXBLSHZjTDVudDQyalYwOHNQdllNSnU0NC00UmRmR3BjYUhVZi1GdVZianlMQQ?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F7",
+          "title": "South Korea's Samsung Electronics Freezes Salaries for 600 DX Division Executives as Two Straight Quarters of Losses Spur Push for Return to Profit",
+          "source": "BigGo Finance",
+          "published": "2026-12-16 14:25:00",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hSXctVWU0SHprbU9qanl1UzVUSnpoalZyWFRVZjRtaE5BME5WckxPTDBxcjljZ1gxU2x3S1V6YjFGeHRXMl8xVEl5TXhKMzM5WHpKcUZ4bFduSkNaTHBWSVZzMGlXYXllc3FXSGVqTWxrUXpMbGc?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F8",
+          "title": "Samsung Electronics DX Division to Freeze Salaries for 600 Executives Next Year to Focus on Turning a Profit",
+          "source": "재경일보",
+          "published": "2026-12-16 14:20:07",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoYzAzelVkRjRYTDBFS2lWcklNeEFPR0tpRzE5Y3h6SlBwRHNCQ1M0b1JXQTNuRFFvdV96ZnVfNmtRbWxnT1BFdWJCM010Sm1oQkJkeEh6ejVqT01rbEV1c1dR?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        }
+      ]
     },
-    {
-     "id": "N3",
-     "title": "삼성전자 ’투자·파운드리’ 쌍끌이 적중…유클리드 AI 칩, 10주 만에 LLM 구동 성공 By The Guru",
-     "source": "Investing.com 한국어",
-     "published": "2026-12-03 14:37:00",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kbnpiTnVaNHN3b1FXeWFDdjVhRDJVZWtTY3VET09CUUlsRGJDaHNKUG5oWnpBYW9FVUdmczNZZzlBNlR5MWlmbHA4Vjl1eVZYVVoyVUxXTDRtUEJyQlZWd21fNzVSemNQdW5MT0lIOFk?oc=5",
-     "excerpt": "",
-     "detail": "제목"
+    "official": {
+      "status": "최근 45일 회사 도메인 검색 · 5건",
+      "items": [
+        {
+          "id": "O1",
+          "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
+          "source": "samsung.com",
+          "published": "2026-12-16 14:00:00",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSmxvNmdKSWNEeVBMM2piYjNaNWJRZGpIc1ZiSVM2a1Q0ZnY0RW5UMkdNc3NET3lBd0VIeVNyd2VNVzZVUHNIY1lXRHpxelFDYmtmcXJzTXZEY1JKOFhVOXotU24yeTlWOHN1ZEhmenRxN1M0d0haOEJFTWI5ZHlvbXlZZm5aYzJTSkk5clh6YW1SOFdMZ0hZZHVSdklmRW1lVmRjYXZlM0tKT0oySjA3dnEtM2dWTm8?oc=5",
+          "excerpt": "",
+          "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+        },
+        {
+          "id": "O2",
+          "title": "Samsung and Meritage Homes Partner To Bring Samsung Appliances to New Homes in Select US Markets",
+          "source": "samsung.com",
+          "published": "2026-12-16 08:04:08",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQN3EzbVFJYXlJRS1Pa0lfSmNEUDdtNUVvbXN2TUhPSnRPWWFxWW1abXd2aENiS2MyOG1fVHdrN29HZV9qRGtoNmd2NmJMNTFxVG01eXhnNXRwT0JCdU91RzRMUDAzMVc4eEdMRC1FV3lnVDhBdnF6amNVYjdkcWNrZ2tJY3FtOG1UR0dta3RvN20zYmkwdkhuc2tKNUhGMVVT?oc=5",
+          "excerpt": "",
+          "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+        },
+        {
+          "id": "O3",
+          "title": "Samsung Researchers Named IEEE Fellows for Contributions to Multimedia and Imaging Technologies",
+          "source": "samsung.com",
+          "published": "2026-12-16 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRE5NOV9uZlJyLU9KWGw5YV9zVWJrcVJiclE1TXhnb2hzb3FjWmdramhyaThybmtscERnSjg0ZldWZ3lld1VTc1UtdDBfekZRZmptX2RtUHNKZDloYmlZVW85cjBOV2ppQWhZdzhJTUtzT29UX2ttWGg2ZmVQQUF1b181NGxfS2RyYXF3NzFwTUtma3dfaFYwVE1WN3h2ME84RDFCMDNFRzJ2QW1rTm80QVVTVk9YU1A5VV83dzNja3dMY052bmc?oc=5",
+          "excerpt": "",
+          "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+        },
+        {
+          "id": "O4",
+          "title": "Samsung Expands Advanced Health Features to the Galaxy Watch8 Series With One UI 9 Watch",
+          "source": "samsung.com",
+          "published": "2026-12-16 07:09:04",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbVRVZ0toRFVySU9Qb1dzQ043M0gwbDhFaWVpZy14eXVRTnZ6eV9xcFVOcmMzVmhfLWRrb1Y2ZkFIRkdmVS04Z2ZtVS1NbU53d21Ba3lRaHN1QjZhcmlvUDdSV2ZXZ1hfVm80bFFyQ2k4ekF5U2hZQ0NFZ1R6cEtRcWs0cE9GNDExYXF1UFRIRkI?oc=5",
+          "excerpt": "",
+          "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+        },
+        {
+          "id": "O5",
+          "title": "Samsung Europe Announces Galaxy S26 Defence Edition For Armed Forces",
+          "source": "samsung.com",
+          "published": "2026-12-16 02:28:07",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTmZzM2Y4TUd4eU1VLW9PUXFhNVZPalo5NWVwdWhsWUtQRkJBbVJaZWNDZGZMUzBnaWFEOS15Sm9Gak9pbld0R25Mcl9wTkdEcmF0N003M2YtWXJvMURYMU1jM19UaTZraDNMQjRCMkZYTWlXRFY4bk1fclhCb2VpSkFDNlpLRzhOOVZLV0dvRHQ5b0hFdUViclhHQ0M?oc=5",
+          "excerpt": "",
+          "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
+        }
+      ]
     },
-    {
-     "id": "N4",
-     "title": "삼성전자, '더 퍼스트 룩 2027' 개최 外",
-     "source": "톱데일리",
-     "published": "2026-12-03 14:33:00",
-     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WUl9FeGxvZjEycUdIemVwSmxiZjRQOVVUa01LYnhaMjYyVFY1bmxOMXRyVGEzY3ZsOTRIdEVVNWZSX1BTbXIyT0l6cTNKREVh?oc=5",
-     "excerpt": "",
-     "detail": "제목"
+    "community": {
+      "status": "본문 9건 / 수집 목록 10건",
+      "items": [
+        {
+          "id": "C1",
+          "title": "광주 반도체 꿈도꾸지마라",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:41:54",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942232",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "미국도 안된다고했고 국민 대부분 반대한다!",
+          "body_chars": 23
+        },
+        {
+          "id": "C2",
+          "title": "야들아 외국형아들 매수세로 돌아섰딘",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:41:34",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942202",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "쟤들도 한계가있는거다 내일부터 조금씩이라도 올라가겄다 팔사람은 팔고 엉아는 18만원 중반부터 분할매도 할란다",
+          "body_chars": 60
+        },
+        {
+          "id": "C3",
+          "title": "삼전주가는왜죽을쑤고있을까?고점38-17반토막더",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:41:29",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942197",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "첫째-- 무지비한공매세력때문..둘째..막대한잉여금소각유보방치때문...셋째..지주사의지배구조때문..용이세금등등.복합적인 리스크때문에..주가고점 반에반토막 시레기가되어부렷지... ​",
+          "body_chars": 99
+        },
+        {
+          "id": "C4",
+          "title": "왜 강남 3구가 이런 줄 알겠다",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:41:23",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942187",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "배달 오토바이 막은 청담동 아파트…경찰에 \"집회 장소도 옮겨달라 ​ ​ 오세후니를 뽑지 않나 국힘을 봅지 않나 ​ 이지역은 나만 아니면 돼 내로남불에 ​ 부동산에 미친 인간들이 사나 ​",
+          "body_chars": 103
+        },
+        {
+          "id": "C5",
+          "title": "역시나 결정적인 한 방이 빡!!,,,,,,",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:41:16",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942181",
+          "detail": "제목",
+          "body_ok": false,
+          "body_kind": "본문 확보 실패",
+          "body_error": "제목 외 공개 본문을 읽지 못함"
+        },
+        {
+          "id": "C6",
+          "title": "한시적으로",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:41:13",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942174",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "공매도금지시키고증안펀드투입시켜라 ​",
+          "body_chars": 19
+        },
+        {
+          "id": "C7",
+          "title": "축하",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:41:12",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942172",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "해뿌요 ㅋㅋㅋㅋ",
+          "body_chars": 8
+        },
+        {
+          "id": "C8",
+          "title": "악재 유출됏네요,,;;",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:40:33",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942130",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "대응해야게써요 ​",
+          "body_chars": 51
+        },
+        {
+          "id": "C9",
+          "title": "수급",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:40:24",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942120",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "외. 매도 (124만주) 개관계 매수(73만주) 개인 매수(55만주) 연개금 매도(17만주) 기타법인 매도(3만4천주) 사모펀드. 매수 ​",
+          "body_chars": 77
+        },
+        {
+          "id": "C10",
+          "title": "이게 가능하구나",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:39:51",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942078",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "대박입니다 ​",
+          "body_chars": 49
+        }
+      ],
+      "detail": "",
+      "body_count": 9
     },
-    {
-     "id": "N5",
-     "title": "[현장] 삼성전자 \"플레이커넥트 기본 기능 무료…게임 데이터 별도 활용 안 해\"",
-     "source": "www.ebn.co.kr",
-     "published": "2026-12-03 14:21:03",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XNUhVMFk5MldjVE4yM0N5dm9TSExYbE1SZFBDRnJuQ0Q2dXRRSG9yV0JfOEp5bWxYemhLREkwaV82QWtzLVRCc0pzQ0pxN3FtUWt5d293NGo1M3V1QUVRNzJCeDZXcTJW?oc=5",
-     "excerpt": "",
-     "detail": "제목"
+    "dc": {
+      "status": "본문 8건 / 수집 목록 8건",
+      "items": [
+        {
+          "id": "D1",
+          "title": "삼성전자 저점 10 고점 20",
+          "source": "디시 한국 주식 갤러리",
+          "published": "2026-12-16 15:09:18",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4106061&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "12에 사서 18에 팔자",
+          "body_chars": 13
+        },
+        {
+          "id": "D2",
+          "title": "삼성전자가 시총 1위인거 맘에 안듬",
+          "source": "디시 한국 주식 갤러리",
+          "published": "2026-12-16 13:26:02",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4105250&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "국내 반도체회사들도 영업이되고 매출이 나오는 회사들끼리 뭉쳐서 기업을 키워서단일회사로 삼성전자 ㅁ가지 따야되는거아님대체 몇십년째 탑이 삼성이 먹는거야조금 못배움...",
+          "body_chars": 92
+        },
+        {
+          "id": "D3",
+          "title": "삼성전자도 회사 쪼개면 안되냐?",
+          "source": "디시 한국 주식 갤러리",
+          "published": "2026-12-16 13:18:46",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4105205&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "내가 투자하고싶은건 삼성 메모리지 틀럭시가 아닌데",
+          "body_chars": 27
+        },
+        {
+          "id": "D4",
+          "title": "삼성전자사세요하이닉스사세요",
+          "source": "디시 한국 주식 갤러리",
+          "published": "2026-12-16 13:01:25",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4105089&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "현대차는진짜사지마세요",
+          "body_chars": 11
+        },
+        {
+          "id": "D5",
+          "title": "삼성전자 사지마세요.",
+          "source": "디시 한국 주식 갤러리",
+          "published": "2026-12-16 12:51:12",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4105024&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "매일 1% 원금 손실나는 주식에 왜 투자함?매일 한주갤에서 조롱 당하는 주식에 왜 투자함?왜 이주완인지 삼주완인지 하는 박사 타령에 질릴거 같은 주식에 왜 투자함?그냥 길가다 보면 원금 보장 + 1년 수익률 4% 적금,예금이 널려있구만,왜 미쳤다고 삼성전자를 사요?(자기소개 맞음)",
+          "body_chars": 157
+        },
+        {
+          "id": "D6",
+          "title": "삼성전자랑 하이닉스 사야 되는 이유.",
+          "source": "디시 한국 주식 갤러리",
+          "published": "2026-12-16 12:48:41",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4105006&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "하이닉스는 잘 모르겠는데 삼성전자는 지금 사도 괜찮음.진지하게 지금 사서 2년 보유하면 앵간한 예적금 이자율보다 훨씬 더 큰 수익 가져다 줄거다.반도체는 사이클 산업이니까 어느 정도 떨어졌으면 물리는 거 좀 감안하더라도 사야지.전고점은 언제나 회복한다.- dc official App",
+          "body_chars": 158
+        },
+        {
+          "id": "D7",
+          "title": "근데 삼성전자를 지금 왜삼?",
+          "source": "디시 한국 주식 갤러리",
+          "published": "2026-12-16 12:46:13",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4104989&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "아침에 샀어야지 ",
+          "body_chars": 9
+        },
+        {
+          "id": "D8",
+          "title": "삼성전자 오르는 이유 알아옴",
+          "source": "디시 한국 주식 갤러리",
+          "published": "2026-12-16 11:50:16",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4104523&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "삼전 오르는 이유가 뭐에요?궁금해서 낚시해봄빨리 댓글로 알려주기한국 주식 이야기 : 점심 맛있게 드세요 'ㅅ'",
+          "body_chars": 61
+        }
+      ],
+      "body_count": 8
     },
-    {
-     "id": "N6",
-     "title": "IFA CEO, 삼성 가전 전략 작심 비판…SK하이닉스엔 러브콜",
-     "source": "전자신문",
-     "published": "2026-12-03 14:14:22",
-     "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zUGx6Q1dMUlk3ZW5sb2M2UHFWVlhqdlpoV0ZxTWVsTVdEeVA3NzI5QWN6c1dENzJOZGtoaXAyNlkzYWRzOFh6OTRPMDJOQQ?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "N7",
-     "title": "삼성전자, 넥슨과 ‘플레이커넥트’ 공개...갤럭시 앱으로 소통·일정 확인",
-     "source": "우먼타임스",
-     "published": "2026-12-03 14:04:52",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PZ1lsR1o3NnZhMEdWVUNJT0FFNFVlcFFQUnQwQUxEdjRBU0hoZjRkMmFyWEVfMHhDSG5jU3l3Qi1uamZSaW1hTHFCa3N2aDlUT056NlNYajByb2RXS2dlMTFQUlJFWEg0MmhIUTJJembSAXRBVV95cUxOTE93WUJGTGthS1lUcW9Fb1hVU3FYdVBvaERYZGcySWdSbFdSb2lxYVRBbUlNYUVOUnZBR01kYnZJdUw5cUhyaHN2bUNEcmpWLWNjZXUxZ3R1bmd6MTdpZ0tLTS1WY2MzdVJtUFp2OHVSNnI2aw?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "N8",
-     "title": "삼성전자, 내년 CES '더 퍼스트룩'서 신기술·사업 전략 소개",
-     "source": "주간한국",
-     "published": "2026-12-03 13:50:18",
-     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3eVNrT3BUQ2ZYZ1RhS2ViVnNlbWtnd3dLU3R1R1YxTzNuZU5SVko0bWtNNHc1SkxiMWlfd2U0QWg0QUZqdHJzQllpc29ubU1vYmpLNmpQZm52SEt4Q1pnT0lscWNPZTRha1hXY3JqZW_SAXRBVV95cUxOVy1Obk5ZNG1uT2lrMDZHNTYwUTF0LVpKNlBZX2tiSWoxX2lNOXZlaGl1ZU5zajNVLVpGbDRIMFptamhjOHhZUFFoVkRDOG1GU09jeGdBa1l3OVlQVEV2clZfRkVCRkJqX1duenlaSGIyQzFEWQ?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "N9",
-     "title": "삼성전자, CES 앞서 ‘더 퍼스트룩’ 열고 AI TV 등 신제품 공개 예정",
-     "source": "팍스경제TV",
-     "published": "2026-12-03 13:48:53",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vX1QxZFlCY284NkhBRzB6Q3VZanBRdDV2SE5qNTMycUYtMG5oRkNobHRxVVRSTnl1NktOakVoQ1FJYkRWbGlnMHAxeVBudWZoeDNyMlhCN1AtTlVlbHJ3aHlxbHNfSnM?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "N10",
-     "title": "넥슨, 삼성전자와 손잡고 ‘플레이커넥트’ 공개…게임·일상 연결",
-     "source": "서울경제TV",
-     "published": "2026-12-03 13:47:01",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5URE5hTHRXWFRYR2tSeFFZamlyejNfRHI0RklQbUhldFdYS2VQakdkVzNKMURGdk5HUEhzcnFpSkxsSi1hbl9MeHVOTXpsZXhqY2dmZXJhamRPU0JPVEFSdUdoYl8?oc=5",
-     "excerpt": "",
-     "detail": "제목"
+    "analyst": {
+      "status": "본문 5건 / 수집 목록 5건",
+      "items": [
+        {
+          "id": "R1",
+          "title": "4Q26 실적 기대치 하회 예상",
+          "source": "키움증권",
+          "published": "2026-12-14",
+          "url": "https://finance.naver.com/research/company_read.naver?nid=98746",
+          "detail": "네이버 공개 리서치 목록",
+          "body_ok": true,
+          "body_kind": "PDF 원문 텍스트",
+          "pages": 10,
+          "text_pages": 10,
+          "original_url": "https://stock.pstatic.net/stock-research/company/39/20261214_company_938629000.pdf",
+          "key_sentences": ["실적 Preview 2026. 12. 14 BUY(Maintain) 목표주가: 270,000원(하향) 삼성전자 (005930) 주가(12/11): 175,900원 4Q26 실적 기대치 하회 예상 시가총액: 10,283,604억원 4Q26 영업이익 124조원, 기대치 하회 예상.", "Stock Data KOSPI (12/11) 5,064.32pt 4Q26 영업이익 124조원, 기대치 하회 예상 52 주 주가동향 최고가 최저가 삼성전자의 4Q26 실적이 매출액 219조원(+12%QoQ)과 영업이익 124조원 362,500원 102,800원 최고/최저가 대비 등락율 -51.5% 71.1% (+15%QoQ)을 기록하며, 당사의 기존 전망치(매출액 228조원, 영업이익 134 수익률 절대 상대 조원)를 하회할 것으로 예상된다."],
+          "risk_sentences": "PC와 스마트폰의 유통 채널 재고 급 증, 신제품의 스펙 다운그레이드, 중국 CSPs의 수요 부진 영향으로 인해 범용 메모 반도체 Analyst 박유악 리의 가격 하락 전환 시점이 예상보다 앞당겨질 것으로 판단(DRAM 2Q27, NAND 1Q27 하락 전환).",
+          "target_price": "270,000원",
+          "opinion": null,
+          "body_chars": 21765
+        },
+        {
+          "id": "R2",
+          "title": "STRESS TEST",
+          "source": "iM증권",
+          "published": "2026-11-04",
+          "url": "https://finance.naver.com/research/company_read.naver?nid=97570",
+          "detail": "네이버 공개 리서치 목록",
+          "body_ok": true,
+          "body_kind": "PDF 원문 텍스트",
+          "pages": 12,
+          "text_pages": 12,
+          "original_url": "https://stock.pstatic.net/stock-research/company/61/20261104_company_507672000.pdf",
+          "key_sentences": ["‘26~’28년 ROE는 각각 56%, 59%, 48%로 지난 25년 평균인 종가(2026.11.03) 219,500원 22%를 크게 상회할 전망이며, 고원형 ROE가 장기간 유지될 것으로 판단한다.", "과거 메모리 EPS(원) 6,564 46,029 74,427 88,763 업황에서는 2년 뒤의 이익을 가늠하기 어려웠으나, 이제는 HBM을 통해 중장기 BPS(원) 62,995 100,457 159,234 240,221 실적을 논의할 수 있게 됐다는 점, 그 자체에 주목한다."],
+          "risk_sentences": "이 불확실성이 멀티플을 누르는 동안 ‘27년 이익은 계속 상향되므로 EPS 상승과 멀티플 하락이 상쇄되는 구간이 이어질 전망이다.",
+          "target_price": "37만원",
+          "opinion": "Buy",
+          "body_chars": 19141
+        },
+        {
+          "id": "R3",
+          "title": "초우량 고성장 파격 세일 중",
+          "source": "미래에셋증권",
+          "published": "2026-10-30",
+          "url": "https://finance.naver.com/research/company_read.naver?nid=97383",
+          "detail": "네이버 공개 리서치 목록",
+          "body_ok": true,
+          "body_kind": "PDF 원문 텍스트",
+          "pages": 8,
+          "text_pages": 3,
+          "original_url": "https://stock.pstatic.net/stock-research/company/56/20261030_company_814644000.pdf",
+          "key_sentences": "430 삼성전자 KOSPI 380 330 280 230 180 130 80 25.10 26.2 26.6 26.10 × × × × (원) 삼성전자 600,000 500,000 400,000 300,000 200,000 100,000 0 24.10 25.10 26.10 ▬",
+          "risk_sentences": [],
+          "target_price": null,
+          "opinion": null,
+          "body_chars": 262
+        },
+        {
+          "id": "R4",
+          "title": "3Q26 Review 사상 최대 실적, 메모리가 이끌었다",
+          "source": "교보증권",
+          "published": "2026-10-30",
+          "url": "https://finance.naver.com/research/company_read.naver?nid=97370",
+          "detail": "네이버 공개 리서치 목록",
+          "body_ok": true,
+          "body_kind": "PDF 원문 텍스트",
+          "pages": 4,
+          "text_pages": 4,
+          "original_url": "https://stock.pstatic.net/stock-research/company/62/20261030_company_580511000.pdf",
+          "key_sentences": ["Kyobo Company Analysis IT 삼성전자 005930 3Q26 Review 사상 최대 실적, 메모리가 이끌었다 Oct 30, 2026 Buy 유지 3Q26 Review 메모리 업사이클 지속 삼성전자의 3Q26 연결기준 매출액은 195.4조원, 영업이익은 107.4조원으로 사상 최대 TP 500,000 원 유지 분기 실적 기록.", "HBM4 베이스다이 수요 확대와 2nm 고객 확보가 실적 개선을 견인할 것으로 예상. 2026년 최대 110조원 규모의 주주환원 가능성과 향후 FCF 확대를 감안하면, 높은 수익성의 지속 가능성 확인과 함께 메모리 산업의 사이클 할인율 축소 및 밸류에이션 재평가 기대."],
+          "risk_sentences": "MX/Networks와 VD/DA는 메모리 가격 상승에 따른 원가 부담으로 KOSDAQ (10/29) 753.23p 수익성 악화가 지속되는 가운데, SDC는 신제품 효과와 계절적 성수기에 힘입어 실적 개선.",
+          "target_price": "500,000원",
+          "opinion": "BUY",
+          "body_chars": 11554
+        },
+        {
+          "id": "R5",
+          "title": "2027년 영업이익 전망치 상향으로 방향 전환",
+          "source": "하나증권",
+          "published": "2026-10-30",
+          "url": "https://finance.naver.com/research/company_read.naver?nid=97363",
+          "detail": "네이버 공개 리서치 목록",
+          "body_ok": true,
+          "body_kind": "PDF 원문 텍스트",
+          "pages": 9,
+          "text_pages": 9,
+          "original_url": "https://stock.pstatic.net/stock-research/company/57/20261030_company_969570000.pdf",
+          "key_sentences": ["2026년 10월 30일 I 기업분석_Earnings Review BUY (유지) 삼성전자 (005930) 목표주가(12M) 480,000원 2027년 영업이익 전망치 상향으로 방향 전환 현재주가(10.29) 232,000원 3Q26 Review: 메모리가 실적 견인 Key Data KOSPI 지수 (pt) 5,937.66 삼성전자의 26년 3분기 세부 실적이 발표되었다.", "2027년 실적을 상향했지 ROE 9.03 10.85 50.72 48.83 BPS 57,930 63,976 112,893 182,236 만, 글로벌 반도체 업체들의 멀티플 하향을 반영해 목표주가는 유지한다."],
+          "risk_sentences": "메모리 가격은 DRAM 40 50 20 0 0 12%, NAND 9% 상승으로 가정하고, B/G는 DRAM 17%, NAND 14% 증가할 것으로 추정 25.10 26.1 26.4 26.7 26.10 한다.",
+          "target_price": "48만원",
+          "opinion": "BUY",
+          "body_chars": 20805
+        }
+      ],
+      "detail": "",
+      "body_count": 5
     }
-   ]
-  },
-  "foreign": {
-   "status": "최근 7일 영어권 뉴스 검색 · 8건",
-   "items": [
-    {
-     "id": "F1",
-     "title": "Samsung Electronics, SK hynix to maintain strong earnings even if AI investment slows: KIS",
-     "source": "The Korea Times",
-     "published": "2026-12-03 14:34:03",
-     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQS12bUlaa01iRWQ1ZW04djVpOVAweGJPQnJTSjY0aklIR2dDajFSUmZYNEJpb0dCZmpKcDR1NEttM2JYS0cyYWF1NkNaa2V2QlJobWRhMVNqemZUbmdXMzhpalVMMDhhTEpJTTVLWWlnMWg4QVBMS2NfMlE4aHZHY3I3TWVqc0ZKRFNvQzY3ZXJfU0dOZ2wwTmlEVG5RQUdUWGhQckpIbUFObjlLVnFKcDJNaDluWWxOOXE2a0M0TU5lN3pLbFlKaG9FRVNDYkdN0gHWAUFVX3lxTE5pcDlYQjdjbnd2RlBELUlsZjF0RWdDd3RwVV82UFJIaDJtdGZ2dWZDM1kzOHByX3o0RE91cU5zN0ZRaEs4aGJHSGpuMWRGWmFEN1V5R1hzczlIbGMybWZhbG16R1FnMHQ4SVdqanV5bWFnM21PLTc3U2d2UF9PaEl4eE1ock92NnJsdHd3TmtITzBTX1hiUkR4dGtSc3ZhYVpYblFpVnRDOWUwWEJjVTVyamEwVjR1N0RxbG1zdTIwOVByd21vUHFDSVRidUI3LTJ0b1Uta0E?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "F2",
-     "title": "Samsung Electronics: Attention on DX Division Vision and Humanoid Robot Unveiling Ahead of CES 2027 Opening",
-     "source": "스타뉴스",
-     "published": "2026-12-03 14:20:35",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ25vM1BWeWdZUTJMWTBmVzRrZ3ItN21fR2NVb3BIZXltTFVEUkNTTE5VQ1Ewb0ZVRkRibjc5ZnlDaFFyX1JfVWIyT19yNlBYbUFoVmNWT3k0aFkxeHFEdFR3X3dXbF9BMDdRbjBmUWc2VUJQeVRDMnpwTHdoLWhkcmtmbw?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "F3",
-     "title": "Samsung unveils 'PlayConnect' with Nexon, links game accounts to Galaxy apps",
-     "source": "디지털투데이",
-     "published": "2026-12-03 14:19:45",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOakl5WXR4dHoyTUJBeHFSbzNjc0h2R3VTWmllUmZteWZneExxUnlRbjY3TW51a3VWTV9KQmlUQWVFN2RkN3JWVkhSUXpDMmtXa0R1ODlQa1luTTZyTVA5S09pNmxQOF8tRkxaUjBHVnRLOG1FbTVYMWhuRTJFTGN6d294S2E4d1JvRjBtWGFVb2JSc2lPVG0zVmVSbHNJWnM2SV9hSG9TY1NZN1Z0UmFDd1FnOXFHeHJ0UjNB?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "F4",
-     "title": "KOSPI Rebounds for Sixth Day, Reclaims 5,500 Level",
-     "source": "조선일보",
-     "published": "2026-12-03 14:08:05",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLVVPQ29XbkNiVXpiV0ZTRkNzVXNvZHhSTHJrODNOcFM2aENhWDNkQTRUTGVkazdDWVdLbGxGVmRzVVFRQ25VQWZlcy14ai1GRUNYMWhxZ2FPVEozYUpycjF5UWtRX1dBX3hOYjYybVY0N1ZPYzRLYzZUTnVVUGRORVVTa1hQTHlnQU1hMHNR?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "F5",
-     "title": "Samsung Electronics and Nexon Unveil 'PlayConnect' to Meet Friends Outside of Games : 테크/과학 : JKN",
-     "source": "재경일보",
-     "published": "2026-12-03 14:00:09",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zSU9tY3VNN0p6aXBFYTJCbE1JRFA5Tzl6STg5Zl9lajlYUm9QRUtEeE5TdlBKUk44M3dKWnRoMGFGWUJSVDVWa2pMME04UlYwVGFKSHhqTmdVcU5fT1hmWXRB?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "F6",
-     "title": "Samsung Electronics, NEXON Break Down the Boundary Between Gaming and Everyday Life...Expand the Galaxy Ecosystem",
-     "source": "파이낸셜뉴스",
-     "published": "2026-12-03 13:52:24",
-     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HVmVnNWZWVVlaWFZXbnVZOFhZV1lTaWdKVk8yVTNRY1BDb2pvbHJLM3l3MzNqekh4bTd1M05NSXZLb2lwM1ZMSmwyU3NJeWJVTFhieEh1Sjg?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "F7",
-     "title": "Samsung wants gamers to stay in the loop even after logging off",
-     "source": "Korea JoongAng Daily",
-     "published": "2026-12-03 13:39:17",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV0ZIazBGTjRkMEZpWEVUeE8tRXF0SDAtX09ySEZQUEVVWXVSaWw2UVZ5VEZ1SFhqSldNNGdJbWV0NURHUmhFczBiR0dpUXhoY0Etb3J3RHZjWldiRHd4UXdscGNuaS1FSFdTSElkeXlzREdFX3BFU1VnOERqYms5N3J1dTRBby1GZlQxZkFZY2Y3OXhnVlE0RWtfY21kWEZPZ01pdTV1N0czbC1TQ3RwM2ZQRmhiYzg?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "F8",
-     "title": "South Korea's KOSPI Surges 3% for Sixth Straight Session, Reclaims 5,500 Level",
-     "source": "BigGo Finance",
-     "published": "2026-12-03 13:35:00",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RS2ZQbHR0M3VjQm1OdVdNc3JNWTVqcHVEakF5REE0eEhDTGptQVd3NzV6cVJyQU1SYW43UHNQclhRS2xObUEtcDFhTWVIVUltck1UWUVULUFlamJjOHE2T2tfRG5CSDNaRGRSRmZVR2czRXhzS3c?oc=5",
-     "excerpt": "",
-     "detail": "제목"
-    }
-   ]
-  },
-  "official": {
-   "status": "최근 45일 회사 도메인 검색 · 4건",
-   "items": [
-    {
-     "id": "O1",
-     "title": "Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
-     "source": "samsung.com",
-     "published": "2026-12-03 09:03:02",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd3NmYWJCM2hSMFhMS05RZHNUMGtnNU1MeXFGUFRZTlpDSDdNN2pPTDNHZ2k0aFJwMHhLRkpLd19YOGJ2OGJ1Z3RidUxWUG9VTk8yWVZYalMxcWxTZ251U3hZanJtNEJPc01ySUxyWFBvQVM0ZF9jblZHd05JN2ZjS2NiZ2JEVFRNUU10ZzBKWkx4eVo4TGd5RURtRllESXpWRFFNanBIblBCZ0ZFZXh4dQ?oc=5",
-     "excerpt": "",
-     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
-    },
-    {
-     "id": "O2",
-     "title": "More than a quarter of Australian gamers now ‘hardcore’",
-     "source": "samsung.com",
-     "published": "2026-12-03 09:03:02",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnpmX3BlRlNoZ0xDS2FReEloQWE2OUJsTi1EQkxqUzZBQldWT3g0bFk1SVNXUzdoYnZydmE0UFZjRG1iZnliX19zVTVRMXRNclFpd3ZsY0p1Zk5YZDMtSjI1U3NjV0JOSHVEcnBXTnp6QXJFZldlQW5uU000bThySkI2eWE3bUE4?oc=5",
-     "excerpt": "",
-     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
-    },
-    {
-     "id": "O3",
-     "title": "[Invitation] Samsung Electronics To Unveil Wide Range of New Products for 2027 at ‘The First Look’",
-     "source": "samsung.com",
-     "published": "2026-12-03 08:00:00",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOb0dnSkJCaUh1b05zRjJ5cXRpZE1IcnNLWTNHT2hGcUJUdjdOdkRKd3VjTEQwbUc5OWxvcDlZdlkxdnJmRWZ5c0VYSGtfTjNVNDBIWFU3ajFfRHdzRHNGc1FXRktiREdIcUFfclBJRy1obURMYWZHeGdzRjNhNC01X3RHNzNCdWxTUGpqNXBNR0RtV3lybWJ1ZHhYNlVvS3loWHRsYzNZTzRObXhJSm5OTEFrdk9GdnM3V3p2UUFJclhkUmpr?oc=5",
-     "excerpt": "",
-     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
-    },
-    {
-     "id": "O4",
-     "title": "Planning for 2027: 5 retail technology priorities to adopt",
-     "source": "samsung.com",
-     "published": "2026-12-02 22:00:56",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjJqbkNCd2Z3UmxIeHBxM1ZWTjY1cnVJVFQxblRnbjNQdEo0Q3U3R1JPRjQ5VFJhRlhZMXFORzBXYk9pdng4Rmdvd1Y5RjdwOU0xcU9OQjNGbjljOWZiSjlSMEIzYTlCOGFqNzNEMVUzZkJvOE5oSWdXZENsYW9iRUMxY0ZvUDQwcTQ4aXpIUWNfZmZYY1BoSl9vczRwWUk?oc=5",
-     "excerpt": "",
-     "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
-    }
-   ]
-  },
-  "community": {
-   "status": "네이버 공개 종목토론 목록 · 10건",
-   "items": [
-    {
-     "id": "C1",
-     "title": "20만에 매집굿 ㄱㄱㄱㄱㄱ",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:53:40",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311102",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "C2",
-     "title": "걍 201000원 정리",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:53:37",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311096",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "C3",
-     "title": "대창 자사주 매입 고고",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:53:34",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311087",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "C4",
-     "title": "키움에서 틀어막네",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:53:27",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311076",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "C5",
-     "title": "탈진",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:53:25",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311072",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "C6",
-     "title": "이런 행태를 좀 안해야 하는데;;",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:53:09",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311054",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "C7",
-     "title": "21~22 마의 구간",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:53:02",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311039",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "C8",
-     "title": "20.1층",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:53:00",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311034",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "C9",
-     "title": "얼른 파셈.. 지금 엄청 위험한듯?? ㄷㄷ",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:52:53",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311023",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "C10",
-     "title": "연짱4일상한가..검은금욜..준비..대퍽락..버블붕괴..코스피2000작업중",
-     "source": "네이버 종목토론실",
-     "published": "2026-12-03T14:52:47",
-     "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433311013",
-     "excerpt": "",
-     "detail": "제목"
-    }
-   ],
-   "detail": ""
-  },
-  "dc": {
-   "status": "디시 한국 주식 갤러리 최근 7일 제목 표본 · 8건",
-   "items": [
-    {
-     "id": "D1",
-     "title": "삼성전자는 씹스캠인가요??",
-     "source": "디시 한국 주식 갤러리",
-     "published": "2026-12-03 13:47:03",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4034695&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "D2",
-     "title": "내가 부두술 해준다 삼성전자 1000원간다",
-     "source": "디시 한국 주식 갤러리",
-     "published": "2026-12-03 13:38:25",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4034577&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "D3",
-     "title": "호로 외궈 새끼들 자꾸 삼성전자랑 삼성전기 헷갈려하는거아니냐??",
-     "source": "디시 한국 주식 갤러리",
-     "published": "2026-12-03 13:32:47",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4034511&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "D4",
-     "title": "삼성전자 3만원간다",
-     "source": "디시 한국 주식 갤러리",
-     "published": "2026-12-03 12:43:29",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4034006&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "D5",
-     "title": "삼성전자보다 삼전기가 더 ai대장임?",
-     "source": "디시 한국 주식 갤러리",
-     "published": "2026-12-03 11:50:48",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4033521&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "D6",
-     "title": "3분기 낸드 시장 매출 25% 증가… 삼성전자·SK하이닉스 1·2위",
-     "source": "디시 한국 주식 갤러리",
-     "published": "2026-12-02 19:36:23",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4029388&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "D7",
-     "title": "삼성전자 22만 물린거 언제 탈출가능하노",
-     "source": "디시 한국 주식 갤러리",
-     "published": "2026-12-02 15:22:20",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4028022&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-     "excerpt": "",
-     "detail": "제목"
-    },
-    {
-     "id": "D8",
-     "title": "삼성전자 너나사 됐네",
-     "source": "디시 한국 주식 갤러리",
-     "published": "2026-12-02 13:46:36",
-     "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4027358&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-     "excerpt": "",
-     "detail": "제목"
-    }
-   ]
-  },
-  "analyst": {
-   "status": "네이버 공개 리서치 목록 · 5건",
-   "items": [
-    {
-     "id": "R1",
-     "title": "STRESS TEST",
-     "source": "iM증권",
-     "published": "2026-11-04",
-     "url": "https://finance.naver.com/research/company_read.naver?nid=97570",
-     "excerpt": "",
-     "detail": "네이버 공개 리서치 목록"
-    },
-    {
-     "id": "R2",
-     "title": "초우량 고성장 파격 세일 중",
-     "source": "미래에셋증권",
-     "published": "2026-10-30",
-     "url": "https://finance.naver.com/research/company_read.naver?nid=97383",
-     "excerpt": "",
-     "detail": "네이버 공개 리서치 목록"
-    },
-    {
-     "id": "R3",
-     "title": "3Q26 Review 사상 최대 실적, 메모리가 이끌었다",
-     "source": "교보증권",
-     "published": "2026-10-30",
-     "url": "https://finance.naver.com/research/company_read.naver?nid=97370",
-     "excerpt": "",
-     "detail": "네이버 공개 리서치 목록"
-    },
-    {
-     "id": "R4",
-     "title": "2027년 영업이익 전망치 상향으로 방향 전환",
-     "source": "하나증권",
-     "published": "2026-10-30",
-     "url": "https://finance.naver.com/research/company_read.naver?nid=97363",
-     "excerpt": "",
-     "detail": "네이버 공개 리서치 목록"
-    },
-    {
-     "id": "R5",
-     "title": "3Q26 Re: 추정치 추가 상향",
-     "source": "DS투자증권",
-     "published": "2026-10-30",
-     "url": "https://finance.naver.com/research/company_read.naver?nid=97356",
-     "excerpt": "",
-     "detail": "네이버 공개 리서치 목록"
-    }
-   ],
-   "detail": ""
   }
- }
 }
