@@ -42,6 +42,9 @@ press_rows <- function(stock, time, original) {
   # 1) 본문을 읽을 수 있는 네이버 종목 뉴스 목록을 우선 사용
   readable <- safe(naver_news_rows(stock,time))
   rows <- if(readable$ok) readable$value else list()
+  # 종목 뉴스 목록에 섞인 시장 일반 기사는 제목에 종목명(별칭)이 있을 때만 남긴다.
+  alias <- stock_alias(stock)
+  rows <- Filter(function(r) grepl(alias,r$title,ignore.case=TRUE),rows)
   label <- "네이버 증권 종목 뉴스(본문 링크)"
   if(!length(rows) && !is.null(corpus) && nrow(corpus)) {
     rows <- lapply(seq_len(nrow(corpus)),function(i) evidence_row(strip_source(corpus$title[i],corpus$source[i]),
@@ -162,9 +165,7 @@ dc_rows <- function(stock, time) {
   table <- xml2::xml_find_first(doc,"//table[contains(concat(' ',normalize-space(@class),' '),' gall_list ')]")
   if(inherits(table,"xml_missing")) stop("게시글 목록을 열 수 없음")
   matches <- xml2::xml_find_all(table,".//tr[td[@class='gall_num'] and td[contains(@class,'gall_tit')]]")
-  aliases <- c("005930"="삼성전자|삼전","000660"="SK하이닉스|하이닉스|하닉",
-    "005380"="현대차|현대자동차|현차","035420"="NAVER|네이버","105560"="KB금융|국민은행","068270"="셀트리온")
-  pattern <- if(stock$code %in% names(aliases)) aliases[[stock$code]] else stock$name
+  pattern <- stock_alias(stock)
   rows <- lapply(head(matches,35),function(row) {
     a <- xml2::xml_find_first(row,"./td[contains(@class,'gall_tit')]/a[contains(@href,'/board/view')][1]")
     title <- xml2::xml_text(a)
@@ -335,4 +336,10 @@ naver_news_rows <- function(stock,time) {
       detail="네이버 증권 종목 뉴스")
   })
   Filter(Negate(is.null),rows)
+}
+
+stock_alias <- function(stock) {
+  aliases <- c("005930"="삼성전자|삼전|삼성","000660"="SK하이닉스|하이닉스|하닉",
+    "005380"="현대차|현대자동차|현차","035420"="NAVER|네이버","105560"="KB금융|국민은행","068270"="셀트리온")
+  if(stock$code %in% names(aliases)) aliases[[stock$code]] else stock$name
 }

@@ -10,8 +10,9 @@ split_sentences <- function(text) {
   # 한국어 문장 끝(…다. …음. …임. …됨.)과 일반 마침표 뒤에서 나눈다.
   parts <- unlist(strsplit(text, "(?<=[다음임됨요]\\.)\\s*|(?<=[.!?])\\s+(?=[가-힣A-Z\"‘'(\\[])|\\s*[•·▶■□◆○●ㆍ]\\s*", perl = TRUE))
   parts <- trimws(parts)
-  boiler <- "기자|무단|전재|재배포|저작권|ⓒ|©|구독|Copyright|이메일|제보|사진=|\\[사진|▲|좋아요|댓글|로그인|본 자료는|투자 판단|Compliance|당사는|조사분석|고지|Analyst|RA |Tel\\.|자료:|Source:|주:"
-  keep <- nchar(parts) >= 18 & nchar(parts) <= 260 & !grepl(boiler, parts)
+  boiler <- "기자|무단|전재|재배포|저작권|ⓒ|©|구독|Copyright|이메일|제보|사진=|\\[사진|▲|좋아요|댓글|로그인|본 자료는|투자 판단|Compliance|당사는|조사분석|고지|Analyst|RA |Tel\\.|자료:|Source:|주:|게재된 내용|제공시점|사전 제공|부당한 압력|법적 책임|투자자 자신|증빙|보유하고 있지|담당자|유가증권 발행|투자등급|최근 2년간|목표주가 변동|괴리율|본 조사|이 보고서|이 자료|당사|Disclaimer"
+  sidebar <- "거래량\\(|지분율|시가총액|BPS|EPS\\(|PER\\(|배당수익률\\(|주요 주주|52주|상장주식|유동주식|베타|Key Data|현재주가|주가\\(|목표주가\\("
+  keep <- nchar(parts) >= 18 & nchar(parts) <= 260 & !grepl(boiler, parts) & !grepl(sidebar, parts)
   # 표·차트에서 나온 글자 덩어리 제거: 한글 비율이 낮거나 숫자가 연달아 나열된 조각
   hangul <- nchar(gsub("[^가-힣]", "", parts))
   dense <- nchar(gsub("[[:space:]]", "", parts))
@@ -24,7 +25,7 @@ tokens <- function(x) {
   w <- unlist(regmatches(x, gregexpr("[가-힣A-Za-z]{2,}|[0-9][0-9,.]*%?", x)))
   setdiff(unique(w), c("삼성전자", "삼성", "SK하이닉스", "있다", "했다", "밝혔다", "것으로", "이라고", "있는", "대한", "위해"))
 }
-pick_sentences <- function(text, title = "", keys = NULL, n = 2L, complete = FALSE) {
+pick_sentences <- function(text, title = "", keys = NULL, n = 2L, complete = FALSE, early = 3L) {
   s <- split_sentences(text)
   if (complete && sum(grepl("[다음임됨]\\.?$", s)) >= n) s <- s[grepl("[다음임됨]\\.?$", s)]
   if (!length(s)) return(character())
@@ -34,7 +35,7 @@ pick_sentences <- function(text, title = "", keys = NULL, n = 2L, complete = FAL
     overlap <- if (length(tt)) length(intersect(tk, tt)) / length(tt) else 0
     has_num <- grepl("[0-9]", s[i])
     key_hit <- if (length(keys)) sum(vapply(keys, function(k) grepl(k, s[i]), logical(1))) else 0
-    2 * overlap + 0.6 * has_num + 0.8 * key_hit + 0.6 * (i <= 3)
+    2 * overlap + 0.6 * has_num + 0.8 * key_hit + 0.6 * (i <= early)
   }, numeric(1))
   top <- sort(order(score, decreasing = TRUE)[seq_len(min(n, length(s)))])
   s[top]
@@ -70,8 +71,11 @@ extract_key_sentences <- function(stocks) {
         body <- row$body_text
         if (isTRUE(row$body_ok) && is.character(body) && nzchar(body)) {
           if (category == "analyst") {
-            row$key_sentences <- pick_sentences(body, row$title, analyst_keys, 2L, complete = TRUE)
-            row$risk_sentences <- setdiff(pick_sentences(body, "", risk_keys, 1L, complete = TRUE), row$key_sentences)
+            # 리포트 첫 장(요약 페이지)에 결론이 모이므로 앞부분 문장에 가중치를 둔다.
+            row$key_sentences <- pick_sentences(body, row$title, analyst_keys, 2L, complete = TRUE, early = 12L)
+            risk <- pick_sentences(body, "", risk_keys, 3L, complete = TRUE, early = 0L)
+            risk <- risk[grepl(paste(risk_keys, collapse = "|"), risk)]
+            row$risk_sentences <- head(setdiff(risk, row$key_sentences), 1)
             row$target_price <- target_price(body)
             row$opinion <- opinion(body)
           } else if (category %in% c("community", "dc")) {
