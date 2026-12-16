@@ -258,14 +258,14 @@ function renderSources(groups){
       escapeHtml(group?.status||"이 실행에서 확보한 자료 없음")+detail+'</p>'+links+'</details>';
   }).join("");
   const macro=(data.macro??[]).map((row,i)=>'<li id="macro-ref-'+i+'"><a href="'+safeLink(row.url)+
-    '" target="_blank" rel="noopener noreferrer">'+escapeHtml(row.label+' · FRED')+'</a></li>').join("");
+    '" target="_blank" rel="noopener noreferrer">'+escapeHtml(row.label+' · '+(row.source||'FRED'))+'</a></li>').join("");
   $("activeSources").innerHTML='<div class="detail-list">'+buckets+
     (macro?'<details><summary>거시 지표 출처</summary><ul class="evidence-list">'+macro+'</ul></details>':"")+'</div>';
 }
 function showMacro(){
   $("macroItems").innerHTML=(data.macro??[]).map((row,i)=>"<article class='card'><h3>"+escapeHtml(row.label)+"</h3><p class='market-value'>"+
     (Number.isFinite(row.value)?escapeHtml(format(row.value,2)+row.unit):"자료 없음")+
-    "</p><p class='small'>"+escapeHtml(row.date||row.status||"관측일 미확인")+" · <a class='src' href='#macro-ref-"+i+"'>[M"+(i+1)+"]</a></p></article>").join("")||
+    "</p><p class='small'>"+escapeHtml([row.date?row.date+" 관측":row.status||"관측일 미확인",row.source].filter(Boolean).join(" · "))+" · <a class='src' href='#macro-ref-"+i+"'>[M"+(i+1)+"]</a></p></article>").join("")||
     "<p class='small'>현재 파일에 거시 지표 관측값이 없습니다.</p>";
 }
 function showSummary(ai,stock){

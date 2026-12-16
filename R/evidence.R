@@ -188,23 +188,45 @@ capture_evidence <- function(fetch, prefix, limit, label) {
   if(!result$ok) group$detail <- result$error
   group
 }
+# 거시 지표: FRED 공개 CSV를 먼저 쓰고, 실패하면 Yahoo Finance 같은 지표(KRW=X, ^TNX)로 대체한다.
+# 어느 출처의 값인지와 실패 원인을 함께 남긴다.
 macro_indicators <- function(time) {
-  keys <- c(DEXKOUS="원·달러 환율",DGS10="미국 10년 국채 금리")
-  lapply(names(keys),function(key) {
-    intro <- list(label=unname(keys[[key]]),unit=if(key=="DEXKOUS") "원" else "%",
-      url=paste0("https://fred.stlouisfed.org/series/",key))
-    result <- safe({
-      feed <- paste0("https://fred.stlouisfed.org/graph/fredgraph.csv?id=",key,
-        "&cosd=",format(day_of(time)-50L), "&coed=",format(day_of(time)))
-      table <- read.csv(text=request_text(feed),check.names=FALSE,na.strings=c(".",""))
+  specs <- list(
+    list(key="DEXKOUS",label="원·달러 환율",unit="원",yahoo="KRW=X",yahoo_label="Yahoo Finance KRW=X"),
+    list(key="DGS10",label="미국 10년 국채 금리",unit="%",yahoo="^TNX",yahoo_label="Yahoo Finance ^TNX"))
+  lapply(specs,function(sp) {
+    intro <- list(label=sp$label,unit=sp$unit,url=paste0("https://fred.stlouisfed.org/series/",sp$key))
+    fred <- safe({
+      feed <- paste0("https://fred.stlouisfed.org/graph/fredgraph.csv?id=",sp$key,
+        "&cosd=",format(day_of(time)-50L),"&coed=",format(day_of(time)))
+      req <- httr2::request(feed) |> httr2::req_user_agent("Mozilla/5.0 (StockBrief personal course project)") |>
+        httr2::req_timeout(30) |> httr2::req_retry(max_tries=3,backoff=function(i) 3*i)
+      txt <- httr2::resp_body_string(httr2::req_perform(req),encoding="UTF-8")
+      if(!grepl(sp$key,substr(txt,1,200),fixed=TRUE)) stop("CSV가 아닌 응답")
+      table <- read.csv(text=txt,check.names=FALSE,na.strings=c(".",""))
       dates <- as.Date(table[[1]],format="%Y-%m-%d")
-      values <- suppressWarnings(as.numeric(table[[key]]))
+      values <- suppressWarnings(as.numeric(table[[sp$key]]))
       ix <- which(is.finite(values) & !is.na(dates) & dates<=day_of(time))
       if(!length(ix)) stop("관측값 없음")
       last <- tail(ix[order(dates[ix])],1)
-      list(value=values[last],date=as.character(dates[last]))
+      list(value=values[last],date=as.character(dates[last]),source="FRED")
     })
-    c(intro,if(result$ok) result$value else list(status="조회 실패"))
+    if(fred$ok) return(c(intro,fred$value))
+    message("FRED ",sp$key," 실패: ",fred$error," → Yahoo 대체")
+    yahoo <- safe({
+      url <- paste0("https://query1.finance.yahoo.com/v8/finance/chart/",utils::URLencode(sp$yahoo,reserved=TRUE),"?range=1mo&interval=1d")
+      obj <- json(request_text(url))$chart$result[[1]]
+      close <- vapply(obj$indicators$quote[[1]]$close,function(v) if(is.null(v)) NA_real_ else as.numeric(v),numeric(1))
+      dates <- as.Date(format(as.POSIXct(unlist(obj$timestamp),origin="1970-01-01",tz="UTC"),tz=kst,format="%Y-%m-%d"))
+      ix <- which(is.finite(close) & dates<day_of(time))
+      if(!length(ix)) stop("관측값 없음")
+      last <- tail(ix,1)
+      list(value=close[last],date=as.character(dates[last]),source=sp$yahoo_label,
+        url=paste0("https://finance.yahoo.com/quote/",utils::URLencode(sp$yahoo,reserved=TRUE)),
+        note=paste("FRED 조회 실패:",substr(fred$error,1,80)))
+    })
+    if(yahoo$ok) return(utils::modifyList(intro,yahoo$value))
+    c(intro,list(status=paste("조회 실패 · FRED:",substr(fred$error,1,60),"/ Yahoo:",substr(yahoo$error,1,60))))
   })
 }
 
