@@ -29,12 +29,12 @@ GitHub Actions ── docs/latest.json ──> GitHub Pages
 
 이 방식에서는 GitHub Secrets에 솔라피 키를 넣지 않습니다. GitHub 쪽은 문구만 저장하고, 키는 서버에만 둡니다.
 
-## 1. 서버 만들기 (Oracle Cloud Always Free 예시)
+### 1. 서버 만들기 (Oracle Cloud Always Free 예시)
 1. Oracle Cloud에 가입하고 Compute → Instances → Create instance로 들어갑니다. 이미지는 Ubuntu, 크기는 Always Free 표시가 있는 것을 고릅니다.
 2. SSH 키를 내려받아 두고 생성합니다.
 3. Networking → Reserved public IPs에서 고정 IP를 만들어 인스턴스에 붙입니다. 이 IP를 솔라피 API 키의 '허용 대상 → IP 직접 입력'에 등록합니다.
 
-## 2. 서버 설정 (SSH 접속 후)
+### 2. 서버 설정 (SSH 접속 후)
 ```bash
 sudo timedatectl set-timezone Asia/Seoul
 sudo apt-get update && sudo apt-get install -y curl jq openssl
@@ -52,7 +52,7 @@ SMS_TO=받을 번호
 LATEST_URL=https://hyongjune.github.io/stockbrief/latest.json
 ```
 
-## 3. 시험 발송과 예약
+### 3. 시험 발송과 예약
 ```bash
 ~/send_sms.sh --test       # [시험 발송] 문자 1회
 crontab -e                 # 아래 줄 추가: 평일 08:00 KST
