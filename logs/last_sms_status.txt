@@ -1,1 +1,1 @@
-failed 2026-12-16 005930 텔레그램 발송 실패 (HTTP 401): Unauthorized → TELEGRAM_BOT_TOKEN이 틀렸거나 폐기된 토큰입니다. BotFather의 최신 토큰을 Secrets에 다시 넣으세요.
+sent 2026-12-16 005930 시험 발송 → 텔레그램 chat ***4117 message_id 6

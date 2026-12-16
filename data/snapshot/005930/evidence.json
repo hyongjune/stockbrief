@@ -11,7 +11,7 @@
           "published": "2026-12-16 19:11:00",
           "url": "https://n.news.naver.com/mnews/article/138/0002252376",
           "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 42,
+          "cluster_size": 46,
           "body_ok": true,
           "body_kind": "기사 본문",
           "key_sentences": ["올해 2분기부터 영업손실이 이어지는 가운데 경영진과 임원들이 실적 부진에 대한 책임을 지고 흑자 전환에 힘을 모으겠다는 취지다.", "16일 삼성전자에 따르면 DX부문 전 임원은 내년 연봉을 동결하기로 했다."],
@@ -19,6 +19,19 @@
         },
         {
           "id": "N2",
+          "title": "삼성, 美 주택 건설사 가전 독점 공급",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-16 18:25:00",
+          "url": "https://n.news.naver.com/mnews/article/014/0005620383",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 15,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["현지 5위 메리티지 홈즈와 계약 삼성전자가 미국 5위 주택 건설사 메리티지 홈즈의 신규 주택에 2029년까지 생활가전을 독점 공급한다.", "공급 품목은 냉장고와 세탁기, 식기세척기 등 8종이다."],
+          "body_chars": 488
+        },
+        {
+          "id": "N3",
           "title": "삼성전자 최광표 마스터·이석준 연구원, IEEE 펠로우 선정",
           "source": "연합뉴스",
           "published": "2026-12-16 17:43:00",
@@ -31,7 +44,7 @@
           "body_chars": 676
         },
         {
-          "id": "N3",
+          "id": "N4",
           "title": "삼성전자, 생활가전 B2B 전략 결실…美 기업 고객 늘린다",
           "source": "블로터",
           "published": "2026-12-16 18:33:00",
@@ -44,7 +57,19 @@
           "body_chars": 1845
         },
         {
-          "id": "N4",
+          "id": "N5",
+          "title": "&quot;삼성 지분 15% 달라&quot;…한미 정상회담 직전 '발칵'",
+          "source": "한국경제TV",
+          "published": "2026-12-16 19:18:00",
+          "url": "https://n.news.naver.com/mnews/article/215/0001276479",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 1,
+          "body_ok": false,
+          "body_kind": "본문 확보 실패",
+          "body_error": "Failed to perform HTTP request.\nCaused by error in `curl::curl_fetch_memory()`:\n! Timeout was reached [n.news.naver.com]:\nOperation timed out after 12002 milliseconds with 0 bytes received"
+        },
+        {
+          "id": "N6",
           "title": "손맞잡은 미·중,식어가던 칩시장에 온기…“삼전닉스 수혜”",
           "source": "국민일보",
           "published": "2026-12-16 19:13:00",
@@ -57,55 +82,30 @@
           "body_chars": 1895
         },
         {
-          "id": "N5",
-          "title": "&quot;러트닉, 이재명에 삼성 지분 15% 내놔라 요구&quot;…트럼프 흉내 내다 선...",
-          "source": "아시아경제",
-          "published": "2026-12-16 18:28:00",
-          "url": "https://n.news.naver.com/mnews/article/277/0005857453",
-          "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 1,
-          "body_ok": false,
-          "body_kind": "본문 확보 실패",
-          "body_error": "Failed to perform HTTP request.\nCaused by error in `curl::curl_fetch_memory()`:\n! Timeout was reached [n.news.naver.com]:\nOperation timed out after 12002 milliseconds with 0 bytes received"
-        },
-        {
-          "id": "N6",
-          "title": "5천피 무너졌다가 또 간신히 회복…삼전닉스 반등",
-          "source": "SBS Biz",
-          "published": "2026-12-16 18:07:00",
-          "url": "https://n.news.naver.com/mnews/article/374/0000549798",
-          "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 1,
-          "body_ok": true,
-          "body_kind": "기사 본문",
-          "key_sentences": ["[앵커] 오늘(16일)도 가슴을 철렁이게 하는 롤러코스터 장세가 펼쳐졌습니다.", " 외국인이 9 거래일 연속 순매도를 이어가면서 코스피가 장중 4800까지 무너졌는데요."],
-          "body_chars": 906
-        },
-        {
           "id": "N7",
-          "title": "한국공학한림원 회장에 오세철 삼성물산 고문",
+          "title": "TSMC, '삼성 안방' 텍사스에 반도체공장 짓는다",
           "source": "한국경제",
-          "published": "2026-12-16 17:58:00",
-          "url": "https://n.news.naver.com/mnews/article/015/0005366565",
+          "published": "2026-12-16 18:21:00",
+          "url": "https://n.news.naver.com/mnews/article/015/0005366596",
           "detail": "네이버 증권 종목 뉴스",
           "cluster_size": 1,
           "body_ok": true,
           "body_kind": "기사 본문",
-          "key_sentences": ["한국공학한림원이 오세철 삼성물산 고문(사진)을 신임 회장으로 선출했다고 16일 밝혔다.", "1985년 삼성물산에 입사한 뒤 글로벌조달실장, 플랜트사업부장 등을 역임했다."],
-          "body_chars": 610
+          "key_sentences": ["30조원 투입해 2㎚ 공정 도입머스크의 '테라팹'과 협력 논의세계 1위 파운드리(반도체 수탁생산) 업체 TSMC가 미국 텍사스주에 226억달러(약 30조5000억원) 규모의 반도체 공장을 짓는다.", "TSMC는 텍사스주 브래조스카운티에 신규 반도체 생산단지를 건설하기로 결정했다고 16일 밝혔다."],
+          "body_chars": 1057
         },
         {
           "id": "N8",
-          "title": "매달 AI 구독료 내느니 집에 AI 서버…엔비디아도 삼성도 주목한 이 시...",
-          "source": "이데일리",
-          "published": "2026-12-16 17:45:00",
-          "url": "https://n.news.naver.com/mnews/article/018/0006426548",
+          "title": "[속보] 트럼프 측, 작년 ‘삼성 지분 15%’ 요구했다…화난 李대통령...",
+          "source": "디지털타임스",
+          "published": "2026-12-16 18:10:00",
+          "url": "https://n.news.naver.com/mnews/article/029/0003064897",
           "detail": "네이버 증권 종목 뉴스",
           "cluster_size": 1,
           "body_ok": true,
           "body_kind": "기사 본문",
-          "key_sentences": ["최장석 삼성전자 상무, AI 메모리 시장 전망엔비디아", "애플, 개인용 고성능 AI 컴퓨터 선보여가정에서도 1조개 매개변수급 AI 구동 움직임AI ‘기억 공간’ 매년 2.5배 증가 가능성HBM 넘어 서버용 D램"],
-          "body_chars": 3459
+          "key_sentences": ["지난해 8월 한미 정상회담을 앞둔 상황에서 미국 정부가 이재명 대통령에게 삼성 지분 15%를 확보하기를 원했다는 외신 보도가 나와 주목된다.", "미국 정부의 추가 요구 사항은 한국의 대형 기술 기업인 삼성의 지분 15%를 확보하기를 원한다는 것이었다."],
+          "body_chars": 855
         }
       ],
       "body_count": 7
@@ -115,6 +115,15 @@
       "items": [
         {
           "id": "F1",
+          "title": "DRAM prices seen peaking in 2027 amid high rates, surging output",
+          "source": "KED Global",
+          "published": "2026-12-16 19:17:00",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lNG55bXRGNm5YOXFIUzY3U0xtTXExdUo2R2trTFdEWmZCRjRwcWRTOTBPTEpRTVNkWTl1T3dXbGVoVXpDUlZKQU54RmpfZHBMdlppcmNNdnFBUlRicGwwdWVsVFltQ2Vxa2VsMDliNTIzSE0tZ3dz?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F2",
           "title": "Japan: Samsung, KDDI accelerate AI-driven network evolution",
           "source": "Advanced Television",
           "published": "2026-12-16 19:15:54",
@@ -123,7 +132,7 @@
           "detail": "제목"
         },
         {
-          "id": "F2",
+          "id": "F3",
           "title": "Tizen OS Expands Its Lead as Europe’s #1 Smart TV Operating System",
           "source": "samsung.com",
           "published": "2026-12-16 19:04:17",
@@ -132,7 +141,7 @@
           "detail": "제목"
         },
         {
-          "id": "F3",
+          "id": "F4",
           "title": "U.S. Commerce Secretary Demanded 15% Stake in Samsung Electronics",
           "source": "조선일보",
           "published": "2026-12-16 18:56:15",
@@ -141,7 +150,7 @@
           "detail": "제목"
         },
         {
-          "id": "F4",
+          "id": "F5",
           "title": "Samsung's Tizen claims top spot in European smart TV market with over 75 mln active devices",
           "source": "Telecompaper",
           "published": "2026-12-16 18:40:31",
@@ -150,7 +159,7 @@
           "detail": "제목"
         },
         {
-          "id": "F5",
+          "id": "F6",
           "title": "Foreign Investors Dumped 2.5 Trillion Won of Samsung Electronics and SK Hynix in Two Days, but Bought Semiconductor ETFs Instead ... Why?",
           "source": "매일경제",
           "published": "2026-12-16 17:54:55",
@@ -159,29 +168,20 @@
           "detail": "제목"
         },
         {
-          "id": "F6",
-          "title": "South Korea Buybacks Polarize: 467 Firms, 13 Trillion Won; Samsung and SK Hynix, 87 Trillion",
-          "source": "매일경제",
-          "published": "2026-12-16 17:37:44",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oa1dwclozMVNXMmdNYTltMUVmTjJ3SWN0QnFubkNNYU40YUVOWm5McW9LSFFkTU9LbDRYMnMxOWQzVHlhVVQxcUtZYzE0M2s?oc=5",
-          "excerpt": "",
-          "detail": "제목"
-        },
-        {
           "id": "F7",
-          "title": "Foreign Investors Sell $1.8 Billion in Samsung Electronics, SK Hynix Over Two Days, but Buy South Korean Semiconductor ETFs",
-          "source": "BigGo Finance",
-          "published": "2026-12-16 17:25:00",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJWGV0YWFtSnBpVVJlM0Z4UTNNZEdHYTFBQ180Z2hKV1c2TlFnLWZXNzYyOEp1dEdQYVNfVVZvQnJwb2VMano4VTd0RTBocVFxOXZnNnlkdV83T1NON2pDcFFuT2o5QmptWkZOS2o0S3JPR3lUYnc?oc=5",
+          "title": "Samsung Freezes Pay for Executives in Struggling Units",
+          "source": "WSJ",
+          "published": "2026-12-16 17:54:00",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWt5ZlZJU0FoU0NCOTlGZGdOaG13QUMwZnFiVjRCbEdQX0NoX0pFYnJGeF91aTJRU1JUNWZWQUEyVUI5N1V0SGVQd3RKUWtEUFQ4ZUVqczJMcDN3bWoya2VyYmcxYVZLOW9hdGFHY0VMUHY5N0NzcGFGSWRVRlZmWTNWSFZmZXE4ekVyejRqR0VPUnBSTHB6ZVNlZ0xaaXhuaHc?oc=5",
           "excerpt": "",
           "detail": "제목"
         },
         {
           "id": "F8",
-          "title": "Samsung to freeze salaries of 600 DX executives as rising chip costs squeeze profits",
-          "source": "Korea JoongAng Daily",
-          "published": "2026-12-16 17:07:55",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLVktSEJmMWhTY0dJanJFY01WS04wNENmNkhHdW1sRWxmR0lDTEkxZmlRcWk0S0pqYXByVDZNZ2FlUFpWNkIxY1RDdUdMOHotcUxQZkFOQWJXU0s5WlhEMTVVYU9ZNHMwTXN2dERzVEFteVRJc0x2YTFJNmRabVlZbklnblgyRkNhZ2xBMFFqaExoanRMYTJCMjRoTHg2Sk1Ncm5INnFobVl6NjR3TTFoSmdxLTJoemFkOHRfcW11SU5Fb1BUMUQtcHF2akVZVTlKUEdN?oc=5",
+          "title": "Samsung Electronics and SK Hynix Leverage Tragedy ... All ETF Holders Lose Money",
+          "source": "매일경제",
+          "published": "2026-12-16 17:40:26",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zbXN4aHNQOFNqblJzX2F6N0NIYU92OGVJVzd2aXlKVjVHSExLWnI1WmozTnB6WnJYb1Rya2tkUVQwVlBJUzUxLVpNWFV6eUE?oc=5",
           "excerpt": "",
           "detail": "제목"
         }
@@ -242,123 +242,123 @@
       "items": [
         {
           "id": "C1",
-          "title": "선출직 공무원이 이런 마음을 품는것이 바로",
+          "title": "이글이 자동 삭제되었군",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:16:44",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950642",
+          "published": "2026-12-16T19:26:07",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950919",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "바로 지금 같은 독재 정권",
-          "body_chars": 14
+          "key_sentences": "시일야 방성대곡 ​ 이게 나라냐 ~~~찢명이 박통 반대하면서 한말 국민이 원치않는 정치 활동 ​ 무능에 가까운 주가 관리 삼권 분립 무너 뜨린 정치 놀음 지꼴리는데로 인사 참사 인사 지옥 ​ 국민을 무시하고 개돼지 취급하는 걸로 밖에 않보인다 ​ ​ 이게 나라냐? 우리 후손들은 우짜라는",
+          "body_chars": 217
         },
         {
           "id": "C2",
-          "title": "쌍바닥",
+          "title": "돈이 있어야 사지■■■■■■■",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:16:34",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950638",
+          "published": "2026-12-16T19:25:12",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950895",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "확인했으면 무조건 풀매수. 다음주 25만에 팔아.",
-          "body_chars": 27
-        },
-        {
-          "id": "C3",
-          "title": "내일",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:16:15",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950631",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "도착할역은 18만 역입니다",
-          "body_chars": 14
-        },
-        {
-          "id": "C4",
-          "title": "武家據",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:16:09",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950626",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "온양당...",
-          "body_chars": 6
-        },
-        {
-          "id": "C5",
-          "title": "시일야 방성대곡",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:16:05",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950624",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "이게 나라냐 ~~~찢명이 박통 반대하면서 한말 국민이 원치않는 정치 활동 ​ 무능에 가까운 주가 관리 삼권 분립 무너 뜨린 정치 놀음 지꼴리는데로 인사 참사 인사 지옥 ​ 국민을 무시하고 개돼지 취급하는 걸로 밖에 않보인다 ​ ​ 이게 나라냐? 우리 후손들은 우짜라는 말이가 ? ​ 대한",
-          "body_chars": 206
-        },
-        {
-          "id": "C6",
-          "title": "평단 복귀해야 분내맡으러 가는데..",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:15:54",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950617",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "요새 안뽑았더니막대기가 좀 딴딴혀..",
-          "body_chars": 20
-        },
-        {
-          "id": "C7",
-          "title": "대단합니다",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:15:48",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950615",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "감사드려요 ​",
-          "body_chars": 49
-        },
-        {
-          "id": "C8",
-          "title": "올듯",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:14:43",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950590",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "15만오천쯤오면 매수해서 17만에팔면 될듯",
+          "key_sentences": "다들 쳐물려 그지 됐는데■■■■■■■■■■",
           "body_chars": 23
         },
         {
-          "id": "C9",
-          "title": "미국이 15% 지분요구 한거 막아놨더니 증여세 절세하고 있네",
+          "id": "C3",
+          "title": "층여세 기준일 1월12일",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:14:18",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950574",
+          "published": "2026-12-16T19:24:17",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950868",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "진짜 가지가지한다 ​ 증시급락으로 증여세 많이 줄여서 기분좋냐 ​ 불난집에서 고기구워먹는짓거리",
-          "body_chars": 53
+          "key_sentences": "그전까지 증여세 절세하려고 주가찍어누르고 1월12일 이후 주가올려서 세금낸다.그래서 일부러 주주환원발표도 1월말로 미루고 있잖아 속보인다~~~~",
+          "body_chars": 80
+        },
+        {
+          "id": "C4",
+          "title": "2만원 오면 사셔...",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T19:24:07",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950862",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "1만9천원사려고 애쓰지말고...",
+          "body_chars": 17
+        },
+        {
+          "id": "C5",
+          "title": "그냥 오늘",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T19:22:50",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950828",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "팔아버렸다. 하락중 양봉이라 보고...",
+          "body_chars": 21
+        },
+        {
+          "id": "C6",
+          "title": "범죄를 저지르면 안됩니다.",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T19:22:13",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950808",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "우리모두 범죄를 저지르지 맙시다. 특히 조폭처럼 살면 안됩니다. 조폭이 돼서 대법원장을 탄핵하면 안됩니다. 어떻게 심판받을 자들이 헌법이 만든 대법원장을 탄핵합니까? 국회의원이 신입니까? 지깟것들이 뭔데 제멋대로 나라를 흔듭니까?",
+          "body_chars": 128
+        },
+        {
+          "id": "C7",
+          "title": "코스피 5천이 낙동강 방어선인듯.",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T19:21:54",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950797",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "밀리면 다 죽는거야. 정치도 기업도 연금도 개인도.. 5000 방어에 올인!",
+          "body_chars": 42
+        },
+        {
+          "id": "C8",
+          "title": "진짜 하나 알려줌.",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T19:20:06",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950742",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "18일 오전 마이크론 실발. -> 예상치 상회. 23일 미 PCE 발표 -> 유가인하로 예상치 부합 또는 하회 28일 리벨런싱 물량, 숏커버링, 배당금목적 매수유입으로 23~28만 가능성 $",
+          "body_chars": 106
+        },
+        {
+          "id": "C9",
+          "title": "괴뢰법관 자격없다",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T19:20:00",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950736",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "도적넘들 사표던지는게 애국이자 임간적 도리다",
+          "body_chars": 24
         },
         {
           "id": "C10",
-          "title": "★독재타도! 나도 민주화 운동한다! 독재타도!",
+          "title": "아니 와 간거야? 꼬박꼬박",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:13:58",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950568",
+          "published": "2026-12-16T19:19:19",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950717",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "복붙이라고 하는 똥팔육 물러가라! ​ 니네들이하면 민주화 운동이고? ​ 우리가 하면 극우인가? ​ 독재타도!",
-          "body_chars": 60
+          "key_sentences": "마눌이랑 ​ 이번에 극홀대 받았다며 어이없네 작년엔 마스가거리며 신나게 쳐돌아다니더니 마스가 망ㅋㅋ ​ 계곡정비가 딱맞는 그릇 ​",
+          "body_chars": 138
         }
       ],
       "detail": "",
