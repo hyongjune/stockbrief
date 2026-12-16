@@ -11,7 +11,7 @@
           "published": "2026-12-16 15:41:00",
           "url": "https://n.news.naver.com/mnews/article/005/0001891651",
           "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 19,
+          "cluster_size": 43,
           "body_ok": true,
           "body_kind": "기사 본문",
           "key_sentences": ["가전 등 완제품 사업 부문인 DX(디바이스경험) 부문 임원 600여명 전원이 내년 연봉을 동결하기로 결정했다.", "  삼성전자는 경영진과 임원들부터 실적 부진의 책임을 통감하고 내년에 흑자 전환을 하겠다는 결의를 다지기 위해 이같이 결정했다고 16일 밝혔다."],
@@ -19,19 +19,6 @@
         },
         {
           "id": "N2",
-          "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 “시장 탓만 할 수 ...",
-          "source": "중앙일보",
-          "published": "2026-12-16 14:56:00",
-          "url": "https://n.news.naver.com/mnews/article/025/0003573005",
-          "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 19,
-          "body_ok": true,
-          "body_kind": "기사 본문",
-          "key_sentences": ["삼성전자 디바이스경험(DX)부문 임원 600여명이 내년 연봉을 동결한다.", "16일 삼성전자에 따르면 이번 연봉 동결은 임원 개인의 고과와 관계없이 적용된다."],
-          "body_chars": 978
-        },
-        {
-          "id": "N3",
           "title": "삼성전자·SK하이닉스, AI 우려 딛고 동반 1%대 반등[핫스탁](종합)",
           "source": "뉴시스",
           "published": "2026-12-16 15:44:00",
@@ -44,20 +31,20 @@
           "body_chars": 521
         },
         {
-          "id": "N4",
-          "title": "[그래픽] 3분기 기업 영업이익률 18.2%…삼성·하이닉스 빼면 5.4%",
-          "source": "뉴시스",
-          "published": "2026-12-16 14:57:00",
-          "url": "https://n.news.naver.com/mnews/article/003/0014387425",
+          "id": "N3",
+          "title": "피 한 번 뽑아 100종 암 신호 찾는다…美 첫 허가, 삼성도 뛰어든 이 ...",
+          "source": "중앙일보",
+          "published": "2026-12-16 15:57:00",
+          "url": "https://n.news.naver.com/mnews/article/025/0003573031",
           "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 2,
+          "cluster_size": 1,
           "body_ok": true,
           "body_kind": "기사 본문",
-          "key_sentences": ["[서울=뉴시스] 한국은행이 16일 발표한 '3분기 기업경영분석 결과'에 따르면 국내 기업의 매출액 증가율은 30.5%, 영업이익률은 18.2%로 집계됐다.", "한은에 따르면 삼성전자와 SK하이닉스를 제외하면 전산업 영업이익률은 18.2%에서 5.4%로 낮아진다."],
-          "body_chars": 220
+          "key_sentences": ["이번 허가로 미국 내 보험 적용 가능성이 커지면서 삼성 등 국내 기업들이 뛰어든 다중암 조기 검사 시장도 커질 전망이다.", "미국 바이오 기업 그레일은 15일(현지시간) 다중암 조기 검사 ‘갤러리’가 FDA로부터 정식 시판 허가를 받았다고 밝혔다."],
+          "body_chars": 1667
         },
         {
-          "id": "N5",
+          "id": "N4",
           "title": "[위기의 삼성 DX]① 매출 9조 늘었는데…영업이익률 0%대",
           "source": "블로터",
           "published": "2026-12-16 15:56:00",
@@ -68,6 +55,19 @@
           "body_kind": "기사 본문",
           "key_sentences": ["삼성전자 DX(디바이스경험)부문이 임원 전원 연봉 동결에 나설 만큼 심각한 경영난을 겪고 있다.", "영업비용 19조 급증…연초 벌어둔 이익도 반토막16일 금융감독원 전자공시시스템에 따르면 삼성전자 DX부문은 올해 3분기까지 누적 매출 152조7316억원, 영업이익 1조3237억원을 기록했다."],
           "body_chars": 1917
+        },
+        {
+          "id": "N5",
+          "title": "반값 스마트워치…샤오미·화웨이, 삼성 빈자리 노린다",
+          "source": "한국경제TV",
+          "published": "2026-12-16 15:53:00",
+          "url": "https://n.news.naver.com/mnews/article/215/0001276437",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 1,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["중국 기업들이 판매 부진에 빠진 스마트폰을 대신해 스마트워치를 내세워 국내 IT 시장 공략에 속도를 내고 있다.", "16일 IT업계에 따르면 샤오미코리아는 지능형 사물인터넷(AIoT)을 접목한 제품을 중심으로 국내 사업에 집중한다는 내부 방침을 세웠다."],
+          "body_chars": 885
         },
         {
           "id": "N6",
@@ -84,23 +84,23 @@
         },
         {
           "id": "N7",
-          "title": "반값 스마트워치…샤오미·화웨이, 삼성 빈자리 노린다",
-          "source": "한국경제TV",
-          "published": "2026-12-16 15:53:00",
-          "url": "https://n.news.naver.com/mnews/article/215/0001276437",
-          "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 1,
-          "body_ok": true,
-          "body_kind": "기사 본문",
-          "key_sentences": ["중국 기업들이 판매 부진에 빠진 스마트폰을 대신해 스마트워치를 내세워 국내 IT 시장 공략에 속도를 내고 있다.", "16일 IT업계에 따르면 샤오미코리아는 지능형 사물인터넷(AIoT)을 접목한 제품을 중심으로 국내 사업에 집중한다는 내부 방침을 세웠다."],
-          "body_chars": 885
-        },
-        {
-          "id": "N8",
           "title": "부품가 고공행진 지속…삼전, 갤럭시 수익성확보 전략 마련 나선다",
           "source": "디지털타임스",
           "published": "2026-12-16 15:47:00",
           "url": "https://n.news.naver.com/mnews/article/029/0003064849",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 1,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["주요 메모리 가격 전주 수준 유지…LPDDR4X은 일부 하락“연말 보합은 일시적…내년 스마트폰 생산 부담 이어질 것” 천정부지로 치솟던 스마트폰 메모리 가격이 연말 들어 숨 고르기에 들어간 가운데 삼성전자 모바일경험(MX)사업부가 내년 갤럭시 사업의 수익성 확보를 위한 전략 마련에 나선다.", "16일 메모리 가격 정보 사이트 메모리마켓 가격표(15일 기준)에 따르면 LPDDR5X 128Gb 제품 가격은 235달러로 전주와 같았다."],
+          "body_chars": 1703
+        },
+        {
+          "id": "N8",
+          "title": "갤럭시Z플립, 단종 안된다…삼성 서버서 모델명 포착",
+          "source": "지디넷코리아",
+          "published": "2026-12-16 15:46:00",
+          "url": "https://n.news.naver.com/mnews/article/092/0002449829",
           "detail": "네이버 증권 종목 뉴스",
           "cluster_size": 1,
           "body_ok": false,
@@ -238,131 +238,129 @@
       ]
     },
     "community": {
-      "status": "본문 10건 / 수집 목록 10건",
+      "status": "본문 8건 / 수집 목록 10건",
       "items": [
         {
           "id": "C1",
-          "title": "한준호, 용해인, 강금실,,,,",
+          "title": "4분기 예상 배당금은 6,134(약40조)입니다.",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:59:12",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943289",
+          "published": "2026-12-16T16:02:43",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943501",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "이놈의 정권은 참 천거할 인물도 드럽게 없네ㅋ",
-          "body_chars": 25
+          "key_sentences": "참고하십시요.",
+          "body_chars": 7
         },
         {
           "id": "C2",
-          "title": "12월28일 이번 배당금은 얼마일까요?",
+          "title": "삼성 15조 하닉 10조 상당의 임직원용 매물 폭탄 언제 터지나, 부관참시 하불식육미 지록위마 각자도생 파산의 시대, 티라 토끼",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:59:10",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943287",
+          "published": "2026-12-16T16:02:10",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943462",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "크게 성투하시길바랍니다",
-          "body_chars": 12
+          "key_sentences": "자사주 매입이 이제 폭탄으로....... ​ Wow 놀면서 잘 먹고 잘 살자 유람선도 코피나게 타보고 화이팅 차차차 지화자 ​",
+          "body_chars": 108
         },
         {
           "id": "C3",
-          "title": "큰손들 총알이 떨어질까봐 난 정말 걱정이 됩니다",
+          "title": "죄명이가 나라를 아작을 내는구나 ...",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:58:33",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943265",
+          "published": "2026-12-16T16:02:10",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943460",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "왜냐바면 외인들이 6만원 이하에서 매수한 25억주를 개미들이 과연 받아낼수가 있을지 의문이기 때문 입니다",
-          "body_chars": 59
+          "key_sentences": "3천으로 복귀 기대는 끝... 엽기적인 행정 인사 광신도들 절대 아바뀐다 엽기적인 이죄명",
+          "body_chars": 49
         },
         {
           "id": "C4",
-          "title": "원리원칙 넘지키다 망한다 ㅋ",
+          "title": "좀참으세요",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:58:25",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943257",
+          "published": "2026-12-16T16:02:09",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943458",
           "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "지금은 이사회열어서 자사주 사야할때인데 ㅋ뭐하고있는건지 ㅋ싸게사는게 회사나 주주입장에서 좋은데 ㅋ아니면 종업원용 모자라는 자사주 더 매입하든지 ㅋ진짜 몸 너무사린다 ㅋ회사를 위해일하는게 아니라 욕안먹고 안짤릴려고 일하는건지 ㅋ정기적으로 개미주주와 회의도 좀하고해라 ㅋ개미주주는 채권자가 ",
-          "body_chars": 167
+          "body_ok": false,
+          "body_kind": "본문 확보 실패",
+          "body_error": "제목 외 공개 본문을 읽지 못함"
         },
         {
           "id": "C5",
-          "title": "금일 매우 귀중한 반등이 나왔습니다.",
+          "title": "이렇게 지켜 보고 있다고 /",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:57:08",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943192",
+          "published": "2026-12-16T16:01:49",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943438",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "비록 작은 반등이긴 하지만 바닥을 찍었다는 큰 의미로 받아 들이시면 될것 같습니다. 이제 더 내려갈게 없다는 뜻이죠. 지금은 팔때가 아니고 주워 담는 호기이며 모두 부자 되시기 바랍니다. 내년 상반기까지 주욱 갑니다. 65.",
-          "body_chars": 127
+          "key_sentences": "잘 해야 살아남는다 / 주식의 길을 읽어라 /",
+          "body_chars": 26
         },
         {
           "id": "C6",
-          "title": "삼성전자 떴습니다.",
+          "title": "본인 주식이나 신경써",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:56:52",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943176",
+          "published": "2026-12-16T16:01:19",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943405",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "삼성전자 , ​",
-          "body_chars": 50
+          "key_sentences": "제발 헛소리 그만하자 상승 하락은 아무도 모른다",
+          "body_chars": 26
         },
         {
           "id": "C7",
-          "title": "직원들뿐 아니라 주주환 정책 시행하라!! 자사주 매집소각!",
+          "title": "결정적인 이슈 한방이 있었네,,, ㅎㅎ 역시나",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:56:19",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943150",
+          "published": "2026-12-16T16:01:17",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943403",
           "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "마이크론 15%자사주 매입소각 폭등중이다. 마이크론 770불때 삼성전자 21만원이였다. ​ 근데 지금 17만원대이다. ​ 말이되는가? 증여세 절감때문인가? ​ 제발 주주들좀 살려주세요",
-          "body_chars": 103
+          "body_ok": false,
+          "body_kind": "본문 확보 실패",
+          "body_error": "제목 외 공개 본문을 읽지 못함"
         },
         {
           "id": "C8",
-          "title": "식당하는 자영업자가 민주당지지 좌파임요즘 길에 사람이 없고 너무 장사가 안된다고 한탄함.",
+          "title": "오늘 분위기에 매수한 사람들 많겠지",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:56:19",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943149",
+          "published": "2026-12-16T16:00:46",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943368",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "펌 식당하는 자영업자가 민주당지지 좌파임 요즘 길에 사람이 없고 너무 장사가 안된다고 한탄함. ​ 난 장사하는 좌파 얘한테 어디서부터 설명을 해줘야할지 모르겠음",
-          "body_chars": 91
+          "key_sentences": "쳐다보면 상승 할거 같아서 매수 클릭 하게됨.. 운에 맡겨야지...",
+          "body_chars": 37
         },
         {
           "id": "C9",
-          "title": "요즘 외인은 다타족들만 거래중",
+          "title": "삼전",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:56:07",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943142",
+          "published": "2026-12-16T16:00:26",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943349",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "거의 주가 바닥에 나타는 현상임",
-          "body_chars": 17
+          "key_sentences": "오전에 처올리지나말지 소부장들만겁나오르게하고 꼬꾸라지네 이지널하니 누가소부장하지이걸매수하것냐",
+          "body_chars": 51
         },
         {
           "id": "C10",
-          "title": "개미들의 한계",
+          "title": "12.16. 코스피.삼성전자.하이닉스 ...매매동향.",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:56:03",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943138",
+          "published": "2026-12-16T16:00:25",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433943347",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "외인들이 트릭을 써가며 팔아먹네. 장중에 사는 척 하다가 막장에 갖다 버리는 작전이네. 개미들은 여지없이 걸려들고 기관은 어쩔수 없는 방어용 매수로 일관하는군. 나스닥 선물이 급등한 상태에도 매도세인 외인들. 본장에서 나스닥이 꺽이기라도 하면 내일도 박살. 미미한 반등뒤에 폭락을 반복한",
-          "body_chars": 166
+          "key_sentences": "​ [ 2026년 1.1.~ 12.16. 코스피 매매동향 ] ​ ​ 코스피 외국인 / 연기금/ 투신 / 보험 / 은행 284.2조 매도. ​ 코스피 개인 / 금융투자 / 기관 238.4조 매수. ​ ​ [ 2026년 1.1. ~ 12.16. 삼성전자 + 하이닉스 매매동향 ] ​ ​ 삼성",
+          "body_chars": 577
         }
       ],
       "detail": "",
-      "body_count": 10
+      "body_count": 8
     },
     "dc": {
       "status": "본문 8건 / 수집 목록 8건",
