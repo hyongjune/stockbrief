@@ -11,10 +11,10 @@
           "published": "2026-12-16 15:41:00",
           "url": "https://n.news.naver.com/mnews/article/023/0004015727",
           "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 19,
+          "cluster_size": 30,
           "body_ok": true,
           "body_kind": "기사 본문",
-          "key_sentences": ["3줄 요약 ㆍ2~3분기 연속 영업 손실로 12년 만에 결정 ㆍ임원 인사 승진자 규모 1년 전보다 34% 줄여 ㆍ갤럭시A 생산 축소와 3대 신성장 동력 논의 스마트폰과 가전", "TV를 만드는 삼성전자 DX 부문 임원 600여명 전원이 내년 연봉을 동결하기로 했다."],
+          "key_sentences": ["2~3분기 연속 영업 손실로 12년 만에 결정", "임원 인사 승진자 규모 1년 전보다 34% 줄여"],
           "body_chars": 1238
         },
         {
@@ -24,10 +24,11 @@
           "published": "2026-12-16 15:41:00",
           "url": "https://n.news.naver.com/mnews/article/005/0001891651",
           "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 18,
-          "body_ok": false,
-          "body_kind": "본문 확보 실패",
-          "body_error": "Failed to perform HTTP request.\nCaused by error in `curl::curl_fetch_memory()`:\n! Timeout was reached [n.news.naver.com]:\nOperation timed out after 8002 milliseconds with 0 bytes received"
+          "cluster_size": 8,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["가전 등 완제품 사업 부문인 DX(디바이스경험) 부문 임원 600여명 전원이 내년 연봉을 동결하기로 결정했다.", "  삼성전자는 경영진과 임원들부터 실적 부진의 책임을 통감하고 내년에 흑자 전환을 하겠다는 결의를 다지기 위해 이같이 결정했다고 16일 밝혔다."],
+          "body_chars": 960
         },
         {
           "id": "N3",
@@ -36,7 +37,7 @@
           "published": "2026-12-16 14:38:00",
           "url": "https://n.news.naver.com/mnews/article/123/0002396305",
           "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 6,
+          "cluster_size": 7,
           "body_ok": true,
           "body_kind": "기사 본문",
           "key_sentences": ["삼성전자가 미국 5위 주택 건설사 메리티지 홈즈(Meritage Homes)와 가전제품 독점 공급 계약을 체결했다.", "삼성전자는 16일 내년부터 2029년까지 메리티지 홈즈가 미국 전역에 건설하는 신규 주택에 생활가전을 독점 공급한다고 밝혔다."],
@@ -44,68 +45,67 @@
         },
         {
           "id": "N4",
-          "title": "[그래픽] 3분기 기업 영업이익률 18.2%…삼성·하이닉스 빼면 5.4%",
-          "source": "뉴시스",
-          "published": "2026-12-16 14:57:00",
-          "url": "https://n.news.naver.com/mnews/article/003/0014387425",
+          "title": "미래에셋운용 &quot;내년 성장주·인컴 자산 균형 투자 필요&quot;",
+          "source": "파이낸셜뉴스",
+          "published": "2026-12-16 15:46:00",
+          "url": "https://n.news.naver.com/mnews/article/014/0005620252",
           "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 2,
-          "body_ok": true,
-          "body_kind": "기사 본문",
-          "key_sentences": ["[서울=뉴시스] 한국은행이 16일 발표한 '3분기 기업경영분석 결과'에 따르면 국내 기업의 매출액 증가율은 30.5%, 영업이익률은 18.2%로 집계됐다.", "한은에 따르면 삼성전자와 SK하이닉스를 제외하면 전산업 영업이익률은 18.2%에서 5.4%로 낮아진다."],
-          "body_chars": 220
+          "cluster_size": 1,
+          "body_ok": false,
+          "body_kind": "본문 확보 실패",
+          "body_error": "Failed to perform HTTP request.\nCaused by error in `curl::curl_fetch_memory()`:\n! Timeout was reached [n.news.naver.com]:\nOperation timed out after 8002 milliseconds with 0 bytes received"
         },
         {
           "id": "N5",
-          "title": "“코스피 5000선 탈환”…반도체주 반등에 장중 저점서 200포인트 상승",
-          "source": "디지털데일리",
-          "published": "2026-12-16 14:35:00",
-          "url": "https://n.news.naver.com/mnews/article/138/0002252324",
+          "title": "갤럭시Z플립, 단종 안된다…삼성 서버서 모델명 포착",
+          "source": "지디넷코리아",
+          "published": "2026-12-16 15:46:00",
+          "url": "https://n.news.naver.com/mnews/article/092/0002449829",
           "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 2,
+          "cluster_size": 1,
           "body_ok": true,
           "body_kind": "기사 본문",
-          "key_sentences": ["외국인 매도세는 이어졌지만 기관과 기타법인의 매수세가 유입되면서 장중 저점보다 200포인트 넘게 반등했다.", "이후 낙폭을 만회하고 상승 전환해 장중 저점보다 208.27포인트(4.28%) 올랐다."],
-          "body_chars": 1722
+          "key_sentences": ["샘모바일 보도…\"플립9 내년 출시 유력\"지난 봄 단종설이 제기됐던 삼성전자의 폴더블 스마트폰 ‘갤럭시Z플립’ 시리즈가 내년에도 출시될 가능성이 커지고 있다.", "샘모바일 등 외신은 15일(현지시간) 삼성전자 서버에서 차세대 폴더블폰 ‘갤럭시Z플립9’ 모델 번호가 포착돼 출시 가능성이 제기됐다고 보도했다."],
+          "body_chars": 652
         },
         {
           "id": "N6",
-          "title": "삼전닉스 반등…5천피 붕괴 뒤 회복",
-          "source": "SBS Biz",
-          "published": "2026-12-16 15:40:00",
-          "url": "https://n.news.naver.com/mnews/article/374/0000549759",
+          "title": "토스證 “내년 코스피 하반기 반등…美 증시는 지수보다 종목”",
+          "source": "서울경제",
+          "published": "2026-12-16 15:45:00",
+          "url": "https://n.news.naver.com/mnews/article/011/0004693481",
           "detail": "네이버 증권 종목 뉴스",
           "cluster_size": 1,
           "body_ok": true,
           "body_kind": "기사 본문",
-          "key_sentences": ["[앵커]오늘(16일) 하락 출발한 코스피가 오후 들어 상승 전환해 5천선을 회복했습니다.", "어제(15일) 급락했던 삼성전자와 SK하이닉스가 반등하면서 지수에 힘을 실었습니다."],
-          "body_chars": 886
+          "key_sentences": ["하이닉스 감익 우려 선반영美 빅테크 설비투자 계획이 변수빅테크 투자 여력에 주가 차별화 토스증권은 내년 하반기 코스피지수가 반등하더라도 올해 고점을 넘기는 쉽지 않을 것으로 내다봤다.", "토스증권 리서치센터는 이 같은 내용의 투자자 2000여 명의 질문을 토대로 내년 시장 전망을 담은 보고서 ‘QnA 2027’을 발간했다고 16일 밝혔다."],
+          "body_chars": 1540
         },
         {
           "id": "N7",
-          "title": "코스피, AI반도체 저가매수 유입에 5000선 회복 마감",
-          "source": "한국경제",
-          "published": "2026-12-16 15:39:00",
-          "url": "https://n.news.naver.com/mnews/article/015/0005366425",
+          "title": "美, 中 반도체 기술 추격 ‘우회로’까지 막는다",
+          "source": "조선일보",
+          "published": "2026-12-16 15:44:00",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015729",
           "detail": "네이버 증권 종목 뉴스",
           "cluster_size": 1,
           "body_ok": true,
           "body_kind": "기사 본문",
-          "key_sentences": ["삼성전자 시총 1000조 회복추가 긴축 우려에도 반도체", "전력株 '상승'외국인 '팔자' 기관 '사자' 코스피지수가 추가 긴축 우려에도 불구하고 인공지능(AI) 반도체 저가매수세 유입에 하루 만에 반등하며 5000선을 회복했다."],
-          "body_chars": 926
+          "key_sentences": ["미세공정 이어 AI칩 전력 효율 높이는 기술도 통제 3줄 요약", "AI 반도체 전력 손실 줄이는 핵심 기술"],
+          "body_chars": 1519
         },
         {
           "id": "N8",
-          "title": "메모리 양극화 “IT는 찬바람, AI는 품귀”… D램 현물가 2개월 연속 ...",
-          "source": "매일경제",
-          "published": "2026-12-16 15:39:00",
-          "url": "https://n.news.naver.com/mnews/article/009/0005778699",
+          "title": "美의회, AI칩 中 우회 유출 점검…韓 등 10개국 수출 내역 요구",
+          "source": "동아일보",
+          "published": "2026-12-16 15:44:00",
+          "url": "https://n.news.naver.com/mnews/article/020/0003770228",
           "detail": "네이버 증권 종목 뉴스",
           "cluster_size": 1,
           "body_ok": true,
           "body_kind": "기사 본문",
-          "key_sentences": ["DDR4 8Gb 7주 연속 하락DDR5도 최근 4주간 11.6%↓IT 수요 부진", "연말 재고 조정 겹쳐AI 서버용은 여전히 공급 부족 인공지능(AI) 열풍에 고공행진하던 D램 현물가격이 하락세를 이어가고 있다."],
-          "body_chars": 1203
+          "key_sentences": ["SK하이닉스 HBM, 中 밀반입 의혹도 거론미국 의회가 자국의 첨단 인공지능(AI) 반도체를 제3국을 경유해 중국으로 유출한 사례들을 점검한다며 한국으로의 AI 반도체 수출 내역도 검토 대상에 올렸다.", "특히 미 상원 은행위원회 민주당 간사인 엘리자베스 워런 의원은 하워드 러트닉 상무장관과 제프리 케슬러 상무부 산업안보 담당 차관에게 “엔비디아 첨단 AI 반도체를 수출하는 기업들에게 ‘수출허가 예외 규정’을 적용한 내역을 제출하라”는 서한을 10일 보냈다."],
+          "body_chars": 1269
         }
       ],
       "body_count": 7
@@ -115,6 +115,15 @@
       "items": [
         {
           "id": "F1",
+          "title": "Samsung Electronics DX Executives Freeze Salaries Amid Consecutive Losses",
+          "source": "조선일보",
+          "published": "2026-12-16 15:45:20",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHpwQXZSTjRaS3ExejBlZ0lnamVVMFViS01IczZqVVU4dHFiSFIzT1k3YThwa3gwc0FpYzhOQ3pBcWwwXzFuYmg0T1pxSGtVM2RpcmIxR25BTEU3Z2ZfSWV4NndnX2xqUlJ1aVNDZGpITmMzNkdLTEZjWkxhd1lwUlBLajVVYkFo?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F2",
           "title": "Samsung Freezes Pay for 600 DX Execs After 1.6T Won Loss",
           "source": "shattered.io",
           "published": "2026-12-16 15:01:50",
@@ -123,7 +132,7 @@
           "detail": "제목"
         },
         {
-          "id": "F2",
+          "id": "F3",
           "title": "South Korea's Buybacks Top 100 Trillion Won: Just 13 Trillion Without Samsung Electronics, SK hynix",
           "source": "매일경제",
           "published": "2026-12-16 14:58:03",
@@ -132,7 +141,7 @@
           "detail": "제목"
         },
         {
-          "id": "F3",
+          "id": "F4",
           "title": "Samsung-backed Grail wins FDA approval for multicancer blood test",
           "source": "Chosunbiz",
           "published": "2026-12-16 14:57:00",
@@ -141,7 +150,7 @@
           "detail": "제목"
         },
         {
-          "id": "F4",
+          "id": "F5",
           "title": "Samsung Wins Exclusive Meritage Homes Deal",
           "source": "Businesskorea",
           "published": "2026-12-16 14:47:16",
@@ -150,7 +159,7 @@
           "detail": "제목"
         },
         {
-          "id": "F5",
+          "id": "F6",
           "title": "Korean Companies' Q3 Performance Hits Record High, But Semiconductor Boom Masks Weakness Elsewhere",
           "source": "조선일보",
           "published": "2026-12-16 14:46:01",
@@ -159,7 +168,7 @@
           "detail": "제목"
         },
         {
-          "id": "F6",
+          "id": "F7",
           "title": "Samsung Device Experience Division's 600 execs to freeze salary next year",
           "source": "The Korea Times",
           "published": "2026-12-16 14:36:04",
@@ -168,20 +177,11 @@
           "detail": "제목"
         },
         {
-          "id": "F7",
+          "id": "F8",
           "title": "South Korea's Samsung Electronics Freezes Salaries for 600 DX Division Executives as Two Straight Quarters of Losses Spur Push for Return to Profit",
           "source": "BigGo Finance",
           "published": "2026-12-16 14:25:00",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hSXctVWU0SHprbU9qanl1UzVUSnpoalZyWFRVZjRtaE5BME5WckxPTDBxcjljZ1gxU2x3S1V6YjFGeHRXMl8xVEl5TXhKMzM5WHpKcUZ4bFduSkNaTHBWSVZzMGlXYXllc3FXSGVqTWxrUXpMbGc?oc=5",
-          "excerpt": "",
-          "detail": "제목"
-        },
-        {
-          "id": "F8",
-          "title": "Samsung Electronics DX Division to Freeze Salaries for 600 Executives Next Year to Focus on Turning a Profit",
-          "source": "재경일보",
-          "published": "2026-12-16 14:20:07",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBoYzAzelVkRjRYTDBFS2lWcklNeEFPR0tpRzE5Y3h6SlBwRHNCQ1M0b1JXQTNuRFFvdV96ZnVfNmtRbWxnT1BFdWJCM010Sm1oQkJkeEh6ejVqT01rbEV1c1dR?oc=5",
           "excerpt": "",
           "detail": "제목"
         }
@@ -238,130 +238,131 @@
       ]
     },
     "community": {
-      "status": "본문 9건 / 수집 목록 10건",
+      "status": "본문 10건 / 수집 목록 10건",
       "items": [
         {
           "id": "C1",
-          "title": "광주 반도체 꿈도꾸지마라",
+          "title": "왜인 팔아도 안떨어지노?",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:41:54",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942232",
+          "published": "2026-12-16T15:48:09",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942638",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "미국도 안된다고했고 국민 대부분 반대한다!",
-          "body_chars": 23
+          "key_sentences": "뭔 일이야?",
+          "body_chars": 6
         },
         {
           "id": "C2",
-          "title": "야들아 외국형아들 매수세로 돌아섰딘",
+          "title": "매물대분석표 보면서 1차 추매 들갔네요",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:41:34",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942202",
+          "published": "2026-12-16T15:47:45",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942614",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "쟤들도 한계가있는거다 내일부터 조금씩이라도 올라가겄다 팔사람은 팔고 엉아는 18만원 중반부터 분할매도 할란다",
-          "body_chars": 60
-        },
-        {
-          "id": "C3",
-          "title": "삼전주가는왜죽을쑤고있을까?고점38-17반토막더",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:41:29",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942197",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "첫째-- 무지비한공매세력때문..둘째..막대한잉여금소각유보방치때문...셋째..지주사의지배구조때문..용이세금등등.복합적인 리스크때문에..주가고점 반에반토막 시레기가되어부렷지... ​",
-          "body_chars": 99
-        },
-        {
-          "id": "C4",
-          "title": "왜 강남 3구가 이런 줄 알겠다",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:41:23",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942187",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "배달 오토바이 막은 청담동 아파트…경찰에 \"집회 장소도 옮겨달라 ​ ​ 오세후니를 뽑지 않나 국힘을 봅지 않나 ​ 이지역은 나만 아니면 돼 내로남불에 ​ 부동산에 미친 인간들이 사나 ​",
-          "body_chars": 103
-        },
-        {
-          "id": "C5",
-          "title": "역시나 결정적인 한 방이 빡!!,,,,,,",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:41:16",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942181",
-          "detail": "제목",
-          "body_ok": false,
-          "body_kind": "본문 확보 실패",
-          "body_error": "제목 외 공개 본문을 읽지 못함"
-        },
-        {
-          "id": "C6",
-          "title": "한시적으로",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:41:13",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942174",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "공매도금지시키고증안펀드투입시켜라 ​",
-          "body_chars": 19
-        },
-        {
-          "id": "C7",
-          "title": "축하",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:41:12",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942172",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "해뿌요 ㅋㅋㅋㅋ",
+          "key_sentences": "도움마이되노..",
           "body_chars": 8
         },
         {
-          "id": "C8",
-          "title": "악재 유출됏네요,,;;",
+          "id": "C3",
+          "title": "참말이지..",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:40:33",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942130",
+          "published": "2026-12-16T15:46:57",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942563",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "대응해야게써요 ​",
-          "body_chars": 51
+          "key_sentences": "신기허네거 ​",
+          "body_chars": 73
+        },
+        {
+          "id": "C4",
+          "title": "빅 기사네요ㄷㄷ",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:46:39",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942553",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "ㄷㄷ참고하세요 ​",
+          "body_chars": 76
+        },
+        {
+          "id": "C5",
+          "title": "자꾸 희망 고문 하지 말고 7만원 갔으면",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:46:37",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942549",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "유튜버중 한 박사가 7먼원에서 이야기하다가 이제는 담합 소송지면 사만원 이아기 하던데 그냥 7만 가자",
+          "body_chars": 57
+        },
+        {
+          "id": "C6",
+          "title": "2027년",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:46:34",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942547",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "44만을 터치 할지, 평균가를 갈지 궁금함",
+          "body_chars": 23
+        },
+        {
+          "id": "C7",
+          "title": "웬만하면",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:46:25",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942536",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "주식하지마라-- 박살난다--- 개미들은 무조건 디지게 되어있다-- 이ㅉ명 실수 레버리지 만든것--",
+          "body_chars": 54
+        },
+        {
+          "id": "C8",
+          "title": "오늘밤은 미국장이 오르려나보지?",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T15:46:25",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942534",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "​ 웬지..오늘밤 미국장이 ​ 오를거같네",
+          "body_chars": 22
         },
         {
           "id": "C9",
-          "title": "수급",
+          "title": "민주당의오만함과근시안적사고는 본인들을 고립시킬 것이고시간이 지나면 도태될 것이다.586세대 꼰대의 종언이 얼마 남지 않았다.",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:40:24",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942120",
+          "published": "2026-12-16T15:46:21",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942528",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "외. 매도 (124만주) 개관계 매수(73만주) 개인 매수(55만주) 연개금 매도(17만주) 기타법인 매도(3만4천주) 사모펀드. 매수 ​",
-          "body_chars": 77
+          "key_sentences": "민주당 본인들이 운동권 시절, 주사파와 종북 세력의 지시를 받고서 데모를 하더니, ​ 지금 순수한 대학생들의 대법원장탄핵을 비판하는 시국선언 역시 누군가의 조종에 의해 이뤄진다고 생각한다. ​ 이러한 민주당의 오만하고 근시안적 사고는 더욱 더 민주당 본인들을 고립시킬 것이고 시간이 지나",
+          "body_chars": 243
         },
         {
           "id": "C10",
-          "title": "이게 가능하구나",
+          "title": "미래에서 왔습니다",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T15:39:51",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942078",
+          "published": "2026-12-16T15:46:04",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433942505",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "대박입니다 ​",
-          "body_chars": 49
+          "key_sentences": "14보이네요 긋럭",
+          "body_chars": 10
         }
       ],
       "detail": "",
-      "body_count": 9
+      "body_count": 10
     },
     "dc": {
       "status": "본문 8건 / 수집 목록 8건",
@@ -480,10 +481,10 @@
           "pages": 10,
           "text_pages": 10,
           "original_url": "https://stock.pstatic.net/stock-research/company/39/20261214_company_938629000.pdf",
-          "key_sentences": ["실적 Preview 2026. 12. 14 BUY(Maintain) 목표주가: 270,000원(하향) 삼성전자 (005930) 주가(12/11): 175,900원 4Q26 실적 기대치 하회 예상 시가총액: 10,283,604억원 4Q26 영업이익 124조원, 기대치 하회 예상.", "Stock Data KOSPI (12/11) 5,064.32pt 4Q26 영업이익 124조원, 기대치 하회 예상 52 주 주가동향 최고가 최저가 삼성전자의 4Q26 실적이 매출액 219조원(+12%QoQ)과 영업이익 124조원 362,500원 102,800원 최고/최저가 대비 등락율 -51.5% 71.1% (+15%QoQ)을 기록하며, 당사의 기존 전망치(매출액 228조원, 영업이익 134 수익률 절대 상대 조원)를 하회할 것으로 예상된다."],
-          "risk_sentences": "PC와 스마트폰의 유통 채널 재고 급 증, 신제품의 스펙 다운그레이드, 중국 CSPs의 수요 부진 영향으로 인해 범용 메모 반도체 Analyst 박유악 리의 가격 하락 전환 시점이 예상보다 앞당겨질 것으로 판단(DRAM 2Q27, NAND 1Q27 하락 전환).",
+          "key_sentences": ["이에 더해 중국 일평균 거래량(3M) 16,783천주 외국인 지분율 46.0% CSPs 업체들의 수요도 부진한 흐름을 보이고 있어, 2027년~2028년 범용 메 배당수익률(26E) 8.5% 모리에 대한 가격 전망치의 하향 조정이 필요하다고 판단된다.", "다만 HBM 부 BPS(26E) 89,617원 주요 주주 삼성생명보험 외 18인 19.7% 문의 실적은 예상대로 큰 폭의 성장세를 보이고 있어 긍정적이다."],
+          "risk_sentences": [],
           "target_price": "270,000원",
-          "opinion": null,
+          "opinion": "BUY",
           "body_chars": 21765
         },
         {
@@ -498,10 +499,10 @@
           "pages": 12,
           "text_pages": 12,
           "original_url": "https://stock.pstatic.net/stock-research/company/61/20261104_company_507672000.pdf",
-          "key_sentences": ["‘26~’28년 ROE는 각각 56%, 59%, 48%로 지난 25년 평균인 종가(2026.11.03) 219,500원 22%를 크게 상회할 전망이며, 고원형 ROE가 장기간 유지될 것으로 판단한다.", "과거 메모리 EPS(원) 6,564 46,029 74,427 88,763 업황에서는 2년 뒤의 이익을 가늠하기 어려웠으나, 이제는 HBM을 통해 중장기 BPS(원) 62,995 100,457 159,234 240,221 실적을 논의할 수 있게 됐다는 점, 그 자체에 주목한다."],
-          "risk_sentences": "이 불확실성이 멀티플을 누르는 동안 ‘27년 이익은 계속 상향되므로 EPS 상승과 멀티플 하락이 상쇄되는 구간이 이어질 전망이다.",
+          "key_sentences": ["이 불확실성이 멀티플을 누르는 동안 ‘27년 이익은 계속 상향되므로 EPS 상승과 멀티플 하락이 상쇄되는 구간이 이어질 전망이다.", "‘27년 하반기 이후에는, 실적 추정의 기준 연도가 ‘28년으로 넘어가고, 이후 신규 팹 물량이 소량 출하되면서 센티먼트상 우려는 커질 것이다."],
+          "risk_sentences": [],
           "target_price": "37만원",
-          "opinion": "Buy",
+          "opinion": "BUY",
           "body_chars": 19141
         },
         {
@@ -516,7 +517,7 @@
           "pages": 8,
           "text_pages": 3,
           "original_url": "https://stock.pstatic.net/stock-research/company/56/20261030_company_814644000.pdf",
-          "key_sentences": "430 삼성전자 KOSPI 380 330 280 230 180 130 80 25.10 26.2 26.6 26.10 × × × × (원) 삼성전자 600,000 500,000 400,000 300,000 200,000 100,000 0 24.10 25.10 26.10 ▬",
+          "key_sentences": [],
           "risk_sentences": [],
           "target_price": null,
           "opinion": null,
@@ -534,8 +535,8 @@
           "pages": 4,
           "text_pages": 4,
           "original_url": "https://stock.pstatic.net/stock-research/company/62/20261030_company_580511000.pdf",
-          "key_sentences": ["Kyobo Company Analysis IT 삼성전자 005930 3Q26 Review 사상 최대 실적, 메모리가 이끌었다 Oct 30, 2026 Buy 유지 3Q26 Review 메모리 업사이클 지속 삼성전자의 3Q26 연결기준 매출액은 195.4조원, 영업이익은 107.4조원으로 사상 최대 TP 500,000 원 유지 분기 실적 기록.", "HBM4 베이스다이 수요 확대와 2nm 고객 확보가 실적 개선을 견인할 것으로 예상. 2026년 최대 110조원 규모의 주주환원 가능성과 향후 FCF 확대를 감안하면, 높은 수익성의 지속 가능성 확인과 함께 메모리 산업의 사이클 할인율 축소 및 밸류에이션 재평가 기대."],
-          "risk_sentences": "MX/Networks와 VD/DA는 메모리 가격 상승에 따른 원가 부담으로 KOSDAQ (10/29) 753.23p 수익성 악화가 지속되는 가운데, SDC는 신제품 효과와 계절적 성수기에 힘입어 실적 개선.",
+          "key_sentences": ["이 자료에 게재된 내용들은 작성자의 의견을 정확하게 반영하고 있으며, 외부의 부당한 압력이나 간섭 없이 작성되었음을 확인합니다.", "동 자료는 제공시점 현재 기관투자가 또는 제3자에게 사전 제공한 사실이 없습니다."],
+          "risk_sentences": [],
           "target_price": "500,000원",
           "opinion": "BUY",
           "body_chars": 11554
@@ -552,8 +553,8 @@
           "pages": 9,
           "text_pages": 9,
           "original_url": "https://stock.pstatic.net/stock-research/company/57/20261030_company_969570000.pdf",
-          "key_sentences": ["2026년 10월 30일 I 기업분석_Earnings Review BUY (유지) 삼성전자 (005930) 목표주가(12M) 480,000원 2027년 영업이익 전망치 상향으로 방향 전환 현재주가(10.29) 232,000원 3Q26 Review: 메모리가 실적 견인 Key Data KOSPI 지수 (pt) 5,937.66 삼성전자의 26년 3분기 세부 실적이 발표되었다.", "2027년 실적을 상향했지 ROE 9.03 10.85 50.72 48.83 BPS 57,930 63,976 112,893 182,236 만, 글로벌 반도체 업체들의 멀티플 하향을 반영해 목표주가는 유지한다."],
-          "risk_sentences": "메모리 가격은 DRAM 40 50 20 0 0 12%, NAND 9% 상승으로 가정하고, B/G는 DRAM 17%, NAND 14% 증가할 것으로 추정 25.10 26.1 26.4 26.7 26.10 한다.",
+          "key_sentences": ["메모리 가격은 잠정 실적 발표 이후 추정 시가총액(십억원) 1,356,336.6 시가총액비중(%) 27.66 한 대로 DRAM이 20%, NAND가 17% 상승했다.", "26년 하반기 HBM4를 필두로 기술 경쟁력이 확인되었고, 2027년 HBM 시장 내 점유율은 유의미하게 확대될 전망이다."],
+          "risk_sentences": [],
           "target_price": "48만원",
           "opinion": "BUY",
           "body_chars": 20805
