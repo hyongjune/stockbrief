@@ -1,13 +1,13 @@
 {
   "code": "005930",
-  "collected_at": "2026-12-16 19:27:06",
+  "collected_at": "2026-12-17 08:00:36",
   "macro": [
     {
       "label": "원·달러 환율",
       "unit": "원",
       "url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1323.239990234375,
-      "date": "2026-12-15",
+      "value": 1354.599975585938,
+      "date": "2026-12-16",
       "source": "Yahoo Finance KRW=X",
       "note": "FRED 조회 실패: Failed to perform HTTP request.\nCaused by error in `curl::curl_fetch_memory()`:\n"
     },
@@ -15,8 +15,8 @@
       "label": "미국 10년 국채 금리",
       "unit": "%",
       "url": "https://finance.yahoo.com/quote/%5ETNX",
-      "value": 4.859000205994,
-      "date": "2026-12-14",
+      "value": 4.894999980927,
+      "date": "2026-12-16",
       "source": "Yahoo Finance ^TNX",
       "note": "FRED 조회 실패: Failed to perform HTTP request.\nCaused by error in `curl::curl_fetch_memory()`:\n"
     }
