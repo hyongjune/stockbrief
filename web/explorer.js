@@ -68,7 +68,7 @@ function changeStock(code){
   $("stockDate").textContent="시세 기준 "+l.date+" 종가 · "+(data.data_mode==="snapshot"?"저장 자료로 재현":match.mode==="live"?"온라인 수집":"저장 시세(온라인 실패)");
   $("runNote").textContent=(match.issues??[]).length?"참고: "+match.issues.join(" / "):"";
   $("companyStats").innerHTML=[
-    item("코스피 최신 종가",point(match.prices.at(-1).adj_m)),
+    item("코스피 최신 종가"+(l.market_date?" ("+l.market_date.slice(5)+")":""),point([...match.prices].reverse().find(p=>Number.isFinite(p.adj_m))?.adj_m)),
     item("20일 코스피 대비",pct(l.relative,"%p")),
     item("20일 업종 ETF 대비",pct(l.industry,"%p")),
     item("20일 연율화 변동성",pct(l.volatility).replace(/^\+/,"")),

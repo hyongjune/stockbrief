@@ -110,17 +110,19 @@ won <- function(x) paste0(formatC(x, format = "f", digits = 0, big.mark = ","), 
 signed_pct <- function(x, unit = "%") ifelse(is.finite(x), paste0(ifelse(x > 0, "+", ""), formatC(x, format = "f", digits = 2), unit), "자료 없음")
 # 제목 토큰의 자카드 유사도로 같은 이슈를 묶는다.
 cluster_titles <- function(titles, threshold = 0.3) {
+  # 단일 연결 군집: 두 제목의 토큰 자카드 유사도가 기준 이상이면 같은 이슈로 잇고, 이어진 묶음 전체를 한 이슈로 본다.
   tk <- lapply(titles, tokens)
-  cl <- rep(NA_integer_, length(titles)); k <- 0L
-  for (i in seq_along(titles)) {
-    if (!is.na(cl[i])) next
-    k <- k + 1L; cl[i] <- k
-    for (j in seq_along(titles)) if (is.na(cl[j]) && j > i) {
-      u <- length(union(tk[[i]], tk[[j]]))
-      if (u && length(intersect(tk[[i]], tk[[j]])) / u >= threshold) cl[j] <- k
+  n <- length(titles); parent <- seq_len(n)
+  find <- function(i) { while (parent[i] != i) i <- parent[i]; i }
+  if (n > 1) for (i in 1:(n - 1)) for (j in (i + 1):n) {
+    u <- length(union(tk[[i]], tk[[j]]))
+    if (u && length(intersect(tk[[i]], tk[[j]])) / u >= threshold) {
+      ri <- find(i); rj <- find(j)
+      if (ri != rj) parent[max(ri, rj)] <- min(ri, rj)
     }
   }
-  cl
+  roots <- vapply(seq_len(n), find, integer(1))
+  match(roots, unique(roots))
 }
 pos_terms <- c("반등", "바닥", "저점", "매수", "줍줍", "배당", "저평가", "기회", "상승", "회복", "존버", "가즈아",
                "사세요", "사도", "괜찮", "수익", "오르", "올라", "저렴", "매집", "돌아섰", "축하", "대박", "탈환")
