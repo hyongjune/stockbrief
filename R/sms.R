@@ -1,8 +1,10 @@
-# 아침 알림 문구: 내용 구성, 솔라피(SOLAPI) 문자 발송, 같은 날 중복 발송 방지, 로그.
-# 키와 전화번호는 코드·설정 파일에 적지 않고 환경변수(GitHub Secrets)에서만 읽는다.
-#   SOLAPI_API_KEY, SOLAPI_API_SECRET, SMS_FROM(솔라피에 등록한 발신번호), SMS_TO(받을 번호)
-# 넷 중 하나라도 없으면 발송하지 않고 문구만 logs/outbox/에 저장한다(교수님 재현 환경 포함).
-# 로그는 공개 저장소에 커밋되므로 번호는 뒤 4자리만 남긴다.
+# 아침 알림: 내용 구성, 텔레그램 봇 발송, 같은 날 중복 발송 방지, 로그.
+# 문자(SMS) 대신 텔레그램을 쓰는 이유: 국내 문자 서비스(솔라피 등)는 2026-12-14 이후 발급 키의 해외 IP 발송을 막고
+# 발송 서버의 고정 IP 등록을 요구한다. GitHub Actions에는 고정 국내 IP가 없다. 텔레그램 Bot API는 IP 제한이 없다.
+# 토큰과 chat id는 코드·설정 파일에 적지 않고 환경변수(GitHub Secrets)에서만 읽는다.
+#   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+# 둘 중 하나라도 없으면 보내지 않고 문구만 logs/outbox/에 저장한다(교수님 재현 환경 포함).
+# 로그는 공개 저장소에 커밋되므로 chat id는 뒤 4자리만, 토큰은 오류 문구에서도 지운다.
 sms_log_path <- "logs/sms_log.csv"
 log_event <- function(stage, status, detail = "", path = "logs/run_log.csv") {
   dir.create(dirname(path), recursive = TRUE, showWarnings = FALSE)
@@ -54,38 +56,25 @@ record_sms <- function(code, day, status, detail, path = sms_log_path) {
   row <- data.frame(date = as.character(day), time = timestamp(Sys.time()), code = code, status = status, detail = substr(detail, 1, 200))
   write.table(row, path, sep = ",", row.names = FALSE, col.names = !file.exists(path), append = file.exists(path), fileEncoding = "UTF-8")
 }
-sms_env <- function() {
-  v <- Sys.getenv(c("SOLAPI_API_KEY", "SOLAPI_API_SECRET", "SMS_FROM", "SMS_TO"))
-  v[3:4] <- gsub("[^0-9]", "", v[3:4])
+notify_env <- function() {
+  v <- Sys.getenv(c("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"))
   if (any(!nzchar(v))) return(NULL)
-  list(key = v[[1]], secret = v[[2]], from = v[[3]], to = v[[4]])
+  list(token = v[[1]], chat = v[[2]])
 }
-mask_phone <- function(x) paste0("***", substring(x, nchar(x) - 3))
-# 솔라피 인증 헤더: HMAC-SHA256(date + salt, API Secret), date는 UTC ISO 8601 (서버 시각 ±15분 이내)
-solapi_auth <- function(key, secret, now = Sys.time()) {
-  date <- format(now, "%Y-%m-%dT%H:%M:%SZ", tz = "UTC")
-  salt <- paste(as.character(openssl::rand_bytes(16)), collapse = "")
-  sig <- as.character(openssl::sha256(paste0(date, salt), key = secret))
-  paste0("HMAC-SHA256 apiKey=", key, ", date=", date, ", salt=", salt, ", signature=", sig)
-}
-solapi_send <- function(text, env) {
-  body <- list(messages = list(list(to = env$to, from = env$from, text = enc2utf8(text))))
-  resp <- httr2::request("https://api.solapi.com/messages/v4/send-many/detail") |>
-    httr2::req_headers(Authorization = solapi_auth(env$key, env$secret)) |>
-    httr2::req_body_json(body, auto_unbox = TRUE) |>
+mask_id <- function(x) paste0("***", substring(x, nchar(x) - 3))
+telegram_send <- function(text, env) {
+  resp <- httr2::request(paste0("https://api.telegram.org/bot", env$token, "/sendMessage")) |>
+    httr2::req_body_json(list(chat_id = env$chat, text = enc2utf8(text)), auto_unbox = TRUE) |>
     httr2::req_timeout(30) |>
+    httr2::req_retry(max_tries = 3) |>
     httr2::req_error(is_error = function(r) FALSE) |>
     httr2::req_perform()
   out <- tryCatch(httr2::resp_body_json(resp), error = function(e) list())
-  failed <- out$failedMessageList
-  if (httr2::resp_status(resp) >= 300 || length(failed)) {
-    why <- if (length(failed)) paste(failed[[1]]$statusCode, failed[[1]]$statusMessage) else paste(out$errorCode, out$errorMessage)
-    stop("솔라피 발송 실패 (HTTP ", httr2::resp_status(resp), "): ", why, call. = FALSE)
-  }
-  paste0("groupId ", out$groupInfo$groupId %||% out$groupInfo$`_id` %||% "")
+  if (!isTRUE(out$ok)) stop("텔레그램 발송 실패 (HTTP ", httr2::resp_status(resp), "): ", out$description %||% "", call. = FALSE)
+  paste0("message_id ", out$result$message_id)
 }
 `%||%` <- function(a, b) if (is.null(a) || !length(a)) b else a
-# 결과: "sent"(문자 발송), "saved"(키 없음 → 문구만 저장), "duplicate", "failed". logs/last_sms_status.txt에도 남긴다.
+# 결과: "sent"(텔레그램 발송), "saved"(키 없음 → 문구만 저장), "duplicate", "failed". logs/last_sms_status.txt에도 남긴다.
 deliver_message <- function(text, code, day = day_of(Sys.time()), force = FALSE, test = FALSE) {
   status_file <- "logs/last_sms_status.txt"
   dir.create("logs/outbox", recursive = TRUE, showWarnings = FALSE)
@@ -98,10 +87,10 @@ deliver_message <- function(text, code, day = day_of(Sys.time()), force = FALSE,
   if (test) text <- paste0("[시험 발송] ", text)
   path <- file.path("logs/outbox", paste0(day, "_", code, if (test) "_test", ".txt"))
   writeLines(enc2utf8(text), path, useBytes = TRUE)
-  env <- sms_env()
+  env <- notify_env()
   if (is.null(env)) return(done("saved", paste("발송 설정 없음 → 문구만 저장", basename(path))))
   if (!force && !test && already_sent(code, day)) return(done("duplicate", "오늘 이미 발송함(중복 방지)"))
-  r <- tryCatch(solapi_send(text, env), error = function(e) e)
-  if (inherits(r, "error")) return(done("failed", conditionMessage(r)))
-  done("sent", paste(if (test) "시험 발송" else "발송", "→", mask_phone(env$to), r))
+  r <- tryCatch(telegram_send(text, env), error = function(e) e)
+  if (inherits(r, "error")) return(done("failed", gsub(env$token, "<token>", conditionMessage(r), fixed = TRUE)))
+  done("sent", paste(if (test) "시험 발송" else "발송", "→ 텔레그램 chat", mask_id(env$chat), r))
 }

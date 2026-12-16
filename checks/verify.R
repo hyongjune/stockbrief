@@ -63,12 +63,8 @@ ok(grepl("마지막 거래일", late), "새 시세 없는 날은 마지막 거�
 logf <- tempfile(fileext = ".csv")
 record_sms(code, Sys.Date(), "sent", "test", path = logf)
 ok(already_sent(code, Sys.Date(), logf) && !already_sent(code, Sys.Date() - 1, logf), "같은 날 중복 생성 방지")
-h <- solapi_auth("KEYTEST", "SECRETTEST", as.POSIXct("2026-12-16 08:00:00", tz = "Asia/Seoul"))
-parts <- regmatches(h, regexec("date=([^,]+), salt=([0-9a-f]+), signature=([0-9a-f]+)", h))[[1]]
-ok(parts[2] == "2026-12-15T23:00:00Z" && nchar(parts[3]) == 32 &&
-   parts[4] == as.character(openssl::sha256(paste0(parts[2], parts[3]), key = "SECRETTEST")), "솔라피 서명: UTC 시각·salt·HMAC-SHA256")
-ok(mask_phone("01012345678") == "***5678", "로그에는 번호 뒤 4자리만")
-keep <- Sys.getenv(c("SOLAPI_API_KEY", "SOLAPI_API_SECRET", "SMS_FROM", "SMS_TO"))
+ok(mask_id("123456789") == "***6789", "로그에는 chat id 뒤 4자리만")
+keep <- Sys.getenv(c("TELEGRAM_BOT_TOKEN", "TELEGRAM_CHAT_ID"))
 Sys.unsetenv(names(keep)); old <- setwd(tempdir())
 st <- deliver_message("시험", code, Sys.Date())
 setwd(old); if (any(nzchar(keep))) do.call(Sys.setenv, as.list(keep[nzchar(keep)]))

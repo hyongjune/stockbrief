@@ -17,7 +17,7 @@
 | 경로 | 역할 |
 |---|---|
 | `run.R` | 한 종목 실행 진입점 (`Rscript run.R <종목코드> <snapshot\|live>`) |
-| `daily.R` | 아침 예약 실행: 온라인 수집 → `docs/` 리포트 → 알림 문구(`docs/sms.txt`, `logs/outbox/`) → 솔라피 문자 발송 |
+| `daily.R` | 아침 예약 실행: 온라인 수집 → `docs/` 리포트 → 알림 문구(`docs/sms.txt`, `logs/outbox/`) → 텔레그램 알림 |
 | `config/brief.dcf` | 종목, 준비 시각(기본 08:00 KST), 주말 실행 여부, 리포트 주소 |
 | `R/input.R` | 시세(Yahoo)·연간 재무(NAVER)·뉴스 RSS 읽기와 정제, 저장 원자료 기록 |
 | `R/analysis.R` | 수익률·RSI·EMA·변동성·MDD·상대강도·백테스트 |
@@ -25,7 +25,7 @@
 | `R/evidence.R`, `R/body.R` | 기사·리포트·커뮤니티 목록과 원문(기사 본문, 리포트 PDF, 게시글) 수집 |
 | `R/digest.R` | 키 없는 해설: 원문 핵심 문장 추출, 이슈 묶기, 게시글 논점·긍부정 집계 |
 | `R/explorer_engine.R` | 화면 데이터 조립, (선택) Gemini 해설, HTML 생성 |
-| `R/sms.R` | 아침 알림 문구 구성, 솔라피 발송(HMAC-SHA256 인증), 중복 방지, 로그 |
+| `R/sms.R` | 아침 알림 문구 구성, 텔레그램 발송, 중복 방지, 로그 |
 | `web/` | 리포트 화면(HTML/CSS/JS) |
 | `data/snapshot/<코드>/` | 저장 모드용 원자료(시세·뉴스 RSS·재무 원응답, 자료 목록과 핵심 문장) |
 | `data/financials/` | 삼성전자 연결 손익·재무상태·현금흐름 |
@@ -35,10 +35,10 @@
 - 시각 변경: `config/brief.dcf`의 `send_time`을 바꾸고 `Rscript tools/set_schedule.R` 실행 → 변경된 workflow를 커밋.
 - 수동 실행: GitHub 저장소 → Actions → daily-brief → Run workflow.
 - 휴대폰 링크: 무료 GitHub 계정은 **공개 저장소**에서만 Pages가 열립니다. Settings → Pages → Source를 GitHub Actions로 둡니다.
-- 문자 발송: 솔라피(SOLAPI). 저장소 Settings → Secrets and variables → Actions에 `SOLAPI_API_KEY`, `SOLAPI_API_SECRET`, `SMS_FROM`(등록한 발신번호), `SMS_TO`(받을 번호)를 넣으면 보냅니다. 키와 번호는 코드에 적지 않습니다.
-- 솔라피 문자 발송 키는 고정 IP가 필요한데 GitHub Actions에는 고정 IP가 없습니다. 실제 발송은 `relay/`의 고정 IP 서버 스크립트로 하고, 방법은 `relay/README.md`에 있습니다.
-- 넷 중 하나라도 없으면(교수님 재현 환경 포함) 보내지 않고 문구만 `docs/sms.txt`, `logs/outbox/`에 남깁니다.
-- 예약 실행은 `send_time` 30분 전에 시작해 리포트를 만든 뒤 `send_time`(기본 08:00 KST)까지 기다렸다 보냅니다. 같은 날 두 번 보내지 않습니다.
-- 시험 발송: Actions → daily-brief → Run workflow에서 '시험 문자 1회 발송'을 체크하고 실행합니다. 문구 앞에 `[시험 발송]`이 붙습니다.
-- 발송 실패(키 오류, 미등록 발신번호, 잔액 부족 등)는 마지막 단계 '문자 발송 결과 확인'이 실패로 표시되고 `logs/sms_log.csv`에 사유가 남습니다. 로그에는 번호 뒤 4자리만 기록합니다.
+- 아침 알림: 텔레그램 봇. 처음 요구사항은 문자(SMS)였지만, 국내 문자 서비스는 2026-12-14 이후 발급 키에 고정 국내 IP를 요구해 GitHub Actions에서 보낼 수 없어서 바꿨습니다(솔라피 시험 발송에서 `OverseasAccessBlocked` 확인).
+- 설정: 텔레그램 @BotFather에서 `/newbot`으로 봇을 만들고 토큰을 받습니다. 그 봇에게 아무 메시지나 보낸 뒤 `https://api.telegram.org/bot<토큰>/getUpdates`에서 `"chat":{"id":...}` 값을 확인합니다. 저장소 Settings → Secrets and variables → Actions에 `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`로 넣습니다.
+- 둘 중 하나라도 없으면(교수님 재현 환경 포함) 보내지 않고 문구만 `docs/sms.txt`, `logs/outbox/`에 남깁니다.
+- 예약 실행은 `send_time` 30분 전에 시작해 리포트를 만든 뒤 `send_time`(기본 08:00 KST)까지 기다렸다 보냅니다. 같은 날 두 번 보내지 않습니다. GitHub 예약 실행은 몇 분에서 수십 분 늦게 시작될 수 있습니다.
+- 시험 발송: Actions → daily-brief → Run workflow에서 '시험 알림 1회 발송'을 체크하고 실행합니다. 문구 앞에 `[시험 발송]`이 붙습니다.
+- 발송 실패는 마지막 단계 '알림 발송 결과 확인'이 실패로 표시되고 `logs/sms_log.csv`에 사유가 남습니다. chat id는 뒤 4자리만 기록합니다.
 - (선택) Gemini 키를 Settings → Secrets → `GEMINI_API_KEY`에 넣으면 온라인 실행에서 Gemini 해설을 먼저 시도합니다. 키는 코드에 넣지 않습니다.
