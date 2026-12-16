@@ -2,20 +2,20 @@
   "code": "005930",
   "research": {
     "press": {
-      "status": "본문 8건 / 수집 목록 8건",
+      "status": "본문 7건 / 수집 목록 8건",
       "items": [
         {
           "id": "N1",
-          "title": "삼성전자, 완제품 DX부문 임원 연봉 전원 동결",
-          "source": "연합뉴스TV",
-          "published": "2026-12-16 18:50:00",
-          "url": "https://n.news.naver.com/mnews/article/422/0000936975",
+          "title": "삼성전자 DX부문 임원 600여명 연봉 동결…노태문 &quot;흑자 전환 최우선",
+          "source": "디지털데일리",
+          "published": "2026-12-16 19:11:00",
+          "url": "https://n.news.naver.com/mnews/article/138/0002252376",
           "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 46,
+          "cluster_size": 42,
           "body_ok": true,
           "body_kind": "기사 본문",
-          "key_sentences": ["삼성전자는 올해 2분기부터 영업손실을 이어가고 있는 DX부문의 사업 경쟁력을 강화하고 흑자 전환에 총력을 기울이기 위해 임원 600여 명의 내년 연봉을 개인 평가와 관계없이 동결한다고 밝혔습니다.", "이에 대해 DX부문 중심의 동행노조는 임원 보상에서 상여금과 주식보상이 상당한 비중을 차지한다며 연봉 동결만으로는 부족하다고 주장했습니다."],
-          "body_chars": 293
+          "key_sentences": ["올해 2분기부터 영업손실이 이어지는 가운데 경영진과 임원들이 실적 부진에 대한 책임을 지고 흑자 전환에 힘을 모으겠다는 취지다.", "16일 삼성전자에 따르면 DX부문 전 임원은 내년 연봉을 동결하기로 했다."],
+          "body_chars": 1053
         },
         {
           "id": "N2",
@@ -45,19 +45,31 @@
         },
         {
           "id": "N4",
+          "title": "손맞잡은 미·중,식어가던 칩시장에 온기…“삼전닉스 수혜”",
+          "source": "국민일보",
+          "published": "2026-12-16 19:13:00",
+          "url": "https://n.news.naver.com/mnews/article/005/0001891715",
+          "detail": "네이버 증권 종목 뉴스",
+          "cluster_size": 1,
+          "body_ok": true,
+          "body_kind": "기사 본문",
+          "key_sentences": ["미, 엔비디아 고성능칩 수출 전망中 저가 메모리 미 수출 땐 韓 타격민주당 장악 의회 中 견제 강화 예고반도체 협력 실현 여부는 미지수 도널드 트럼프 미국 대통령과 시진핑 중국 국가주석이 주요 20개국(G20) 회의를 계기로 성사된 정상회담에서 반도체 분야 협력에 뜻을 모으면서 인공지능(AI) 거품론으로 냉각됐던 글로벌 반도체 시장에 훈풍이 불 것이라는 관측이 나온다.", "미국이 중국에 대한 반도체 수출 문턱을 낮추면 국내 메모리 반도체 제조업체들도 수혜를 입을 수 있다."],
+          "body_chars": 1895
+        },
+        {
+          "id": "N5",
           "title": "&quot;러트닉, 이재명에 삼성 지분 15% 내놔라 요구&quot;…트럼프 흉내 내다 선...",
           "source": "아시아경제",
           "published": "2026-12-16 18:28:00",
           "url": "https://n.news.naver.com/mnews/article/277/0005857453",
           "detail": "네이버 증권 종목 뉴스",
           "cluster_size": 1,
-          "body_ok": true,
-          "body_kind": "기사 본문",
-          "key_sentences": ["트럼프 대통령 추가 요구 사항 있다며 발언이 대통령 격분해 방미 취소 거론상황 파악 후 트럼프 대통령…러트닉 질책하워드 러트닉 미국 상무장관이 지난해 8월 한미 정상회담을 앞두고 이재명 대통령에 '미 정부가 삼성 지분 15% 확보를 원한다'는 취지로 요구한 것으로 전해졌다.", "러트닉 장관은 한국이 미국에 3500억달러를 투자하기로 합의한 데 대해 도널드 트럼프 미국 대통령이 고마워하고 있지만, 트럼프 대통령의 추가 요구 사항이 있다며 전했다고 한다."],
-          "body_chars": 954
+          "body_ok": false,
+          "body_kind": "본문 확보 실패",
+          "body_error": "Failed to perform HTTP request.\nCaused by error in `curl::curl_fetch_memory()`:\n! Timeout was reached [n.news.naver.com]:\nOperation timed out after 12002 milliseconds with 0 bytes received"
         },
         {
-          "id": "N5",
+          "id": "N6",
           "title": "5천피 무너졌다가 또 간신히 회복…삼전닉스 반등",
           "source": "SBS Biz",
           "published": "2026-12-16 18:07:00",
@@ -70,7 +82,7 @@
           "body_chars": 906
         },
         {
-          "id": "N6",
+          "id": "N7",
           "title": "한국공학한림원 회장에 오세철 삼성물산 고문",
           "source": "한국경제",
           "published": "2026-12-16 17:58:00",
@@ -83,7 +95,7 @@
           "body_chars": 610
         },
         {
-          "id": "N7",
+          "id": "N8",
           "title": "매달 AI 구독료 내느니 집에 AI 서버…엔비디아도 삼성도 주목한 이 시...",
           "source": "이데일리",
           "published": "2026-12-16 17:45:00",
@@ -94,37 +106,33 @@
           "body_kind": "기사 본문",
           "key_sentences": ["최장석 삼성전자 상무, AI 메모리 시장 전망엔비디아", "애플, 개인용 고성능 AI 컴퓨터 선보여가정에서도 1조개 매개변수급 AI 구동 움직임AI ‘기억 공간’ 매년 2.5배 증가 가능성HBM 넘어 서버용 D램"],
           "body_chars": 3459
-        },
-        {
-          "id": "N8",
-          "title": "삼성화재, '삼전 쇼크'로 가용자본 줄었지만…이익잉여금 불어난 까닭...",
-          "source": "블로터",
-          "published": "2026-12-16 17:41:00",
-          "url": "https://n.news.naver.com/mnews/article/293/0000094912",
-          "detail": "네이버 증권 종목 뉴스",
-          "cluster_size": 1,
-          "body_ok": true,
-          "body_kind": "기사 본문",
-          "key_sentences": ["삼성화재의 지급여력금액이 3분기 들어 4조원 넘게 감소했다.", "같은 기간 보험영업 호조로 당기순이익이 늘어나 이익잉여금은 5000억원 가까이 증가했다."],
-          "body_chars": 2201
         }
       ],
-      "body_count": 8
+      "body_count": 7
     },
     "foreign": {
       "status": "최근 7일 영어권 뉴스 검색 · 8건",
       "items": [
         {
           "id": "F1",
-          "title": "Tizen OS Expands Its Lead as Europe’s #1 Smart TV Operating System",
-          "source": "samsung.com",
-          "published": "2026-12-16 19:04:21",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYXZxcmVkTzZWOFdzcmJnb2ljclEtZHZtOUN5Q245SnloVlIxdXhXSkVfOElQazZQbk1FMk84b05hNTVhUE5ac1NsRWhPRVRPU1NXUXZmdTZRenh5UGVHaW85S2hBalVKdDlCVURxSVdzTXREM1VJYkEwMldfSmNWSVQ4VjVqSWsySi1LcEZHRnFCMnozNWhN?oc=5",
+          "title": "Japan: Samsung, KDDI accelerate AI-driven network evolution",
+          "source": "Advanced Television",
+          "published": "2026-12-16 19:15:54",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNdWpYX0dRbzNoOC1sSmxHd2NJUm5ndHRLdVdlWjdKZGNNb1VfbGxYZHdlSkt5UU1LRGdHZWQ3enVpQ2xwMlVhVi1rSXYtNkppVlE5OU5oOXVmUEp3R0VEdFhSRXRsOWlBNVBsZWM2WUdNaVRFa0VzVmk2T1Nxam9yeHk4V09mckNLRm0zekNxMm1RcEpWb2h5bGxyNlFwZVpNQnNIR1hNTUU?oc=5",
           "excerpt": "",
           "detail": "제목"
         },
         {
           "id": "F2",
+          "title": "Tizen OS Expands Its Lead as Europe’s #1 Smart TV Operating System",
+          "source": "samsung.com",
+          "published": "2026-12-16 19:04:17",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYXZxcmVkTzZWOFdzcmJnb2ljclEtZHZtOUN5Q245SnloVlIxdXhXSkVfOElQazZQbk1FMk84b05hNTVhUE5ac1NsRWhPRVRPU1NXUXZmdTZRenh5UGVHaW85S2hBalVKdDlCVURxSVdzTXREM1VJYkEwMldfSmNWSVQ4VjVqSWsySi1LcEZHRnFCMnozNWhN?oc=5",
+          "excerpt": "",
+          "detail": "제목"
+        },
+        {
+          "id": "F3",
           "title": "U.S. Commerce Secretary Demanded 15% Stake in Samsung Electronics",
           "source": "조선일보",
           "published": "2026-12-16 18:56:15",
@@ -133,7 +141,7 @@
           "detail": "제목"
         },
         {
-          "id": "F3",
+          "id": "F4",
           "title": "Samsung's Tizen claims top spot in European smart TV market with over 75 mln active devices",
           "source": "Telecompaper",
           "published": "2026-12-16 18:40:31",
@@ -142,7 +150,7 @@
           "detail": "제목"
         },
         {
-          "id": "F4",
+          "id": "F5",
           "title": "Foreign Investors Dumped 2.5 Trillion Won of Samsung Electronics and SK Hynix in Two Days, but Bought Semiconductor ETFs Instead ... Why?",
           "source": "매일경제",
           "published": "2026-12-16 17:54:55",
@@ -151,7 +159,7 @@
           "detail": "제목"
         },
         {
-          "id": "F5",
+          "id": "F6",
           "title": "South Korea Buybacks Polarize: 467 Firms, 13 Trillion Won; Samsung and SK Hynix, 87 Trillion",
           "source": "매일경제",
           "published": "2026-12-16 17:37:44",
@@ -160,7 +168,7 @@
           "detail": "제목"
         },
         {
-          "id": "F6",
+          "id": "F7",
           "title": "Foreign Investors Sell $1.8 Billion in Samsung Electronics, SK Hynix Over Two Days, but Buy South Korean Semiconductor ETFs",
           "source": "BigGo Finance",
           "published": "2026-12-16 17:25:00",
@@ -169,20 +177,11 @@
           "detail": "제목"
         },
         {
-          "id": "F7",
+          "id": "F8",
           "title": "Samsung to freeze salaries of 600 DX executives as rising chip costs squeeze profits",
           "source": "Korea JoongAng Daily",
           "published": "2026-12-16 17:07:55",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNLVktSEJmMWhTY0dJanJFY01WS04wNENmNkhHdW1sRWxmR0lDTEkxZmlRcWk0S0pqYXByVDZNZ2FlUFpWNkIxY1RDdUdMOHotcUxQZkFOQWJXU0s5WlhEMTVVYU9ZNHMwTXN2dERzVEFteVRJc0x2YTFJNmRabVlZbklnblgyRkNhZ2xBMFFqaExoanRMYTJCMjRoTHg2Sk1Ncm5INnFobVl6NjR3TTFoSmdxLTJoemFkOHRfcW11SU5Fb1BUMUQtcHF2akVZVTlKUEdN?oc=5",
-          "excerpt": "",
-          "detail": "제목"
-        },
-        {
-          "id": "F8",
-          "title": "Samsung Electronics DX Division Executives Freeze Salaries",
-          "source": "조선일보",
-          "published": "2026-12-16 17:00:58",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWHpwQXZSTjRaS3ExejBlZ0lnamVVMFViS01IczZqVVU4dHFiSFIzT1k3YThwa3gwc0FpYzhOQ3pBcWwwXzFuYmg0T1pxSGtVM2RpcmIxR25BTEU3Z2ZfSWV4NndnX2xqUlJ1aVNDZGpITmMzNkdLTEZjWkxhd1lwUlBLajVVYkFo?oc=5",
           "excerpt": "",
           "detail": "제목"
         }
@@ -195,7 +194,7 @@
           "id": "O1",
           "title": "Tizen OS Expands Its Lead as Europe’s #1 Smart TV Operating System",
           "source": "samsung.com",
-          "published": "2026-12-16 19:04:21",
+          "published": "2026-12-16 19:04:17",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYXZxcmVkTzZWOFdzcmJnb2ljclEtZHZtOUN5Q245SnloVlIxdXhXSkVfOElQazZQbk1FMk84b05hNTVhUE5ac1NsRWhPRVRPU1NXUXZmdTZRenh5UGVHaW85S2hBalVKdDlCVURxSVdzTXREM1VJYkEwMldfSmNWSVQ4VjVqSWsySi1LcEZHRnFCMnozNWhN?oc=5",
           "excerpt": "",
           "detail": "회사 도메인 검색 · 원문에서 발행자 확인"
@@ -243,123 +242,123 @@
       "items": [
         {
           "id": "C1",
-          "title": "정부가 다 배상해라!!",
+          "title": "선출직 공무원이 이런 마음을 품는것이 바로",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:08:35",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950381",
+          "published": "2026-12-16T19:16:44",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950642",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "이번 급락는 오로지 정부탓이다 잘못된 정책 때문에 온 국민들이 빚쟁이 됐다 ​ 정부가 무조건 배상해라 !! ​ 우린 지금부터 정부와 싸워야한다 그리고 이번 급락으로 빚지게 된 국민들은 절대 갚지마라!! ​ 정부와 싸워야한다 우리가 바보라서 돈을 잃는게 아니라 정부에 잘못된 정책때문이다 ",
-          "body_chars": 202
+          "key_sentences": "바로 지금 같은 독재 정권",
+          "body_chars": 14
         },
         {
           "id": "C2",
-          "title": "바닥은 찍은 것같고 ..",
+          "title": "쌍바닥",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:08:33",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950379",
+          "published": "2026-12-16T19:16:34",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950638",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "미장 ' 반도체 ' 도 반등 .. ​ 미래는 AI 산업문명의 시대 . 이제 시작 .. ​ ​",
-          "body_chars": 95
-        },
-        {
-          "id": "C3",
-          "title": "증안기금 10조마련하려고 ...3개월 유예해줫나보네...",
-          "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:07:43",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950354",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "이제는 10조가 아니라 100조도 안통하는데...",
+          "key_sentences": "확인했으면 무조건 풀매수. 다음주 25만에 팔아.",
           "body_chars": 27
         },
         {
-          "id": "C4",
-          "title": "차기 대통령님은 한동훈님이 되어야 됩니다.",
+          "id": "C3",
+          "title": "내일",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:07:08",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950340",
+          "published": "2026-12-16T19:16:15",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950631",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "깨끗하고, 지성미 넘치고 민주당 이재명 보면 헛구역질이 나네요... 꼴보기 싫습니다.",
-          "body_chars": 47
+          "key_sentences": "도착할역은 18만 역입니다",
+          "body_chars": 14
+        },
+        {
+          "id": "C4",
+          "title": "武家據",
+          "source": "네이버 종목토론실",
+          "published": "2026-12-16T19:16:09",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950626",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "온양당...",
+          "body_chars": 6
         },
         {
           "id": "C5",
-          "title": "삼성전자 7만원에 줘도 안삼.",
+          "title": "시일야 방성대곡",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:06:54",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950332",
+          "published": "2026-12-16T19:16:05",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950624",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "kb김동원이 반성문 쓰기 전까지 절대 안삼.",
-          "body_chars": 24
+          "key_sentences": "이게 나라냐 ~~~찢명이 박통 반대하면서 한말 국민이 원치않는 정치 활동 ​ 무능에 가까운 주가 관리 삼권 분립 무너 뜨린 정치 놀음 지꼴리는데로 인사 참사 인사 지옥 ​ 국민을 무시하고 개돼지 취급하는 걸로 밖에 않보인다 ​ ​ 이게 나라냐? 우리 후손들은 우짜라는 말이가 ? ​ 대한",
+          "body_chars": 206
         },
         {
           "id": "C6",
-          "title": "❤️국힘 멍청이들아! 대학교 시국선언하는 현장에 가지말라.",
+          "title": "평단 복귀해야 분내맡으러 가는데..",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:06:00",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950304",
+          "published": "2026-12-16T19:15:54",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950617",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "너희들도 심각하다고 생각하면 따로 국회에서 열심히해라 ​ 열심히 시국선언하는 대학교에가서 숟가락 하지 말어라 ​ 쉽게 가는게 좋은게 아니다. ​ 너희들이 열심히 하는걸 보여야지 숟가락하네 라는 인상을 주면 안된다. ​ 역효과난다.",
-          "body_chars": 128
+          "key_sentences": "요새 안뽑았더니막대기가 좀 딴딴혀..",
+          "body_chars": 20
         },
         {
           "id": "C7",
-          "title": "타.",
+          "title": "대단합니다",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:05:58",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950301",
+          "published": "2026-12-16T19:15:48",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950615",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "마이크론 전망. ​",
-          "body_chars": 52
+          "key_sentences": "감사드려요 ​",
+          "body_chars": 49
         },
         {
           "id": "C8",
-          "title": "재명이가?",
+          "title": "올듯",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:04:44",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950273",
+          "published": "2026-12-16T19:14:43",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950590",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "내년봄까지 골로가면 좋은 점들? ​ 다좋아짐 ㅋㅋ ​",
-          "body_chars": 95
+          "key_sentences": "15만오천쯤오면 매수해서 17만에팔면 될듯",
+          "body_chars": 23
         },
         {
           "id": "C9",
-          "title": "하닉 자사주매입 오늘 끝이다",
+          "title": "미국이 15% 지분요구 한거 막아놨더니 증여세 절세하고 있네",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:04:40",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950270",
+          "published": "2026-12-16T19:14:18",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950574",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "낼부터는 누가사? 하닉 하락하면 물귀신처럼 삼성도 하락",
-          "body_chars": 30
+          "key_sentences": "진짜 가지가지한다 ​ 증시급락으로 증여세 많이 줄여서 기분좋냐 ​ 불난집에서 고기구워먹는짓거리",
+          "body_chars": 53
         },
         {
           "id": "C10",
-          "title": "쌍바닥 찍었다 👍",
+          "title": "★독재타도! 나도 민주화 운동한다! 독재타도!",
           "source": "네이버 종목토론실",
-          "published": "2026-12-16T19:04:29",
-          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950265",
+          "published": "2026-12-16T19:13:58",
+          "url": "https://m.stock.naver.com/domestic/stock/005930/discussion/433950568",
           "detail": "제목",
           "body_ok": true,
           "body_kind": "게시글 본문",
-          "key_sentences": "낼은 갭뛰워 날라간다. ​ 주봉차트 기준 235000원 / 전량매도 예정 \" ​ 시간적여유 있는 친구들 27년엔 상반기 325000원 급반등나온다 컨센서스 550조 다.. 참조하거라 👌 ​ 형은 단타로. 170500원 / 3250주 미수몰빵",
-          "body_chars": 139
+          "key_sentences": "복붙이라고 하는 똥팔육 물러가라! ​ 니네들이하면 민주화 운동이고? ​ 우리가 하면 극우인가? ​ 독재타도!",
+          "body_chars": 60
         }
       ],
       "detail": "",
@@ -370,6 +369,18 @@
       "items": [
         {
           "id": "D1",
+          "title": "삼성전자, DX부문 임원 전원 연봉 동결",
+          "source": "디시 한국 주식 갤러리",
+          "published": "2026-12-16 19:15:55",
+          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4106947&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
+          "detail": "제목",
+          "body_ok": true,
+          "body_kind": "게시글 본문",
+          "key_sentences": "삼성전자가 디바이스경험(DX)부문 임원 600여 명 전원의 내년 연봉을 동결한다. 인공지능(AI) 열풍에 따른 메모리 반도체 가격 급등과 시장 경쟁 심화로 스마트폰·TV·가전 사업의 수익성이 악화하자 경영진부터 실적 부진에 책임을 지겠다는 취지다. 16일 재계에 따르면 이번 동결은 개인",
+          "body_chars": 569
+        },
+        {
+          "id": "D2",
           "title": "삼성전자 저점 10 고점 20",
           "source": "디시 한국 주식 갤러리",
           "published": "2026-12-16 15:09:18",
@@ -381,7 +392,7 @@
           "body_chars": 13
         },
         {
-          "id": "D2",
+          "id": "D3",
           "title": "삼성전자가 시총 1위인거 맘에 안듬",
           "source": "디시 한국 주식 갤러리",
           "published": "2026-12-16 13:26:02",
@@ -393,7 +404,7 @@
           "body_chars": 92
         },
         {
-          "id": "D3",
+          "id": "D4",
           "title": "삼성전자도 회사 쪼개면 안되냐?",
           "source": "디시 한국 주식 갤러리",
           "published": "2026-12-16 13:18:46",
@@ -405,7 +416,7 @@
           "body_chars": 27
         },
         {
-          "id": "D4",
+          "id": "D5",
           "title": "삼성전자사세요하이닉스사세요",
           "source": "디시 한국 주식 갤러리",
           "published": "2026-12-16 13:01:25",
@@ -417,7 +428,7 @@
           "body_chars": 11
         },
         {
-          "id": "D5",
+          "id": "D6",
           "title": "삼성전자 사지마세요.",
           "source": "디시 한국 주식 갤러리",
           "published": "2026-12-16 12:51:12",
@@ -429,7 +440,7 @@
           "body_chars": 157
         },
         {
-          "id": "D6",
+          "id": "D7",
           "title": "삼성전자랑 하이닉스 사야 되는 이유.",
           "source": "디시 한국 주식 갤러리",
           "published": "2026-12-16 12:48:41",
@@ -441,7 +452,7 @@
           "body_chars": 158
         },
         {
-          "id": "D7",
+          "id": "D8",
           "title": "근데 삼성전자를 지금 왜삼?",
           "source": "디시 한국 주식 갤러리",
           "published": "2026-12-16 12:46:13",
@@ -451,18 +462,6 @@
           "body_kind": "게시글 본문",
           "key_sentences": "아침에 샀어야지 ",
           "body_chars": 9
-        },
-        {
-          "id": "D8",
-          "title": "삼성전자 오르는 이유 알아옴",
-          "source": "디시 한국 주식 갤러리",
-          "published": "2026-12-16 11:50:16",
-          "url": "https://gall.dcinside.com/mgallery/board/view/?id=krstock&no=4104523&s_type=search_subject&s_keyword=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90&page=1",
-          "detail": "제목",
-          "body_ok": true,
-          "body_kind": "게시글 본문",
-          "key_sentences": "삼전 오르는 이유가 뭐에요?궁금해서 낚시해봄빨리 댓글로 알려주기한국 주식 이야기 : 점심 맛있게 드세요 'ㅅ'",
-          "body_chars": 61
         }
       ],
       "body_count": 8

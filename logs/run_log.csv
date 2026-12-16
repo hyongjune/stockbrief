@@ -17,3 +17,5 @@
 "2026-12-16 16:49:24","message","saved","발송 설정 없음 → 문구만 저장 2026-12-16_005930.txt"
 "2026-12-16 19:09:03","build","ok","005930 시세 2026-12-16 · live · https://hyongjune.github.io/stockbrief/reports/2026-12-16_005930.html"
 "2026-12-16 19:09:07","message","failed","텔레그램 발송 실패 (HTTP 401): Unauthorized"
+"2026-12-16 19:17:33","build","ok","005930 시세 2026-12-16 · live · https://hyongjune.github.io/stockbrief/reports/2026-12-16_005930.html"
+"2026-12-16 19:17:34","message","failed","텔레그램 발송 실패 (HTTP 401): Unauthorized → TELEGRAM_BOT_TOKEN이 틀렸거나 폐기된 토큰입니다. BotFather의 최신 토큰을 Secrets에 다시 넣으세요."
