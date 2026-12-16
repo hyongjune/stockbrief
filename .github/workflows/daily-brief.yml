@@ -1,10 +1,15 @@
 name: daily-brief
-# 매일 아침 브리핑: 수집 → HTML → GitHub Pages 게시 → 알림 문구 저장
+# 매일 아침 브리핑: 수집 → HTML → GitHub Pages 게시 → 솔라피 문자 발송(Secrets가 있을 때)
 # 시각은 config/brief.dcf의 send_time을 바꾼 뒤 `Rscript tools/set_schedule.R`로 갱신 (아래 cron은 UTC, 준비 시각 30분 전 시작)
 on:
   schedule:
     - cron: '30 22 * * *'
   workflow_dispatch:
+    inputs:
+      test_sms:
+        description: '시험 문자 1회 발송 ([시험 발송] 표시, 중복 방지 무시)'
+        type: boolean
+        default: false
 permissions:
   contents: write
   pages: write
@@ -20,6 +25,12 @@ jobs:
       LANG: C.UTF-8
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       BRIEF_FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+      BRIEF_WAIT: ${{ github.event_name == 'schedule' && '1' || '0' }}
+      BRIEF_TEST_SMS: ${{ inputs.test_sms && '1' || '0' }}
+      SOLAPI_API_KEY: ${{ secrets.SOLAPI_API_KEY }}
+      SOLAPI_API_SECRET: ${{ secrets.SOLAPI_API_SECRET }}
+      SMS_FROM: ${{ secrets.SMS_FROM }}
+      SMS_TO: ${{ secrets.SMS_TO }}
     steps:
       - uses: actions/checkout@v4
       - uses: r-lib/actions/setup-r@v2
@@ -48,6 +59,10 @@ jobs:
           git add data/snapshot docs logs output || true
           git diff --cached --quiet || git commit -m "brief: $(date +%F) 자동 실행"
           git push || true
+      - name: 문자 발송 결과 확인
+        run: |
+          cat logs/last_sms_status.txt
+          ! grep -q '^failed' logs/last_sms_status.txt
   # 휴대폰 링크용 GitHub Pages 게시. 무료 계정은 공개 저장소에서만 작동한다.
   deploy:
     needs: brief

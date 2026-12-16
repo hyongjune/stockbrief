@@ -1,6 +1,8 @@
 # 매일 아침 실행용 (GitHub Actions 예약 또는 직접 실행)
 #   Rscript daily.R        : 설정 종목을 온라인 수집해 docs/에 휴대폰용 리포트를 만들고 아침 알림 문구를 저장
-# 결과: docs/index.html(최신), docs/reports/<날짜>_<코드>.html, docs/sms.txt, logs/outbox/, logs/run_log.csv
+#   BRIEF_WAIT=1     : 예약 실행. 준비가 send_time보다 빨리 끝나면 그 시각까지 기다렸다 보낸다(최대 60분)
+#   BRIEF_TEST_SMS=1 : 시험 발송. 문구 앞에 [시험 발송]을 붙이고 중복 방지와 무관하게 1회 보낸다
+# 결과: docs/index.html(최신), docs/reports/<날짜>_<코드>.html, docs/sms.txt, logs/outbox/, logs/run_log.csv, logs/sms_log.csv
 source("R/load.R", encoding = "UTF-8")
 cfg <- read_config()
 today <- day_of(Sys.time())
@@ -32,5 +34,14 @@ writeLines(enc2utf8(text), "docs/sms.txt", useBytes = TRUE)
 write_json_file(list(date = as.character(today), code = cfg$stock, url = url, price_date = r$stock$latest$date,
                      mode = r$stock$mode, message = text), "docs/latest.json")
 log_event("build", "ok", paste(cfg$stock, "시세", r$stock$latest$date, "·", r$stock$mode, "·", url))
-deliver_message(text, cfg$stock, today, force = Sys.getenv("BRIEF_FORCE") == "1")
+test_sms <- Sys.getenv("BRIEF_TEST_SMS") == "1"
+if (Sys.getenv("BRIEF_WAIT") == "1" && !test_sms) {
+  target <- as.POSIXct(paste(today, cfg$send_time), format = "%Y-%m-%d %H:%M", tz = "Asia/Seoul")
+  gap <- as.numeric(difftime(target, Sys.time(), units = "secs"))
+  if (gap > 0 && gap <= 3600) {
+    log_event("message", "wait", paste0(cfg$send_time, " KST까지 ", round(gap / 60), "분 대기"))
+    Sys.sleep(gap)
+  }
+}
+deliver_message(text, cfg$stock, today, test = test_sms)
 cat("\n----- 아침 알림 문구 -----\n", text, "\n", sep = "")

@@ -63,6 +63,16 @@ ok(grepl("마지막 거래일", late), "새 시세 없는 날은 마지막 거�
 logf <- tempfile(fileext = ".csv")
 record_sms(code, Sys.Date(), "sent", "test", path = logf)
 ok(already_sent(code, Sys.Date(), logf) && !already_sent(code, Sys.Date() - 1, logf), "같은 날 중복 생성 방지")
+h <- solapi_auth("KEYTEST", "SECRETTEST", as.POSIXct("2026-12-16 08:00:00", tz = "Asia/Seoul"))
+parts <- regmatches(h, regexec("date=([^,]+), salt=([0-9a-f]+), signature=([0-9a-f]+)", h))[[1]]
+ok(parts[2] == "2026-12-15T23:00:00Z" && nchar(parts[3]) == 32 &&
+   parts[4] == as.character(openssl::sha256(paste0(parts[2], parts[3]), key = "SECRETTEST")), "솔라피 서명: UTC 시각·salt·HMAC-SHA256")
+ok(mask_phone("01012345678") == "***5678", "로그에는 번호 뒤 4자리만")
+keep <- Sys.getenv(c("SOLAPI_API_KEY", "SOLAPI_API_SECRET", "SMS_FROM", "SMS_TO"))
+Sys.unsetenv(names(keep)); old <- setwd(tempdir())
+st <- deliver_message("시험", code, Sys.Date())
+setwd(old); if (any(nzchar(keep))) do.call(Sys.setenv, as.list(keep[nzchar(keep)]))
+ok(identical(st, "saved"), "발송 설정이 없으면 보내지 않고 문구만 저장")
 message("7) 같은 이슈 묶기")
 cl <- cluster_titles(c("삼성전자 DX 임원 연봉 동결", "삼성전자 DX부문 임원 연봉 동결 결정", "KB증권 목표주가 유지"))
 ok(cl[1] == cl[2] && cl[1] != cl[3], "제목 유사도 묶음")
