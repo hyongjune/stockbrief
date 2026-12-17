@@ -56,6 +56,17 @@ run_brief <- function(code = NULL, mode = Sys.getenv("BRIEF_MODE", "snapshot"), 
     if (!is.null(ai_note)) message(ai_note, " → 규칙 기반 해설 사용")
   } else if (mode == "snapshot") {
     ai <- load_ai(code, timestamp(now))
+    # 저장된 분석이 없고 키가 있으면 저장 자료(본문 핵심 문장·계산 지표)로 한 번 분석해 저장한다.
+    # 이후 같은 저장 자료로 실행하면 키 없이 이 분석을 재현한다.
+    if (is.null(ai) && isTRUE(stocks[[1]]$available) && Sys.getenv("BRIEF_NO_AI") != "1" && ask_gemini_key(getwd())) {
+      prev <- previous_ai(code, day_of(now))
+      g <- safe(gemini_analysis(stocks[[1]], macro, prev))
+      if (g$ok && isTRUE(g$value$ok)) {
+        ai <- g$value
+        ai$status <- paste0(ai$status, " · 저장 자료(본문 핵심 문장) 기준 분석")
+        save_ai(ai, code, timestamp(now), stocks[[1]]$latest$date, day_of(now))
+      } else ai_note <- if (g$ok) g$value$status else paste("Gemini 분석 오류:", g$error)
+    }
   }
   if (mode == "live") {
     stocks <- extract_key_sentences(stocks)

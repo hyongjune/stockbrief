@@ -325,6 +325,19 @@ gemini_analysis <- function(stock, macro = NULL, previous = NULL, key = trimws(S
   list(ok = FALSE, status = paste(c("Gemini 분석 실패", errors), collapse = " · "))
 }
 
+# RStudio에서 실행할 때 키가 없으면 이번 세션에서만 쓸 키를 묻는다(엔터를 누르면 건너뜀). 파일에는 저장하지 않는다.
+ask_gemini_key <- function(project_root) {
+  if (load_gemini_env(project_root)) return(TRUE)
+  if (!interactive()) return(FALSE)
+  ask <- getOption("askpass")
+  key <- if (is.function(ask)) tryCatch(ask("Gemini API 키 (없으면 비워 두고 확인 → 규칙 기반 해설)"), error = function(e) "")
+         else readline("Gemini API 키 (없으면 엔터 → 규칙 기반 해설): ")
+  if (is.character(key) && length(key) == 1L && !is.na(key) && nzchar(trimws(key))) {
+    Sys.setenv(GEMINI_API_KEY = trimws(key)); return(TRUE)
+  }
+  FALSE
+}
+
 # ---- 4) 저장·재현 ----
 ai_path <- function(code) file.path("data/snapshot", code, "ai.json")
 save_ai <- function(ai, code, collected_at, price_date, day) {

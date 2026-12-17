@@ -1,6 +1,7 @@
 # 자동 검증: 프로젝트 폴더에서 source("checks/verify.R", encoding = "UTF-8") 또는 Rscript checks/verify.R
 # 인터넷·API 키 없이 저장 자료만으로 확인한다.
 source("R/load.R", encoding = "UTF-8")
+Sys.setenv(BRIEF_NO_AI = "1")  # 검증은 저장 자료만 쓰고 Gemini를 부르지 않는다.
 ok <- function(cond, msg) { if (!isTRUE(cond)) stop("검증 실패: ", msg, call. = FALSE); message("  ✓ ", msg) }
 code <- read_config()$stock
 message("1) 저장 모드 전체 실행 (", code, ")")
