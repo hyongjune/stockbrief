@@ -32,6 +32,12 @@
 | `data/financials/` | 삼성전자 연결 손익·재무상태·현금흐름 |
 | `.github/workflows/daily-brief.yml` | 매일 07:30 KST 시작 예약 실행(UTC cron) |
 
+## GitHub 없이 내 PC에서 매일 아침 받기 (Windows)
+1. RStudio에서 `StockBrief.Rproj`를 열고 `source("tools/windows_setup.R", encoding = "UTF-8")`.
+2. 묻는 대로 Gemini 키, 텔레그램 봇 토큰, chat id를 넣습니다(이 폴더의 `.Renviron`에만 저장, 제출 ZIP에 넣지 말 것).
+3. 작업 스케줄러에 평일 07:30 'StockBrief' 작업이 등록됩니다. 실행 순서: 온라인 수집 → Gemini 분석 → HTML → 08:00에 텔레그램으로 요약 문구와 리포트 HTML 파일 발송. 로그는 `logs/pc_daily.log`.
+4. PC가 그 시각에 켜져 있거나 절전 상태여야 합니다. GitHub 예약 실행도 켜져 있으면 알림이 두 번(링크용, 파일용) 옵니다.
+
 ## 아침 브리핑 예약
 - 시각 변경: `config/brief.dcf`의 `send_time`을 바꾸고 `Rscript tools/set_schedule.R` 실행 → 변경된 workflow를 커밋.
 - 수동 실행: GitHub 저장소 → Actions → daily-brief → Run workflow.

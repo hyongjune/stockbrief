@@ -6,7 +6,9 @@
 source("R/load.R", encoding = "UTF-8")
 cfg <- read_config()
 today <- day_of(Sys.time())
+local_run <- Sys.getenv("BRIEF_LOCAL") == "1"   # 내 PC 예약 실행: 리포트 파일을 텔레그램으로 직접 보냄
 report_base <- function() {
+  if (local_run) return("")
   if (nzchar(cfg$report_url)) return(sub("/?$", "/", cfg$report_url))
   repo <- Sys.getenv("GITHUB_REPOSITORY")
   if (nzchar(repo)) {
@@ -28,7 +30,7 @@ dir.create("docs/reports", recursive = TRUE, showWarnings = FALSE)
 name <- paste0(today, "_", cfg$stock, ".html")
 file.copy(r$path, file.path("docs/reports", name), overwrite = TRUE)
 file.copy(r$path, "docs/index.html", overwrite = TRUE)
-url <- paste0(report_base(), "reports/", name)
+url <- if (local_run) "첨부한 HTML 파일" else paste0(report_base(), "reports/", name)
 text <- compose_sms(r$stock, r$ai, url, today)
 writeLines(enc2utf8(text), "docs/sms.txt", useBytes = TRUE)
 write_json_file(list(date = as.character(today), code = cfg$stock, url = url, price_date = r$stock$latest$date,
@@ -43,5 +45,5 @@ if (Sys.getenv("BRIEF_WAIT") == "1" && !test_sms) {
     Sys.sleep(gap)
   }
 }
-deliver_message(text, cfg$stock, today, test = test_sms)
+deliver_message(text, cfg$stock, today, test = test_sms, attachment = if (local_run) file.path("docs/reports", name))
 cat("\n----- 아침 알림 문구 -----\n", text, "\n", sep = "")
