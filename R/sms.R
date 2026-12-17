@@ -89,9 +89,19 @@ telegram_send <- function(text, env) {
   }
   paste0("message_id ", out$result$message_id)
 }
+# PC 실행(BRIEF_LOCAL=1): 공개 링크가 없으므로 리포트 HTML 파일을 텔레그램 문서로 함께 보낸다.
+telegram_document <- function(path, env, caption = "") {
+  resp <- httr2::request(paste0("https://api.telegram.org/bot", env$token, "/sendDocument")) |>
+    httr2::req_body_multipart(chat_id = env$chat, caption = enc2utf8(caption), document = curl::form_file(path, type = "text/html")) |>
+    httr2::req_timeout(60) |> httr2::req_retry(max_tries = 3) |>
+    httr2::req_error(is_error = function(r) FALSE) |> httr2::req_perform()
+  out <- tryCatch(httr2::resp_body_json(resp), error = function(e) list())
+  if (!isTRUE(out$ok)) stop("리포트 파일 발송 실패 (HTTP ", httr2::resp_status(resp), "): ", out$description %||% "", call. = FALSE)
+  paste0("document ", out$result$message_id)
+}
 `%||%` <- function(a, b) if (is.null(a) || !length(a)) b else a
 # 결과: "sent"(텔레그램 발송), "saved"(키 없음 → 문구만 저장), "duplicate", "failed". logs/last_sms_status.txt에도 남긴다.
-deliver_message <- function(text, code, day = day_of(Sys.time()), force = FALSE, test = FALSE) {
+deliver_message <- function(text, code, day = day_of(Sys.time()), force = FALSE, test = FALSE, attachment = NULL) {
   status_file <- "logs/last_sms_status.txt"
   dir.create("logs/outbox", recursive = TRUE, showWarnings = FALSE)
   done <- function(st, detail) {
@@ -106,7 +116,11 @@ deliver_message <- function(text, code, day = day_of(Sys.time()), force = FALSE,
   env <- notify_env()
   if (is.null(env)) return(done("saved", paste("발송 설정 없음 → 문구만 저장", basename(path))))
   if (!force && !test && already_sent(code, day)) return(done("duplicate", "오늘 이미 발송함(중복 방지)"))
-  r <- tryCatch(telegram_send(text, env), error = function(e) e)
+  r <- tryCatch({
+    m <- telegram_send(text, env)
+    if (length(attachment) && file.exists(attachment)) m <- paste(m, "+", telegram_document(attachment, env, "StockBrief 리포트 (파일을 열면 브라우저로 보입니다)"))
+    m
+  }, error = function(e) e)
   if (inherits(r, "error")) return(done("failed", gsub(env$token, "<token>", conditionMessage(r), fixed = TRUE)))
   done("sent", paste(if (test) "시험 발송" else "발송", "→ 텔레그램 chat", mask_id(env$chat), r))
 }
