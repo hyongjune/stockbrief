@@ -24,6 +24,7 @@ jobs:
       TZ: Asia/Seoul
       LANG: C.UTF-8
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       BRIEF_FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
       BRIEF_WAIT: ${{ github.event_name == 'schedule' && '1' || '0' }}
       BRIEF_TEST_SMS: ${{ inputs.test_sms && '1' || '0' }}

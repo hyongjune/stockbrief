@@ -76,8 +76,9 @@ function changeStock(code){
     item("전 20일 평균 대비 거래량",format(l.volume_ratio,2)+"배")
   ].join("");
   const ai=reports[code]??{};
-  const hasEditorial=match.code==="005930"&&data.presentation==="preview";
-  showLead(match,ai,hasEditorial);
+  const deep=ai.deep??null;
+  if(deep)showBriefing(match,deep);else showLead(match,ai,false);
+  showDeep(match,deep);
   showSecondary(match);
   showStatements(match);
   showResearch(match,ai);
@@ -90,7 +91,7 @@ function showSecondary(stock){
   const tableRows=(stock.backtest??[]).map(r=>"<tr><th>"+escapeHtml(r.view)+"</th><td>"+format(r.n)+"</td><td>"+pct(r.mean_excess,"%p")+"</td><td>"+(Number.isFinite(r.hit_pct)?format(r.hit_pct,1)+"%":"—")+"</td></tr>").join("");
   $("secondaryEvidence").innerHTML="<article class='card'><h3>연간 확정 재무 지표</h3><dl class='keydata'>"+
     [item("결산 연월",f.period),item("매출 성장률",pct(f.growth)),item("영업이익률",pct(f.margin).replace(/^\+/,"")),item("ROE",pct(f.roe).replace(/^\+/,"")),item("PER",format(f.per,2)+"배"),item("PBR",format(f.pbr,2)+"배")].join("")+"</dl></article>"+
-    "<article class='card'><h3>5거래일 백테스트</h3><table><thead><tr><th>신호</th><th>표본 수</th><th>시장 대비 평균</th><th>방향 일치율</th></tr></thead><tbody>"+tableRows+"</tbody></table><p class='small'>A 모형 · 비중복 5거래일 · 거래 비용 차감 전</p></article>";
+    "<article class='card'><h3>5거래일 백테스트</h3><table><thead><tr><th>신호</th><th>표본 수</th><th>시장 대비 평균</th><th>방향 일치율</th></tr></thead><tbody>"+tableRows+"</tbody></table><p class='small'>A 신호 = 종가가 20일 평균 위인지, MACD가 0보다 큰지, 20거래일 수익률이 양수인지 세 가지를 본다. 2개 이상이 맞으면 강세, 1개 이하면 약세. 신호 다음 거래일 시가에 사서 5거래일 뒤 코스피 대비 초과수익을 잰다(5거래일 간격 비중복 표본, 거래 비용 차감 전). 방향 일치율이 50% 근처면 예측력이 있다고 보기 어렵다.</p></article>";
 }
 function showStatements(stock){
   const st=stock.statements;
@@ -155,6 +156,77 @@ function showLead(stock,ai,editorial){
     "<ul class='lead-facts'>"+sections.map(([label,value])=>"<li><strong>"+label+"</strong><span>"+escapeHtml(value)+"</span></li>").join("")+"</ul>"+
     "<div class='edition-menu'>"+links+"</div>";
 }
+// AI 문장의 근거 번호를 해당 자료로 잇는다: 원문(N·F·O·R·C·D) → 출처 목록, P1 → 시세, S·B → 재무·백테스트, M → 거시 지표.
+function refTarget(id){
+  if(/^[NFORDC]\d+$/.test(id))return "#evidence-"+id;
+  if(/^P\d+$/.test(id))return "#market-chart";
+  if(/^[SB]\d+$/.test(id))return "#stats";
+  if(/^M\d+$/.test(id))return "#macro-ref-"+(Number(id.slice(1))-1);
+  return "";
+}
+function cite(text){
+  if(typeof text!=="string"||!text.length)return "—";
+  return escapeHtml(text).replace(/\[([A-Z]{1,2}\d+)\]/g,(m,id)=>{const t=refTarget(id);return t?'<a href="'+t+'" class="src">['+id+']</a>':"";});
+}
+const basisTag=b=>'<span class="tag '+(b==="사실"?"verified":b==="추론"?"forecast":"unclear")+'">'+escapeHtml(b||"혼합")+'</span>';
+function briefingDate(){
+  const t=(data.research_collected_at||data.generated_at||"").slice(0,10);
+  const d=new Date(t+"T00:00:00");
+  return Number.isNaN(d.getTime())?t:(d.getMonth()+1)+"월 "+d.getDate()+"일";
+}
+function showBriefing(stock,deep){
+  const q=stock.latest,b=deep.briefing??{};
+  const metrics=[["전일 종가",money(q.close)],["전일 등락률",pct(q.daily)],["최근 20거래일",pct(q.momentum)],
+    ["코스피 대비",pct(q.relative,"%p")],["20일 이동평균선",money([...stock.prices].reverse().find(p=>Number.isFinite(p.ma20_raw))?.ma20_raw)],
+    ["RSI(14)",Number.isFinite(q.rsi)?format(q.rsi,1):"—"]];
+  const list=(rows)=>"<ul class='brief-list'>"+(rows??[]).map(r=>"<li>"+basisTag(r.basis)+" "+cite(r.text)+"</li>").join("")+"</ul>";
+  $("stockSummary").innerHTML="<p class='meta'>"+escapeHtml(stock.name+" | "+briefingDate()+" 모닝 브리핑")+"</p>"+
+    "<h2>"+escapeHtml(b.headline)+"</h2>"+
+    "<table class='brief-metrics'><tbody>"+metrics.map(([k,v])=>"<tr><th scope='row'>"+k+"</th><td>"+escapeHtml(v)+"</td></tr>").join("")+"</tbody></table>"+
+    "<div class='brief-cols'><div><h3>긍정적 근거</h3>"+list(b.positives)+"</div><div><h3>부정적 근거</h3>"+list(b.negatives)+"</div></div>"+
+    "<h3>판단을 바꿀 핵심 변수</h3><ul class='brief-list'>"+(b.variables??[]).map(v=>"<li><b>"+escapeHtml(v.variable)+"</b> — "+cite(v.why)+"</li>").join("")+"</ul>"+
+    "<h3>종합 해석</h3><p>"+cite(b.summary)+"</p>"+
+    (b.changes?"<h3>어제와 달라진 점</h3><p>"+cite(b.changes)+"</p>":"")+
+    "<div class='edition-menu'><a href='#deep'>AI 심층 분석</a><a href='#judgment'>AI 종합 판단</a><a href='#issues'>교차 검증</a></div>"+
+    "<p class='small ai-prov'>"+escapeHtml(aiProvenance())+"</p>";
+}
+function aiProvenance(){
+  const ai=data.ai??{};
+  return (ai.provider==="Gemini"?"Gemini가 R의 수집·계산 자료를 읽고 작성":"R 규칙 기반 해설")+" · "+(ai.status||"")+(ai.analyzed_at?" · 분석 "+ai.analyzed_at+" KST":"");
+}
+function aiNote(title,text){
+  return text?"<article class='card ready ai-note'><h3><span class='tag forecast'>AI 해설</span> "+escapeHtml(title)+"</h3><p>"+cite(text)+"</p></article>":"";
+}
+function showDeep(stock,deep){
+  const ai=data.ai??{};
+  if(!deep){
+    const reason=ai.status||"AI 분석 없음";
+    const msg="<article class='card'><h3>이번 리포트에는 Gemini 분석이 없습니다</h3><p class='small'>"+escapeHtml(reason)+
+      "</p><p class='small'>GitHub 저장소 Settings → Secrets → Actions에 GEMINI_API_KEY를 넣으면 다음 아침 실행부터 AI 심층 분석·종합 판단이 생성되고, 저장된 분석은 키 없이도 그대로 재현됩니다.</p></article>";
+    $("deepQa").innerHTML=msg;$("judgmentBox").innerHTML="";
+    $("deepStatus").textContent="AI 분석 없음";
+    ["aiPrice","aiMacro","aiFinancials","analystCompare"].forEach(id=>$(id).innerHTML="");
+    return;
+  }
+  $("deepStatus").textContent="Gemini · 질문별 근거 번호를 누르면 원자료로 이동";
+  $("deepQa").innerHTML="<div class='qa-list'>"+(deep.deep_qa??[]).map(x=>"<article class='card'><h3>"+escapeHtml(x.question)+"</h3><p>"+basisTag(x.basis)+" "+cite(x.answer)+"</p></article>").join("")+"</div>";
+  const j=deep.judgment??{};
+  const rows=[["단기 전망 (1주)",j.short_term],["중기 전망 (1~3개월)",j.mid_term],["장기 전망",j.long_term],["매수 근거",j.buy_case],["매도(비중 축소) 근거",j.sell_case],["관망 근거",j.hold_case],["판단의 불확실성",j.uncertainty]];
+  const au=ai.audit??{};
+  const unverified=[].concat(au.unverified_numbers??[]);
+  $("judgmentBox").innerHTML="<article class='card tablewrap'><table><tbody>"+rows.map(([k,v])=>"<tr><th scope='row'>"+k+"</th><td>"+cite(v)+"</td></tr>").join("")+"</tbody></table></article>"+
+    "<div class='three ready'>"+(deep.scenarios??[]).map(sc=>"<article class='card scenario scenario-"+escapeHtml(sc.name)+"'><h3>"+escapeHtml(sc.name)+" 시나리오</h3><p><b>현실화 조건</b> "+cite(sc.conditions)+"</p><p><b>먼저 나타날 신호</b> "+cite(sc.signals)+"</p></article>").join("")+"</div>"+
+    "<p class='small ready'>AI 의견은 수집 자료에 근거한 해석이며 투자 권유가 아닙니다. 확률과 자체 목표주가는 생성하지 않도록 했고, R이 응답을 검사해 "+
+    "근거 번호 "+format(au.citations??0)+"개를 확인"+((au.removed_sentences??[]).length?", 규칙을 어긴 문장 "+au.removed_sentences.length+"개를 제거":"")+"했습니다."+
+    (unverified.length?" 원자료에서 그대로 확인되지 않는 수치(AI가 계산했거나 옮긴 값): "+escapeHtml(unverified.join(", "))+".":"")+"</p>";
+  const s=deep.sections??{};
+  $("aiPrice").innerHTML=aiNote("주가 움직임",s.price);
+  $("aiMacro").innerHTML=aiNote("거시경제가 이 기업에 미치는 영향",s.macro);
+  $("aiFinancials").innerHTML=aiNote("재무제표 해석",s.financials);
+  const cmp=deep.analyst_compare??[];
+  $("analystCompare").innerHTML=cmp.length?"<article class='card ready tablewrap'><h3><span class='tag forecast'>AI 비교</span> 보수적 전망 vs 낙관적 전망</h3><table><thead><tr><th>비교 기준</th><th>상대적으로 보수적인 전망</th><th>상대적으로 낙관적인 전망</th></tr></thead><tbody>"+
+    cmp.map(c=>"<tr><th scope='row'>"+escapeHtml(c.dimension)+"</th><td>"+cite(c.conservative)+"</td><td>"+cite(c.optimistic)+"</td></tr>").join("")+"</tbody></table></article>":"";
+}
 function referenceLink(id){
   return /^[NFORDC]\d+$/.test(id??"")?'<a href="#evidence-'+id+'" class="src">['+id+']</a>':"";
 }
@@ -185,14 +257,15 @@ function analystPanel(group,summary,analyses=[]){
     const entry=notes.get(row.id);
     const coverage=row.pages?"PDF "+row.text_pages+"/"+row.pages+"쪽 텍스트 확인":(row.body_kind||"본문");
     return '<tr><th scope="row">'+escapeHtml(row.source)+'<span class="article-meta">'+escapeHtml(row.published||"")+'</span></th>'+
-      '<td>'+escapeHtml(entry.summary)+' '+referenceLink(row.id)+'<span class="article-meta">'+escapeHtml(row.title+" · "+coverage)+'</span></td>'+
-      '<td>'+escapeHtml(entry.risk)+'</td></tr>';
+      '<td>'+(entry.stance?'<span class="tag '+(entry.stance==="상대적 보수"?"unclear":entry.stance==="상대적 낙관"?"verified":"forecast")+'">'+escapeHtml(entry.stance)+'</span> ':'')+cite(entry.summary)+' '+referenceLink(row.id)+'<span class="article-meta">'+escapeHtml(row.title+" · "+coverage)+'</span></td>'+
+      '<td>'+(entry.assumption?'<b>가정</b> '+cite(entry.assumption)+'<br><b>위험</b> ':'')+cite(entry.risk)+'</td></tr>';
   }).join("");
   return "<div class='card tablewrap'><h3>증권사별 핵심과 리스크</h3><table><thead><tr><th>증권사</th><th>본문 핵심</th><th>가정·위험</th></tr></thead><tbody>"+body+"</tbody></table>"+
     (summary?"<p class='note'>"+summary+"</p>":"")+
     (unread.length?"<p class='small'>본문을 확보하지 못한 리포트 "+unread.length+"건: "+unread.map(row=>escapeHtml(row.source+" ‘"+row.title+"’")+" "+referenceLink(row.id)).join(", ")+" · 제목만 확인</p>":"")+"</div>";
 }
 function showResearch(stock,ai){
+  const deep=ai.deep;
   const groups={...stock.research};
   if(!groups.press&&(stock.news??[]).length){
     groups.press={status:"저장 시점에 수집한 최신 기사",items:stock.news.map((row,i)=>({...row,id:"N"+(i+1),detail:"제목"}))};
@@ -219,7 +292,7 @@ function showResearch(stock,ai){
     sourceCard(groups.official,"회사 발표·경영",findSummary("official"));
   const analystIds=(groups.analyst?.items??[]).filter(row=>row.body_ok===true).map(row=>row.id);
   const analystSummary=analystIds.length?citedSummary(ai.analyst,analystIds.map(id=>({id})),analystIds):"";
-  $("analystResearch").innerHTML=analystPanel(groups.analyst,analystSummary,ai.analyst_items);
+  $("analystResearch").innerHTML=analystPanel(groups.analyst,analystSummary,deep?.analyst_items??ai.analyst_items);
   const counts=["community","dc"].map(key=>(groups[key]?.items??[]).filter(row=>row.body_ok===true).length);
   const communityBodies=["community","dc"].flatMap(key=>(groups[key]?.items??[]).filter(row=>row.body_ok===true));
   const community=citedSummary(ai.community,communityBodies);
@@ -229,12 +302,14 @@ function showResearch(stock,ai){
     const prevailing=citedSummary(topic.prevailing,communityBodies);
     if(!prevailing)return "";
     const counter=citedSummary(topic.counter,communityBodies);
+    const verify=deep?.community_topics?.find(t=>t.title===topic.title)?.verifiable;
     return "<tr><th scope='row'>"+escapeHtml(topic.title)+"</th><td>"+prevailing+"</td><td>"+
-      (counter||escapeHtml(topic.counter))+"</td></tr>";
+      (counter||cite(topic.counter))+"</td>"+(deep?"<td>"+cite(verify??"—")+"</td>":"")+"</tr>";
   }).join("");
   $("communityCompare").innerHTML="<article class='card ready tablewrap'><h3>커뮤니티 의견 종합</h3>"+
     (community?"<p class='note'>"+community+"</p>":"<p class='small'>분석에 사용할 게시글 본문이 확보되지 않았습니다.</p>")+
-    (topics?"<table><thead><tr><th>논점</th><th>반복된 주장과 이유</th><th>반론·해석 차이</th></tr></thead><tbody>"+topics+"</tbody></table>":"")+"</article>";
+    (deep?.community_quality?"<p class='small'><b>표본과 신뢰도</b> · "+cite(deep.community_quality)+"</p>":"")+
+    (topics?"<table><thead><tr><th>논점</th><th>반복된 주장과 이유</th><th>반론·해석 차이</th>"+(deep?"<th>사실 확인</th>":"")+"</tr></thead><tbody>"+topics+"</tbody></table>":"")+"</article>";
   const combined=citedSummary(ai.watch,all);
   $("crossAnalysis").innerHTML=combined?"<article class='card ready'><h3>출처가 갈리는 지점</h3><p class='note'>"+combined+"</p></article>":"";
   renderSources(groups);
@@ -245,8 +320,12 @@ function showResearch(stock,ai){
     ["거래량과 변동성","전 20거래일 평균 대비 "+format(q.volume_ratio,2)+"배 · 20일 연율화 변동성 "+format(q.volatility,2)+"%","가격 움직임이 거래량 증가와 동반되는지 확인."],
     ["기업과 컨센서스","공개 리포트 "+(groups.analyst?.items?.length??0)+"건 · 회사 관련 자료 "+(groups.official?.items?.length??0)+"건","증권사 가정과 실제 공시의 매출·이익·사업 전망을 대조."]
   ];
-  $("issueRows").innerHTML=facts.map(([topic,observed,reason])=>"<tr><th scope='row'>"+escapeHtml(topic)+"</th><td>"+escapeHtml(observed)+"</td><td>"+escapeHtml(reason)+"</td></tr>").join("");
-  $("watchItems").innerHTML="<h3>다음 브리핑에서 확인할 항목</h3><ol class='watch-list ready'><li>최근 20거래일 고가·저가와 시장 대비 흐름이 바뀌었는지.</li><li>거래량 변화가 다음 거래일에도 이어지는지.</li><li>새 실적 발표나 리포트에서 가정과 전망이 수정됐는지.</li></ol>"+
+  if(deep?.cross_checks?.length){
+    $("issueRows").innerHTML=deep.cross_checks.map(c=>"<tr><th scope='row'>"+escapeHtml(c.topic)+"</th><td>"+cite(c.observed)+"</td><td>"+cite(c.interpretation)+"</td></tr>").join("");
+  }else $("issueRows").innerHTML=facts.map(([topic,observed,reason])=>"<tr><th scope='row'>"+escapeHtml(topic)+"</th><td>"+escapeHtml(observed)+"</td><td>"+escapeHtml(reason)+"</td></tr>").join("");
+  if(deep?.briefing?.variables?.length){
+    $("watchItems").innerHTML="<h3>판단을 바꿀 핵심 변수</h3><ol class='watch-list ready'>"+deep.briefing.variables.map(v=>"<li><b>"+escapeHtml(v.variable)+"</b> — "+cite(v.why)+"</li>").join("")+"</ol>";
+  }else $("watchItems").innerHTML="<h3>다음 브리핑에서 확인할 항목</h3><ol class='watch-list ready'><li>최근 20거래일 고가·저가와 시장 대비 흐름이 바뀌었는지.</li><li>거래량 변화가 다음 거래일에도 이어지는지.</li><li>새 실적 발표나 리포트에서 가정과 전망이 수정됐는지.</li></ol>"+
     (combined?"<p class='note'>"+combined+"</p>":"");
 }
 function renderSources(groups){
@@ -261,6 +340,10 @@ function renderSources(groups){
     '" target="_blank" rel="noopener noreferrer">'+escapeHtml(row.label+' · '+(row.source||'FRED'))+'</a></li>').join("");
   $("activeSources").innerHTML='<div class="detail-list">'+buckets+
     (macro?'<details><summary>거시 지표 출처</summary><ul class="evidence-list">'+macro+'</ul></details>':"")+'</div>';
+}
+function showFooter(){
+  const macroSources=[...new Set((data.macro??[]).map(m=>String(m.source||"").replace(/\s+\S+$/,"")).filter(Boolean))];
+  if(macroSources.length)$("footerNote").textContent=$("footerNote").textContent.replace(/커뮤니티 · ([^.]+)\./,"커뮤니티 · $1 / 거시 · "+macroSources.join("·")+".");
 }
 function showMacro(){
   $("macroItems").innerHTML=(data.macro??[]).map((row,i)=>"<article class='card'><h3>"+escapeHtml(row.label)+"</h3><p class='market-value'>"+
@@ -377,5 +460,6 @@ document.querySelector("main").addEventListener("click",event=>{
 });
 $("reportMeta").textContent=(data.data_mode==="snapshot"?"저장 자료 재현 · 수집 "+(data.research_collected_at||""):"브리핑 생성 · "+(data.generated_at||""));
 showMacro();
+showFooter();
 if(stocks.length)changeStock(stocks[0].code);
 else $("stockSummary").innerHTML="<h2>표시할 시세가 없습니다.</h2>";

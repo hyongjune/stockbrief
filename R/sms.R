@@ -39,6 +39,13 @@ compose_sms <- function(stock, ai, url, today = day_of(Sys.time())) {
   stale <- last_day < prev || identical(stock$mode, "snapshot")
   date_label <- if (stale) paste0("마지막 거래일 ", format(last_day, "%m/%d")) else paste0(format(last_day, "%m/%d"), " 종가 기준")
   issues <- sms_issues(stock, ai)
+  # Gemini 분석이 있으면 한 줄 결론과 핵심 변수를 먼저 보여 준다(근거 번호는 알림에서 뺀다).
+  headline <- ai$deep$briefing$headline
+  strip_refs <- function(x) trimws(gsub("\\s*\\[[A-Z]{1,2}[0-9]+\\]", "", x))
+  if (is.character(headline) && length(headline) == 1L && nzchar(headline)) {
+    vars <- vapply(head(ai$deep$briefing$variables, 3), function(v) strip_refs(v$variable), "")
+    issues <- c(paste0("AI: ", strip_refs(headline)), if (length(vars)) paste0("핵심 변수: ", paste(vars, collapse = " · ")), head(issues, 1))
+  }
   lines <- c(paste0("[StockBrief] ", stock$name, " ", date_label),
              paste0(formatC(q$close, format = "f", digits = 0, big.mark = ","), "원 (", short_pct(q$daily), ") · 20일 ", short_pct(q$momentum),
                     " · 코스피比 ", short_pct(q$relative, "%p"), if (!is.null(q$market_date)) paste0("(", format(as.Date(q$market_date), "%m/%d"), ")") else ""),
