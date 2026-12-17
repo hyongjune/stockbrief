@@ -23,3 +23,6 @@
 "2026-12-16 19:27:44","message","sent","시험 발송 → 텔레그램 chat ***4117 message_id 6"
 "2026-12-17 08:01:48","build","ok","005930 시세 2026-12-16 · live · https://hyongjune.github.io/stockbrief/reports/2026-12-17_005930.html"
 "2026-12-17 08:01:49","message","sent","발송 → 텔레그램 chat ***4117 message_id 7"
+"2026-12-18 07:59:21","build","ok","005930 시세 2026-12-17 · live · https://hyongjune.github.io/stockbrief/reports/2026-12-18_005930.html"
+"2026-12-18 07:59:21","message","wait","08:00 KST까지 1분 대기"
+"2026-12-18 08:00:01","message","sent","발송 → 텔레그램 chat ***4117 message_id 8"
