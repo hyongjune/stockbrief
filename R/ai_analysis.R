@@ -62,7 +62,9 @@ ai_evidence <- function(stock, macro = NULL, previous = NULL) {
       시장비교_기준일 = q$market_date %||% q$date, MA20_원 = r2(last(p$ma20_raw), 0), MA60_원 = r2(last(p$ma60_raw), 0),
       최근20일_고가_원 = stock$levels$high, 최근20일_저가_원 = stock$levels$low,
       RSI14 = r2(q$rsi, 1), EMA12_원 = r2(q$ema12, 0), EMA26_원 = r2(q$ema26, 0), MACD = r2(q$macd, 0),
-      연율화변동성_20일_pct = r2(q$volatility, 1), 최대낙폭_60일_pct = r2(q$mdd, 1),
+      최근60거래일_최고종가_원 = r2(max(tail(unlist(p$close), 60), na.rm = TRUE), 0),
+      연율화변동성_20일_pct = r2(q$volatility, 1),
+      최대낙폭_60일_pct = r2(q$mdd, 1), 최대낙폭_정의 = "최근 60거래일 안에서 직전 고점 대비 가장 크게 떨어진 비율(수정주가 기준). 현재가와 고점의 차이가 아님",
       거래량_전20일평균대비_배 = r2(q$volume_ratio), 자료_주의 = unlist(stock$issues)))
   f <- stock$finance
   if (!is.null(f)) facts$S2 <- list(label = "연간 확정 실적 기반 지표 (NAVER, 직전 연간 결산 기준이며 현재 분기 실적과 시점이 다름)",
@@ -160,7 +162,8 @@ ai_prompt <- function(evidence) {
     "",
     "[근거 규칙]",
     "- 입력에 있는 사실과 수치만 쓴다. 외부 지식으로 새 수치·사건·날짜를 만들지 않는다. 일반적인 산업 구조 설명(예: 메모리 가격과 완제품 원가의 관계)은 추론으로 표시하면 쓸 수 있다.",
-    "- 문장마다 근거 번호를 대괄호로 붙인다: 계산자료 키(P1, S1, S2, B1, M1…)와 원문자료 id(N1, F1, O1, R1, C1, D1…). 입력에 없는 번호는 쓰지 않는다.",
+    "- 수치의 기간·정의를 바꾸지 않는다. 20일 값을 60일 값처럼, 최대낙폭을 '고점 대비 현재 하락률'처럼 쓰지 않는다. 입력 수치를 조합해 새로 계산한 값은 계산식이 드러나게 쓴다.",
+    "- 문장마다 근거 번호를 대괄호로 하나씩 붙인다. 여러 개면 [R1][N8]처럼 각각 대괄호로 쓰고 [R1, N8]이나 [C1~C10]처럼 묶지 않는다: 계산자료 키(P1, S1, S2, B1, M1…)와 원문자료 id(N1, F1, O1, R1, C1, D1…). 입력에 없는 번호는 쓰지 않는다.",
     "- 사실(입력에서 직접 확인)과 추론(여러 근거를 연결한 해석)을 구분한다. positives·negatives의 basis, deep_qa의 basis에 표시하고, 본문에서도 추론은 '~로 보인다', '~일 가능성이 있다'처럼 쓴다.",
     "- 주어를 정확히 쓴다. 특정 사업부(예: DX부문, 메모리 사업) 이야기를 회사 전체 이야기로 쓰지 않는다. S1은 연결(회사 전체) 수치다.",
     "- 시점을 구분한다. S2(직전 연간 결산 PER·PBR)와 S1(최근 분기 실적)은 기간이 다르다. 증권사 리포트는 작성일이 다르므로 최근 리포트의 수정 방향을 더 중요하게 다루고, 오래된 목표주가와 최근 목표주가를 같은 무게로 평균하지 않는다.",
@@ -206,7 +209,7 @@ split_ko <- function(text) {
 forbidden_sentence <- function(s) {
   prob <- grepl("(확률|가능성)[^.]{0,8}[0-9]+(\\.[0-9]+)?\\s*%|[0-9]+(\\.[0-9]+)?\\s*%\\s*(의\\s*)?(확률|가능성)", s, perl = TRUE)
   price_claim <- grepl("(목표\\s*주가|목표가|적정\\s*주가|적정\\s*가치|fair value)", s, perl = TRUE, ignore.case = TRUE) &&
-    grepl("[0-9][0-9,.]*\\s*(만\\s*)?원", s) && !grepl("\\[R[0-9]+\\]", s)
+    grepl("[0-9][0-9,.]*\\s*(만\\s*)?원", s) && !grepl("\\[[RN][0-9]+\\]", s)
   prob || price_claim
 }
 number_tokens <- function(x) {
@@ -223,7 +226,27 @@ allowed_numbers <- function(evidence) {
   v <- unique(v[is.finite(v)])
   unique(c(v, round(v), round(v, 1), round(v, 2), v / 1e4, round(v / 1e4), round(v / 1e4, 1)))
 }
+# [R1, N8] · [C1~C3] 같은 묶음 표기를 [R1][N8] · [C1][C2][C3]로 펼친다.
+normalize_refs <- function(text) {
+  pat <- "\\[([A-Z]{1,2}[0-9]+(\\s*[,~·/]\\s*[A-Z]{0,2}[0-9]+)+)\\]"
+  m <- gregexpr(pat, text, perl = TRUE)
+  if (m[[1]][1] == -1) return(text)
+  regmatches(text, m) <- list(vapply(regmatches(text, m)[[1]], function(g) {
+    inner <- gsub("[][[:space:]]", "", g)
+    parts <- unlist(strsplit(inner, "[,·/]"))
+    ids <- unlist(lapply(parts, function(x) {
+      if (!grepl("~", x)) return(x)
+      ab <- strsplit(x, "~")[[1]]
+      pre <- sub("[0-9]+$", "", ab[1]); from <- as.integer(sub("^[A-Z]+", "", ab[1])); to <- as.integer(sub("^[A-Z]*", "", ab[2]))
+      if (is.na(from) || is.na(to) || to < from || to - from > 30) return(ab[1])
+      paste0(pre, from:to)
+    }))
+    paste0("[", ids, "]", collapse = "")
+  }, ""))
+  text
+}
 audit_analysis <- function(a, evidence) {
+  a <- map_strings(a, normalize_refs)
   valid_ids <- c(names(evidence$계산자료), vapply(evidence$원문자료, function(d) d$id, ""))
   all_refs <- character(); bad_refs <- character(); dropped <- character()
   a <- map_strings(a, function(text) {

@@ -181,7 +181,7 @@ function showBriefing(stock,deep){
     ["RSI(14)",Number.isFinite(q.rsi)?format(q.rsi,1):"—"]];
   const list=(rows)=>"<ul class='brief-list'>"+(rows??[]).map(r=>"<li>"+basisTag(r.basis)+" "+cite(r.text)+"</li>").join("")+"</ul>";
   $("stockSummary").innerHTML="<p class='meta'>"+escapeHtml(stock.name+" | "+briefingDate()+" 모닝 브리핑")+"</p>"+
-    "<h2>"+escapeHtml(b.headline)+"</h2>"+
+    "<h2>"+escapeHtml(String(b.headline??"").replace(/\s*\[[A-Z]{1,2}\d+\]/g,""))+"</h2>"+
     "<table class='brief-metrics'><tbody>"+metrics.map(([k,v])=>"<tr><th scope='row'>"+k+"</th><td>"+escapeHtml(v)+"</td></tr>").join("")+"</tbody></table>"+
     "<div class='brief-cols'><div><h3>긍정적 근거</h3>"+list(b.positives)+"</div><div><h3>부정적 근거</h3>"+list(b.negatives)+"</div></div>"+
     "<h3>판단을 바꿀 핵심 변수</h3><ul class='brief-list'>"+(b.variables??[]).map(v=>"<li><b>"+escapeHtml(v.variable)+"</b> — "+cite(v.why)+"</li>").join("")+"</ul>"+
