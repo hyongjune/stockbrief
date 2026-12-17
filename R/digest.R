@@ -239,6 +239,6 @@ compose_digest <- function(stock) {
 digest_batch <- function(stocks) {
   avail <- Filter(function(s) isTRUE(s$available), stocks)
   reports <- setNames(lapply(avail, compose_digest), vapply(avail, function(s) s$code, ""))
-  list(ok = length(reports) > 0, status = "규칙 기반 해설 (API 키 없음 · 원문 핵심 문장 추출)", provider = "R 규칙 기반 해설",
+  list(ok = length(reports) > 0, status = "규칙 기반 해설 (원문 핵심 문장 추출)", provider = "R 규칙 기반 해설",
        market = "", reports = reports)
 }

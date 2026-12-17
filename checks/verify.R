@@ -1,6 +1,7 @@
 # 자동 검증: 프로젝트 폴더에서 source("checks/verify.R", encoding = "UTF-8") 또는 Rscript checks/verify.R
 # 인터넷·API 키 없이 저장 자료만으로 확인한다.
 source("R/load.R", encoding = "UTF-8")
+Sys.setenv(BRIEF_NO_AI = "1")  # 검증은 저장 자료만 쓰고 Gemini를 부르지 않는다.
 ok <- function(cond, msg) { if (!isTRUE(cond)) stop("검증 실패: ", msg, call. = FALSE); message("  ✓ ", msg) }
 code <- read_config()$stock
 message("1) 저장 모드 전체 실행 (", code, ")")
@@ -46,8 +47,25 @@ ai <- r1$ai
 ids <- unlist(lapply(s$research, function(g) vapply(g$items, function(x) x$id, "")))
 cited <- unique(gsub("[^A-Z0-9]", "", unlist(regmatches(unlist(ai), gregexpr("\\[[NFORDC][0-9]+\\]", unlist(ai))))))
 ok(all(cited %in% ids), paste0("해설 인용 ", length(cited), "개가 모두 수집 자료에 존재"))
-nums <- unlist(regmatches(ai$summary, gregexpr("[0-9][0-9,]*\\.?[0-9]*", ai$summary)))
-ok(any(grepl(formatC(s$latest$close, format = "f", digits = 0, big.mark = ","), ai$summary, fixed = TRUE)), "요약의 종가가 계산값과 일치")
+if (is.null(ai$deep)) {
+  ok(any(grepl(formatC(s$latest$close, format = "f", digits = 0, big.mark = ","), ai$summary, fixed = TRUE)), "규칙 기반 요약의 종가가 계산값과 일치")
+} else {
+  ok(identical(r1$data$ai$collected_at, r1$data$research_collected_at), "저장된 Gemini 분석이 같은 수집 시각의 자료와 짝을 이룸")
+  ok(length(ai$deep$deep_qa) >= 5 && length(ai$deep$scenarios) == 3, "저장된 Gemini 분석 재현: 심층 질문·시나리오 포함")
+}
+message("4-1) Gemini 응답 검사 규칙 (가짜 응답, API 호출 없음)")
+source("checks/ai_mock.R", encoding = "UTF-8")
+g <- gemini_analysis(s, r1$data$macro, NULL, key = "test", models = "mock", generate = mock_generate)
+ok(isTRUE(g$ok) && !is.null(g$reports[[code]]$deep), "응답 구조 검사 통과 시 분석 채택")
+ok(length(g$audit$removed_sentences) == 2 && !grepl("999,999|70%", paste(unlist(g$reports), collapse = " ")), "자체 적정주가·확률 문장 제거")
+ok("Z9" %in% g$audit$invalid_citations && !grepl("[Z9]", paste(unlist(g$reports), collapse = " "), fixed = TRUE), "존재하지 않는 근거 번호 제거")
+ok("12345.6" %in% g$audit$unverified_numbers, "원자료에 없는 수치 표시")
+ok(identical(vapply(g$reports[[code]]$deep$scenarios, function(x) x$name, ""), c("상승", "중립", "하락")), "시나리오 순서 정리")
+empty <- function(...) list(ok = TRUE, value = list(briefing = list(headline = "x")))
+ok(!isTRUE(gemini_analysis(s, r1$data$macro, NULL, key = "test", models = "mock", generate = empty)$ok), "필수 항목이 빠진 응답은 채택하지 않음")
+ok(!isTRUE(gemini_analysis(s, NULL, NULL, key = "")$ok), "키가 없으면 요청하지 않음")
+msg_ai <- compose_sms(s, g$reports[[code]], "u", as.Date(s$latest$date) + 1)
+ok(grepl("AI: ", msg_ai) && !grepl("\\[P1\\]", msg_ai), "알림 문구에 AI 한 줄 결론(근거 번호 제외)")
 message("5) 재현성: 같은 저장 자료로 두 번 실행하면 데이터가 같다")
 r2 <- run_brief(code, "snapshot", out_dir = out)
 strip <- function(d) { d$generated_at <- NULL; jsonlite::toJSON(d, auto_unbox = TRUE, digits = 10, null = "null", na = "null") }
