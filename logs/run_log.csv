@@ -27,3 +27,4 @@
 "2026-12-18 07:59:21","message","wait","08:00 KST까지 1분 대기"
 "2026-12-18 08:00:01","message","sent","발송 → 텔레그램 chat ***4117 message_id 8"
 "2026-12-19 08:00:15","daily","skip","2026-12-19 주말 · weekdays_only=yes"
+"2026-12-20 07:56:37","daily","skip","2026-12-20 주말 · weekdays_only=yes"
