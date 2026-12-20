@@ -1,5 +1,5 @@
-[StockBrief] 삼성전자 12/17 종가 기준
-179,000원 (+2.9%) · 20일 -9.1% · 코스피比 -10.1%p(12/16)
-- 삼성, 美 텍사스에 180조 승부수 던진 이유
+[StockBrief] 삼성전자 12/18 종가 기준
+178,100원 (-0.5%) · 20일 -2.7% · 코스피比 -8.5%p
+- 삼성전자·SK하이닉스, 올해 반도체 투자 120조원대 전망
 - 증권사 목표가 하나 40만원, 키움 27만원
-전체: https://hyongjune.github.io/stockbrief/reports/2026-12-18_005930.html
+전체: https://hyongjune.github.io/stockbrief/reports/2026-12-21_005930.html
