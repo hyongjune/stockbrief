@@ -1,0 +1,5 @@
+[StockBrief] 삼성전자 12/21 종가 기준
+185,600원 (+4.2%) · 20일 +4.6% · 코스피比 -8.5%p(12/18)
+- KB證 &quot;삼전, 내년 HBM 주도권 탈환…SK하닉 추…
+- 증권사 목표가 하나 40만원, 키움 27만원
+전체: https://hyongjune.github.io/stockbrief/reports/2026-12-22_005930.html
