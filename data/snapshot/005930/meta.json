@@ -1,13 +1,13 @@
 {
   "code": "005930",
-  "collected_at": "2026-12-24 08:07:26",
+  "collected_at": "2026-12-25 08:09:54",
   "macro": [
     {
       "label": "원·달러 환율",
       "unit": "원",
       "url": "https://finance.yahoo.com/quote/KRW%3DX",
-      "value": 1337.050048828125,
-      "date": "2026-12-23",
+      "value": 1332.969970703125,
+      "date": "2026-12-24",
       "source": "Yahoo Finance KRW=X",
       "note": "FRED 조회 실패: Failed to perform HTTP request.\nCaused by error in `curl::curl_fetch_memory()`:\n"
     },
