@@ -42,3 +42,5 @@
 "2026-12-27 07:58:24","daily","skip","2026-12-27 주말 · weekdays_only=yes"
 "2026-12-28 08:01:08","build","ok","005930 시세 2026-12-24 · live · https://hyongjune.github.io/stockbrief/reports/2026-12-28_005930.html"
 "2026-12-28 08:01:09","message","sent","발송 → 텔레그램 chat ***4117 message_id 14"
+"2026-12-29 08:09:05","build","ok","005930 시세 2026-12-28 · live · https://hyongjune.github.io/stockbrief/reports/2026-12-29_005930.html"
+"2026-12-29 08:09:07","message","sent","발송 → 텔레그램 chat ***4117 message_id 15"
