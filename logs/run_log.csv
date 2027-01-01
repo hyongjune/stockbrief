@@ -50,3 +50,4 @@
 "2026-12-31 08:04:49","message","sent","발송 → 텔레그램 chat ***4117 message_id 17"
 "2027-01-01 08:04:02","build","ok","005930 시세 2026-12-30 · live · https://hyongjune.github.io/stockbrief/reports/2027-01-01_005930.html"
 "2027-01-01 08:04:03","message","sent","발송 → 텔레그램 chat ***4117 message_id 18"
+"2027-01-02 08:01:08","daily","skip","2027-01-02 주말 · weekdays_only=yes"
